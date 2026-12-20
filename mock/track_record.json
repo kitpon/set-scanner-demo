@@ -1,0 +1,122 @@
+{
+  "period_label": "ม.ค. 2019 – พ.ย. 2026 (8 ปี · 958 หุ้น รวม Delisted 93 บริษัท)",
+  "methodology_note_th": "ทดสอบย้อนหลังแบบปลอด Survivorship Bias หน่วงวันเปิดเผยงบ +50/+65 วัน ปรับ Corporate Actions จาก adj_factors และหักค่าคอมมิชชัน+Slippage 0.35% ไป-กลับ",
+  "signal_buckets_1m": [
+    {
+      "id": "hero_nvdr",
+      "label": "Hero of the Weak + NVDR>0",
+      "n": 1441,
+      "win_1m": 50.8,
+      "med_ex_1m": 0.22,
+      "mean_ex_1m": 1.23,
+      "win_3m": 45.1,
+      "mean_ex_3m": 0.89
+    },
+    {
+      "id": "leaders_nvdr",
+      "label": "ตัวเด่น (Quality-Flow + NVDR)",
+      "n": 5286,
+      "win_1m": 49.1,
+      "med_ex_1m": -0.13,
+      "mean_ex_1m": 0.96,
+      "win_3m": 48.6,
+      "mean_ex_3m": 1.62
+    },
+    {
+      "id": "base_pass",
+      "label": "ผ่านเกณฑ์ฐาน",
+      "n": 21736,
+      "win_1m": 46.0,
+      "med_ex_1m": -0.89,
+      "mean_ex_1m": 1.07,
+      "win_3m": 43.9,
+      "mean_ex_3m": 2.09
+    },
+    {
+      "id": "not_pass",
+      "label": "ไม่ผ่านเกณฑ์ฐาน",
+      "n": 64921,
+      "win_1m": 43.3,
+      "med_ex_1m": -1.21,
+      "mean_ex_1m": -0.4,
+      "win_3m": 40.1,
+      "mean_ex_3m": -1.17
+    }
+  ],
+  "portfolios": [
+    {
+      "name": "Benchmark: .SET Index (0 cost)",
+      "cagr": -0.81,
+      "max_dd": -35.5,
+      "win_m": 50.0,
+      "is_tot": 7.4,
+      "oos_tot": -12.4
+    },
+    {
+      "name": "Thai Quality-Flow + Cash (SET<=SMA200)",
+      "cagr": 3.14,
+      "max_dd": -17.8,
+      "win_m": 51.6,
+      "is_tot": 29.9,
+      "oos_tot": -2.7
+    },
+    {
+      "name": "Hero of the Weak + NVDR>0",
+      "cagr": 6.82,
+      "max_dd": -34.9,
+      "win_m": 54.9,
+      "is_tot": 62.1,
+      "oos_tot": 1.7
+    },
+    {
+      "name": "Dual-Engine Barbell (Bull->Leaders | Bear->Hero)",
+      "cagr": 8.83,
+      "max_dd": -37.9,
+      "win_m": 58.2,
+      "is_tot": 96.3,
+      "oos_tot": -3.3
+    }
+  ],
+  "recent_signals": [
+    {
+      "entry_date": "2026-11-12",
+      "tk": "BDMS",
+      "sector": "HELTH",
+      "engine": "Leader",
+      "ex_1m": 4.8,
+      "ex_to_date": 6.1
+    },
+    {
+      "entry_date": "2026-11-12",
+      "tk": "CRC",
+      "sector": "COMM",
+      "engine": "Leader",
+      "ex_1m": 7.2,
+      "ex_to_date": 9.5
+    },
+    {
+      "entry_date": "2026-11-05",
+      "tk": "CBG",
+      "sector": "FOOD",
+      "engine": "Leader",
+      "ex_1m": 11.4,
+      "ex_to_date": 14.2
+    },
+    {
+      "entry_date": "2026-10-29",
+      "tk": "HANA",
+      "sector": "ETRON",
+      "engine": "Hero",
+      "ex_1m": 3.6,
+      "ex_to_date": 2.9
+    },
+    {
+      "entry_date": "2026-10-22",
+      "tk": "CREDIT",
+      "sector": "BANK",
+      "engine": "Leader",
+      "ex_1m": 5.1,
+      "ex_to_date": 8.4
+    }
+  ]
+}

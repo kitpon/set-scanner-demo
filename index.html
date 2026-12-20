@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SET Scanner GPT · ภาพตลาดและผลสแกนหุ้น SET / mai</title>
+  <meta name="description" content="Thai Equity Market Regime, Sector Rotation (RRG), Dual-Engine Quality-Flow &amp; Hero of the Weak Scanner with NVDR Flow.">
+  <meta name="robots" content="noindex,nofollow">
+  <link rel="stylesheet" href="assets/tokens.css">
+  <link rel="stylesheet" href="assets/base.css">
+  <script>
+    (function () {
+      try {
+        if (localStorage.getItem('set_scanner_gpt_theme') === 'dark') {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body><div style="text-align:center;background:#ffe398;color:#172538;padding:8px">DEMO · ข้อมูลจำลองสำหรับทดลองระบบเท่านั้น</div>
+  <header class="topbar" role="banner">
+    <div class="topbar-inner">
+      <a class="brand" href="#market" aria-label="SET Scanner หน้าหลัก">
+        <img class="logo" src="assets/logo.png" alt="UOB Kay Hian">
+        <span class="brand-sep" aria-hidden="true"></span>
+        <div class="brand-txt">
+          <h1>SET Scanner GPT</h1>
+          <span class="sub">SET / mai · สำหรับการวิเคราะห์ภายใน</span>
+        </div>
+      </a>
+
+      <div class="topbar-controls">
+        <div class="search-box" id="search-box">
+          <div class="search-input-wrap">
+            <span class="search-icon" aria-hidden="true">⌕</span>
+            <input
+              id="q"
+              type="search"
+              autocomplete="off"
+              spellcheck="false"
+              placeholder="ค้นหาหุ้น (Ticker / ชื่อไทย / อังกฤษ) ..."
+              aria-label="ค้นหาหุ้นด้วย Ticker ชื่อไทย หรือชื่ออังกฤษ"
+            >
+            <button type="button" id="q-clear" class="search-clear" aria-label="ล้างคำค้นหา">✕</button>
+          </div>
+          <div id="search-results" class="search-results" role="listbox" aria-label="ผลการค้นหาหุ้น"></div>
+        </div>
+
+        <button type="button" id="btn-watchlist" class="btn btn-watch" aria-label="เปิดรายการโปรด">
+          <span class="star-ico" aria-hidden="true">★</span>
+          <span>รายการโปรด</span>
+          <span id="wl-count" class="wl-count num">0</span>
+          <span id="wl-dot" class="change-dot" aria-hidden="true"></span>
+        </button>
+
+        <button type="button" id="btn-theme" class="btn btn-theme" aria-label="สลับโหมดสีสว่างหรือมืด">☾</button>
+
+        <div id="hdr-meta" class="hdr-meta" aria-live="polite"></div>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div id="data-note" role="status" hidden></div>
+    <section id="regime-banner" class="regime-hero" aria-label="สถานะตลาดปัจจุบัน">
+      <div class="regime-main">
+        <span class="muted">กำลังโหลดสถานะตลาด (Market Regime)...</span>
+      </div>
+    </section>
+
+    <nav class="tabs" role="navigation" aria-label="เมนูหลัก">
+      <a class="tab active" href="#market" data-tab="market">
+        <span>Market</span>
+      </a>
+      <a class="tab" href="#rotation" data-tab="rotation">
+        <span>Rotation</span>
+      </a>
+      <a class="tab" href="#scanner" data-tab="scanner">
+        <span>Scanner</span>
+        <span id="badge-scanner" class="badge">—</span>
+      </a>
+      <a class="tab" href="#calendar" data-tab="calendar">
+        <span>Calendar</span>
+        <span id="badge-calendar" class="badge">—</span>
+      </a>
+      <a class="tab" href="#track" data-tab="track"><span>Track Record</span></a>
+    </nav>
+
+    <div id="view-root" aria-live="polite">
+      <div class="loading-box">กำลังโหลดข้อมูล SET Scanner...</div>
+    </div>
+  </main>
+
+  <div id="drawer-backdrop" class="drawer-backdrop" aria-hidden="true"></div>
+  <aside id="stock-drawer" class="drawer" role="dialog" aria-modal="true" aria-hidden="true" aria-label="รายละเอียดหลักทรัพย์"></aside>
+  <aside id="watchlist-drawer" class="drawer" role="dialog" aria-modal="true" aria-hidden="true" aria-label="รายการโปรด"></aside>
+
+  <footer class="site-foot" role="contentinfo">
+    <div class="site-foot-inner">
+      <span id="foot-meta">แหล่งข้อมูล: SETSMART Official EOD</span>
+      <span>ผลการคัดกรองตามเกณฑ์ ไม่ใช่คำแนะนำการลงทุน · <a href="styleguide.html">Style Guide</a></span>
+    </div>
+  </footer>
+
+  <script type="module" src="assets/app.js"></script>
+</body>
+</html>
+

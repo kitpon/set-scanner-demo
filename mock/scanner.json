@@ -1,0 +1,216 @@
+{
+  "asof_date": "2026-12-17",
+  "regime_code": "BEAR",
+  "criteria_summary": {
+    "base_rules_th": [
+      "ราคาปิดเหนือเส้นเฉลี่ย 100 วัน และ 200 วัน",
+      "ห่างจุดสูงสุด 52 สัปดาห์ไม่เกิน 15%",
+      "ผลตอบแทน 6 เดือนชนะ SET",
+      "RS-Ratio 14 สัปดาห์ตั้งแต่ 100",
+      "มูลค่าซื้อขายเฉลี่ย 20 วันตามระดับสภาพคล่อง (มาตรฐาน >= 10 ลบ./วัน)"
+    ],
+    "leader_rules_th": [
+      "ห่างจุดสูงสุด 52 สัปดาห์ไม่เกิน 10% (ปัจจัยเทคนิคอันดับ 1 จาก Backtest)",
+      "ไม่ซิ่งเกินควบคุม (6M <= +80% และความผันผวน 60 วัน <= 45%/ปี)",
+      "งบเติบโตแบบ Bank-Aware (ธนาคารใช้กำไรสุทธิ YoY + ROE)",
+      "NVDR สุทธิ 20 วัน > 0 (ต่างชาติซื้อหนุน)",
+      "จัดอันดับด้วย 52W High + NVDR Flow + Low Volatility (จำกัด <= 2 ตัว/กลุ่ม, สูงสุด 9 ตัว)"
+    ]
+  },
+  "tiers": {
+    "standard": {
+      "min_val_m": 10,
+      "n_liquid": 142,
+      "top_leaders": [
+        "BDMS",
+        "CRC",
+        "CBG",
+        "ICHI",
+        "CREDIT",
+        "BCH"
+      ],
+      "pass_capped": [
+        "OSP",
+        "TU"
+      ],
+      "base_pass": [
+        "BDMS",
+        "CRC",
+        "CBG",
+        "ICHI",
+        "CREDIT",
+        "BCH",
+        "OSP",
+        "TU",
+        "BJC",
+        "PR9"
+      ],
+      "watch_ma": [
+        "CPALL",
+        "KBANK"
+      ],
+      "excluded_for_fund_or_nvdr": [
+        {
+          "tk": "BJC",
+          "reason_th": "NVDR 20 วันติดลบ (−48.6 ลบ.)"
+        }
+      ]
+    },
+    "high": {
+      "min_val_m": 50,
+      "n_liquid": 86,
+      "top_leaders": [
+        "BDMS",
+        "CRC",
+        "CBG",
+        "ICHI",
+        "BCH"
+      ],
+      "pass_capped": [
+        "OSP",
+        "TU"
+      ],
+      "base_pass": [
+        "BDMS",
+        "CRC",
+        "CBG",
+        "ICHI",
+        "BCH",
+        "OSP",
+        "TU",
+        "BJC"
+      ],
+      "watch_ma": [
+        "CPALL",
+        "KBANK"
+      ],
+      "excluded_for_fund_or_nvdr": [
+        {
+          "tk": "BJC",
+          "reason_th": "NVDR 20 วันติดลบ (−48.6 ลบ.)"
+        }
+      ]
+    },
+    "broad": {
+      "min_val_m": 3,
+      "n_liquid": 210,
+      "top_leaders": [
+        "BDMS",
+        "CRC",
+        "CBG",
+        "ICHI",
+        "CREDIT",
+        "BCH"
+      ],
+      "pass_capped": [
+        "OSP",
+        "TU"
+      ],
+      "base_pass": [
+        "BDMS",
+        "CRC",
+        "CBG",
+        "ICHI",
+        "CREDIT",
+        "BCH",
+        "OSP",
+        "TU",
+        "BJC",
+        "PR9"
+      ],
+      "watch_ma": [
+        "CPALL",
+        "KBANK"
+      ],
+      "excluded_for_fund_or_nvdr": [
+        {
+          "tk": "BJC",
+          "reason_th": "NVDR 20 วันติดลบ (−48.6 ลบ.)"
+        }
+      ]
+    }
+  },
+  "hero_of_weak": {
+    "weak_sectors_count": 4,
+    "checked_stocks_count": 28,
+    "clean_count": 8,
+    "heroes": [
+      {
+        "tk": "HANA",
+        "sector": "ETRON",
+        "from_hi": -38.4,
+        "nvdr_20d_m": 142.5,
+        "nvdr_buying_dip": true,
+        "pe": 14.2,
+        "pbv": 1.1,
+        "div_yield": 4.8,
+        "fund_note_th": "กำไรสุทธิ Q3 โต +12% YoY · เงินสดสุทธิ · ต่างชาติเริ่มเก็บสวน"
+      },
+      {
+        "tk": "AP",
+        "sector": "PROP",
+        "from_hi": -29.2,
+        "nvdr_20d_m": 112.4,
+        "nvdr_buying_dip": true,
+        "pe": 5.9,
+        "pbv": 0.68,
+        "div_yield": 7.2,
+        "fund_note_th": "P/E 5.9x · ปันผล 7.2% · D/E ต่ำกว่าเกณฑ์ · NVDR บวก"
+      },
+      {
+        "tk": "SCC",
+        "sector": "CONMAT",
+        "from_hi": -31.5,
+        "nvdr_20d_m": 88.0,
+        "nvdr_buying_dip": true,
+        "pe": 18.4,
+        "pbv": 0.72,
+        "div_yield": 4.1,
+        "fund_note_th": "P/BV 0.72x · CFO เป็นบวก · NVDR กลับมาซื้อ"
+      },
+      {
+        "tk": "PTTGC",
+        "sector": "PETRO",
+        "from_hi": -41.0,
+        "nvdr_20d_m": -64.0,
+        "nvdr_buying_dip": false,
+        "pe": 22.0,
+        "pbv": 0.45,
+        "div_yield": 3.5,
+        "fund_note_th": "P/BV 0.45x · งบเริ่มฟื้น แต่ NVDR ยังไม่เข้า"
+      }
+    ],
+    "sector_audit": [
+      {
+        "sector": "ETRON",
+        "sec_3m": -32.9,
+        "checked": 7,
+        "hero": "HANA",
+        "other_clean": [],
+        "rejected": [
+          {
+            "tk": "DELTA",
+            "reasons": [
+              "P/E แพง (>30x)"
+            ]
+          }
+        ]
+      },
+      {
+        "sector": "PETRO",
+        "sec_3m": -21.8,
+        "checked": 8,
+        "hero": "PTTGC",
+        "other_clean": [],
+        "rejected": [
+          {
+            "tk": "IVL",
+            "reasons": [
+              "กำไรสุทธิ TTM ติดลบ"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

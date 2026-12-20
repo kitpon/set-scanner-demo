@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Style Guide · SET Scanner UOBKH Design System</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&amp;family=IBM+Plex+Sans+Thai:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/tokens.css">
+  <link rel="stylesheet" href="assets/base.css">
+  <script>
+    (function () {
+      try {
+        if (localStorage.getItem('set_scanner_theme') === 'dark') {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <header class="topbar" role="banner">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html">
+        <img class="logo" src="assets/logo.png" alt="UOB Kay Hian">
+        <span class="brand-sep" aria-hidden="true"></span>
+        <div class="brand-txt">
+          <h1>SET Scanner · Style Guide</h1>
+          <span class="sub">UOBKH Institutional Terminal Design System (Light Default + Dark Mode)</span>
+        </div>
+      </a>
+
+      <div class="topbar-controls">
+        <a class="btn btn-sm" href="index.html">← กลับหน้าหลัก</a>
+        <button type="button" id="sg-theme-toggle" class="btn btn-primary btn-sm">สลับ Light / Dark Mode</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap" id="sg-root"></main>
+
+  <footer class="site-foot" role="contentinfo">
+    <div class="site-foot-inner">
+      <span>UOBKH Institutional Design Tokens · Single Source of Truth: assets/tokens.css</span>
+      <span>ผลการคัดกรองตามเกณฑ์ ไม่ใช่คำแนะนำการลงทุน</span>
+    </div>
+  </footer>
+
+  <script type="module">
+    import {
+      el,
+      fmtMoneyM,
+      fmtNum,
+      fmtPct,
+      renderBadge,
+      renderFlowBadge,
+      renderKpiStrip,
+      renderPanel,
+      renderQuadBadge,
+      renderQuarterlyChartSvg,
+      renderRangeBar,
+      renderSortableTable,
+      renderSparklineSvg,
+      renderStatusBadge,
+      renderTickerLink,
+      valSignClass,
+    } from './assets/components.js';
+
+    const THEME_KEY = 'set_scanner_theme';
+    const toggleBtn = document.getElementById('sg-theme-toggle');
+
+    function syncThemeBtn() {
+      const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+      toggleBtn.textContent = isDark ? '☀ สลับเป็น Light Mode' : '☾ สลับเป็น Dark Mode';
+    }
+
+    toggleBtn.addEventListener('click', () => {
+      const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+      if (isDark) {
+        document.documentElement.removeAttribute('data-theme');
+        try { localStorage.setItem(THEME_KEY, 'light'); } catch {}
+      } else {
+        document.documentElement.setAttribute('data-theme', 'dark');
+        try { localStorage.setItem(THEME_KEY, 'dark'); } catch {}
+      }
+      syncThemeBtn();
+    });
+    syncThemeBtn();
+
+    const root = document.getElementById('sg-root');
+
+    // 1. Design Token Swatches (rendered purely via CSS variables)
+    const tokenNames = [
+      '--ink', '--ink-strong', '--vino', '--vino-soft',
+      '--gold', '--gold-soft', '--steel', '--up',
+      '--up-soft', '--dn', '--dn-soft', '--warn-bg',
+      '--bg', '--bg-alt', '--line', '--muted',
+      '--q-leading', '--q-weakening', '--q-improving', '--q-lagging',
+    ];
+    const swatchGrid = el(
+      'div',
+      { class: 'swatch-grid' },
+      tokenNames.map((tok) =>
+        el('div', { class: 'swatch' }, [
+          el('div', { class: 'swatch-chip', style: { background: `var(${tok})` } }),
+          el('div', { class: 'swatch-info' }, [
+            el('span', { class: 'name' }, tok),
+          ]),
+        ])
+      )
+    );
+    root.appendChild(renderPanel({ title: '1. Color Tokens (Single Source: tokens.css)', body: swatchGrid }));
+
+    // 2. Market Regime Hero Banners
+    const regimesBox = el('div', {}, [
+      el('div', { class: 'regime-hero regime-bull' }, [
+        el('div', { class: 'regime-main' }, [
+          renderBadge('BULL', 'up'),
+          el('span', { class: 'regime-title' }, 'โหมดตลาดขาขึ้น (Bull)'),
+          el('span', { class: 'regime-guidance' }, 'SET เหนือ SMA200 (+4.2%) · Breadth >SMA200 = 58.4% → โฟกัสหลัก: Quality-Flow Leaders + NVDR'),
+        ]),
+      ]),
+      el('div', { class: 'regime-hero regime-caution' }, [
+        el('div', { class: 'regime-main' }, [
+          renderBadge('CAUTION', 'warn'),
+          el('span', { class: 'regime-title' }, 'โหมดระมัดระวัง (Mixed / Caution)'),
+          el('span', { class: 'regime-guidance' }, 'SET เหนือ SMA200 แต่ Breadth < 35% → คัดเฉพาะตัวนำที่มี NVDR หนุนและคุมขนาดพอร์ต'),
+        ]),
+      ]),
+      el('div', { class: 'regime-hero regime-bear' }, [
+        el('div', { class: 'regime-main' }, [
+          renderBadge('BEAR', 'dn'),
+          el('span', { class: 'regime-title' }, 'โหมดตลาดขาลง (Defensive)'),
+          el('span', { class: 'regime-guidance' }, 'SET ใต้ SMA200 (−2.8%) → ระวังไล่ Momentum · โฟกัสหลัก: เงินสด / ตั้งรับ / Hero of the Weak + NVDR'),
+        ]),
+      ]),
+    ]);
+    root.appendChild(renderPanel({ title: '2. Market Regime Hero Banners', variant: 'vino', body: regimesBox }));
+
+    // 3. Hairline KPI Strip
+    root.appendChild(
+      renderPanel({
+        title: '3. Hairline KPI Strip (.strip) & Numeric Rules',
+        body: [
+          renderKpiStrip([
+            { label: 'SET Index', value: fmtNum(1439.82, 2), sub: fmtPct(0.42, 2), tone: 'pos' },
+            { label: 'SET ex-DELTA (3M)', value: fmtPct(-2.8, 1), sub: 'เทียบ SET −10.2%', tone: 'neg' },
+            { label: 'Foreign Flow 20D', value: fmtMoneyM(-14320, 0, { signed: true }), sub: 'SET 4-Investor Flow', tone: 'neg' },
+            { label: 'ตัวเด่นวันนี้', value: fmtNum(6, 0), sub: 'Quality-Flow + NVDR', tone: 'vino' },
+            { label: 'Missing Value Rule', value: fmtNum(null, 2), sub: 'ห้ามแสดง null / NaN', tone: 'muted' },
+          ]),
+          el('div', { class: 'flowbanner' }, 'Flow Banner (.flowbanner): ผลทดสอบย้อนหลัง 11 ปีบน 26 กลุ่มธุรกิจ SET พบว่าฝั่งขวา (Leading + Weakening) ชนะฝั่งซ้ายเฉลี่ย +1.32% ต่อไตรมาส'),
+        ],
+      })
+    );
+
+    // 4. Structured Panels + Badges + Range Bar + Segmented Control
+    const badgeShowcase = el('div', { class: 'split' }, [
+      renderPanel({
+        title: 'Default Panel (.panel)',
+        subtitle: 'Market Breadth / Tables',
+        body: [
+          el('div', { class: 'toolbar' }, [
+            el('div', { class: 'seg' }, [
+              el('button', { type: 'button', class: 'seg-btn active' }, 'สถาบัน (>= 50 ลบ.)'),
+              el('button', { type: 'button', class: 'seg-btn' }, 'มาตรฐาน (>= 10 ลบ.)'),
+              el('button', { type: 'button', class: 'seg-btn' }, 'กว้าง (>= 3 ลบ.)'),
+            ]),
+          ]),
+          el('div', { class: 'placeholder-chips' }, [
+            renderFlowBadge('strong_in'),
+            renderFlowBadge('in'),
+            renderFlowBadge('buying_dip'),
+            renderFlowBadge('divergence'),
+            renderFlowBadge('out'),
+            renderFlowBadge('high_vol'),
+          ]),
+          el('div', { class: 'placeholder-chips' }, [
+            renderQuadBadge('Leading', { showThai: true }),
+            renderQuadBadge('Weakening', { showThai: true }),
+            renderQuadBadge('Improving', { showThai: true }),
+            renderQuadBadge('Lagging', { showThai: true }),
+          ]),
+          el('div', { class: 'placeholder-chips' }, [
+            renderStatusBadge('top'),
+            renderStatusBadge('pass'),
+            renderStatusBadge('base'),
+            renderStatusBadge('watch_ma'),
+            renderStatusBadge('none', true),
+          ]),
+        ],
+      }),
+      renderPanel({
+        title: 'Gold Panel (.panel.gold)',
+        subtitle: 'Hero of the Weak / Track Record',
+        variant: 'gold',
+        body: [
+          el('p', { class: 'strong' }, '52W Range Bar (.rb) & 6M Sparkline + Dashed SMA100:'),
+          el('div', { class: 'toolbar' }, [
+            renderRangeBar(17.5, 22.3, 20.55, { fromHi: -7.8 }),
+            renderRangeBar(24.8, 43.0, 26.5, { fromHi: -38.4 }),
+          ]),
+          el('div', { class: 'spark-box' }, [
+            renderSparklineSvg(
+              [18.1, 18.4, 18.2, 18.9, 19.3, 19.8, 19.5, 20.1, 20.8, 20.4, 21.0, 20.55],
+              { width: 420, height: 68, sma: 19.6 }
+            ),
+          ]),
+        ],
+      }),
+    ]);
+    root.appendChild(badgeShowcase);
+
+    // 5. 8Q Revenue/NP Chart (Normal vs Bank-Aware)
+    const sampleQ = [
+      { q: 'Q4/24', rev_m: 18200, np_m: 2410 },
+      { q: 'Q1/25', rev_m: 18900, np_m: 2580 },
+      { q: 'Q2/25', rev_m: 19400, np_m: 2690 },
+      { q: 'Q3/25', rev_m: 20100, np_m: 2820 },
+      { q: 'Q4/25', rev_m: 20800, np_m: 2950 },
+      { q: 'Q1/26', rev_m: 21200, np_m: 3100 },
+      { q: 'Q2/26', rev_m: 21800, np_m: 3240 },
+      { q: 'Q3/26', rev_m: 22500, np_m: 3420 },
+    ];
+    root.appendChild(
+      el('div', { class: 'split' }, [
+        renderPanel({
+          title: '5A. 8Q Revenue & Net Profit (Non-Bank)',
+          body: renderQuarterlyChartSvg(sampleQ, { isBank: false }),
+        }),
+        renderPanel({
+          title: '5B. 8Q Net Profit Only (Bank-Aware)',
+          variant: 'gold',
+          body: renderQuarterlyChartSvg(
+            sampleQ.map((r) => ({ q: r.q, rev_m: null, np_m: r.np_m })),
+            { isBank: true }
+          ),
+        }),
+      ])
+    );
+
+    // 6. Interactive Sortable Table
+    const sampleRows = [
+      { tk: 'BDMS', sec: 'HELTH', px: 20.55, chg_1d: 1.8, lo52: 17.5, hi52: 22.3, from_hi: -7.8, nvdr_20d_m: 2122.4, flow: 'strong_in', st: 'top', is_hero: false },
+      { tk: 'CREDIT', sec: 'BANK', px: 25.6, chg_1d: 2.9, lo52: 16.2, hi52: 27.3, from_hi: -6.2, nvdr_20d_m: 180.5, flow: 'strong_in', st: 'top', is_hero: false },
+      { tk: 'BJC', sec: 'COMM', px: 20.9, chg_1d: -0.5, lo52: 13.5, hi52: 22.2, from_hi: -5.9, nvdr_20d_m: -48.6, flow: 'divergence', st: 'base', is_hero: false },
+      { tk: 'HANA', sec: 'ETRON', px: 26.5, chg_1d: -2.4, lo52: 24.8, hi52: 43.0, from_hi: -38.4, nvdr_20d_m: 142.5, flow: 'buying_dip', st: 'none', is_hero: true },
+    ];
+    root.appendChild(
+      renderPanel({
+        title: '6. Interactive Sortable Table (คลิกหัวคอลัมน์เพื่อเรียงลำดับ)',
+        variant: 'vino',
+        flush: true,
+        body: renderSortableTable({
+          columns: [
+            { key: 'tk', label: 'Ticker', render: (r) => renderTickerLink(r.tk) },
+            { key: 'sec', label: 'Sector' },
+            { key: 'px', label: 'ราคา', numeric: true, render: (r) => fmtNum(r.px, 2) },
+            { key: 'chg_1d', label: '1D%', numeric: true, render: (r) => el('span', { class: valSignClass(r.chg_1d) }, fmtPct(r.chg_1d, 1)) },
+            { key: 'from_hi', label: '52W Range', numeric: true, render: (r) => renderRangeBar(r.lo52, r.hi52, r.px, { fromHi: r.from_hi }) },
+            { key: 'nvdr_20d_m', label: 'NVDR 20D (ลบ.)', numeric: true, render: (r) => el('span', { class: valSignClass(r.nvdr_20d_m) }, fmtMoneyM(r.nvdr_20d_m, 1, { signed: true, unit: '' })) },
+            { key: 'flow', label: 'Flow', sortable: false, render: (r) => renderFlowBadge(r.flow) },
+            { key: 'st', label: 'สถานะ', sortable: false, render: (r) => renderStatusBadge(r.st, r.is_hero) },
+          ],
+          rows: sampleRows,
+          defaultSort: { key: 'nvdr_20d_m', dir: 'desc' },
+        }),
+      })
+    );
+  </script>
+</body>
+</html>

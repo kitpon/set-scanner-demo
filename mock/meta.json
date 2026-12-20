@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0",
+  "asof_date": "2026-12-17",
+  "asof_th": "17 ธ.ค. 2026",
+  "prev_date": "2026-12-15",
+  "built_at": "2026-12-18T07:15:30+07:00",
+  "data_mode": "official",
+  "set_index": {
+    "close": 1439.82,
+    "chg_1d_pct": 0.42,
+    "turnover_m": 43238.0
+  },
+  "regime": {
+    "code": "BEAR",
+    "label_th": "โหมดตลาดขาลง (Defensive)",
+    "set_vs_sma200_pct": -2.8,
+    "breadth_sma200_pct": 35.5,
+    "guidance_th": "SET อยู่ใต้เส้นเฉลี่ย 200 วัน — โมเมนตัมเสี่ยงสูง แนะนำโฟกัสเงินสด / ตั้งรับ / Hero of the Weak + NVDR"
+  },
+  "counts": {
+    "universe_common": 865,
+    "liquid_standard": 142,
+    "top_leaders": 6,
+    "base_pass": 10,
+    "hero_of_weak": 4
+  },
+  "watchlist_changes": {
+    "top_in": [
+      "CBG",
+      "CREDIT"
+    ],
+    "top_out": [
+      "BJC"
+    ],
+    "base_in": [
+      "BDMS",
+      "PR9"
+    ],
+    "base_out": [
+      "AP"
+    ],
+    "hero_in": [
+      "HANA"
+    ],
+    "hero_out": []
+  },
+  "phase2_enabled": {
+    "calendar": false,
+    "insider_59_2": false,
+    "cash_balance": false
+  }
+}
