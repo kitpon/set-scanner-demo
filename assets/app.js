@@ -196,11 +196,11 @@ async function tryFetchJson(url) {
 
 async function resolveDataBaseAndMeta() {
   const params = new URLSearchParams(window.location.search);
-  const forceMock = true;
+  const forceMock = params.get('mock') === '1' || params.get('mock') === 'true';
 
   const candidates = forceMock
     ? [
-        
+        { base: '../mock', isMock: true },
         { base: './mock', isMock: true },
       ]
     : [{ base: './data', isMock: false }];
@@ -1515,4 +1515,3 @@ if (typeof window !== 'undefined' && typeof document !== 'undefined' && typeof d
     init();
   }
 }
-

@@ -1,0 +1,1524 @@
+{
+  "asof_date": "2026-12-17",
+  "selections": {
+    "leaders": [
+      "ICHI",
+      "ITC",
+      "BCH",
+      "EGCO",
+      "XO",
+      "CREDIT",
+      "SCGD",
+      "SJWD",
+      "HUMAN"
+    ],
+    "heroes": [
+      "TTA",
+      "TEAM",
+      "EASTW"
+    ],
+    "watch": [
+      "PTTGC",
+      "STGT",
+      "UKEM"
+    ]
+  },
+  "selection_history": {
+    "2026-09-17": {
+      "leaders": [
+        "ITC",
+        "TTB",
+        "KBANK",
+        "TIPH",
+        "SCC",
+        "TU",
+        "AKR",
+        "CENTEL",
+        "PRM"
+      ],
+      "heroes": [],
+      "watch": [
+        "BWG"
+      ]
+    },
+    "2026-09-18": {
+      "leaders": [
+        "TTB",
+        "SCC",
+        "CENTEL",
+        "KBANK",
+        "CBG",
+        "TASCO",
+        "TU",
+        "RCL",
+        "PTTGC"
+      ],
+      "heroes": [
+        "SISB"
+      ],
+      "watch": []
+    },
+    "2026-09-21": {
+      "leaders": [
+        "SCC",
+        "TTB",
+        "KBANK",
+        "TU",
+        "AKR",
+        "CENTEL",
+        "STECON",
+        "TASCO",
+        "PRM"
+      ],
+      "heroes": [
+        "SISB"
+      ],
+      "watch": []
+    },
+    "2026-09-22": {
+      "leaders": [
+        "SCC",
+        "KBANK",
+        "TTB",
+        "TU",
+        "TVO",
+        "CENTEL",
+        "PTT",
+        "PTTGC",
+        "BBGI"
+      ],
+      "heroes": [
+        "SISB"
+      ],
+      "watch": []
+    },
+    "2026-09-23": {
+      "leaders": [
+        "SCC",
+        "TVO",
+        "KBANK",
+        "TTB",
+        "PTTGC",
+        "CENTEL",
+        "BBGI",
+        "PTT",
+        "TU"
+      ],
+      "heroes": [],
+      "watch": []
+    },
+    "2026-09-24": {
+      "leaders": [
+        "PTT",
+        "TVO",
+        "SCC",
+        "TTB",
+        "PTTGC",
+        "CENTEL",
+        "TU",
+        "KBANK",
+        "TOA"
+      ],
+      "heroes": [],
+      "watch": []
+    },
+    "2026-09-25": {
+      "leaders": [
+        "PTT",
+        "TVO",
+        "AKR",
+        "KBANK",
+        "CENTEL",
+        "SCC",
+        "TOA",
+        "STECON",
+        "PTTGC"
+      ],
+      "heroes": [],
+      "watch": []
+    },
+    "2026-09-28": {
+      "leaders": [
+        "TVO",
+        "CENTEL",
+        "KBANK",
+        "SCC",
+        "AKR",
+        "BA",
+        "STECON",
+        "BBGI",
+        "TOA"
+      ],
+      "heroes": [],
+      "watch": []
+    },
+    "2026-09-29": {
+      "leaders": [
+        "TVO",
+        "CENTEL",
+        "AKR",
+        "STECON",
+        "TOA",
+        "TASCO",
+        "BA",
+        "BBGI",
+        "PTTGC"
+      ],
+      "heroes": [],
+      "watch": []
+    },
+    "2026-09-30": {
+      "leaders": [
+        "CENTEL",
+        "BA",
+        "TVO",
+        "AKR",
+        "PTTGC",
+        "TASCO",
+        "STECON",
+        "AWC",
+        "TTB"
+      ],
+      "heroes": [],
+      "watch": []
+    },
+    "2026-10-01": {
+      "leaders": [
+        "TVO",
+        "CENTEL",
+        "BA",
+        "AKR",
+        "TASCO",
+        "PTTGC",
+        "TTB",
+        "AWC",
+        "STECON"
+      ],
+      "heroes": [],
+      "watch": []
+    },
+    "2026-10-02": {
+      "leaders": [
+        "NEO",
+        "TVO",
+        "BA",
+        "PTTGC",
+        "CENTEL",
+        "AKR",
+        "BBGI",
+        "TASCO",
+        "STECON"
+      ],
+      "heroes": [],
+      "watch": []
+    },
+    "2026-10-05": {
+      "leaders": [
+        "NEO",
+        "TVO",
+        "AKR",
+        "BA",
+        "CENTEL",
+        "PTTGC",
+        "TASCO",
+        "STECON"
+      ],
+      "heroes": [
+        "BWG"
+      ],
+      "watch": []
+    },
+    "2026-10-06": {
+      "leaders": [
+        "NEO",
+        "TVO",
+        "AKR",
+        "TASCO",
+        "CENTEL",
+        "BA",
+        "PTTGC",
+        "STECON"
+      ],
+      "heroes": [
+        "BWG"
+      ],
+      "watch": []
+    },
+    "2026-10-07": {
+      "leaders": [
+        "NEO",
+        "TVO",
+        "BA",
+        "STA",
+        "CENTEL",
+        "AKR",
+        "TISCO",
+        "PTTGC",
+        "TASCO"
+      ],
+      "heroes": [],
+      "watch": []
+    },
+    "2026-10-08": {
+      "leaders": [
+        "NEO",
+        "TVO",
+        "AKR",
+        "BA",
+        "CENTEL",
+        "PTTGC",
+        "TASCO",
+        "STA",
+        "TISCO"
+      ],
+      "heroes": [],
+      "watch": []
+    },
+    "2026-10-09": {
+      "leaders": [
+        "NEO",
+        "TVO",
+        "TASCO",
+        "BA",
+        "STA",
+        "CHG",
+        "BBGI",
+        "PTTGC",
+        "SIS"
+      ],
+      "heroes": [
+        "BWG"
+      ],
+      "watch": []
+    },
+    "2026-10-12": {
+      "leaders": [
+        "NEO",
+        "TVO",
+        "KLINIQ",
+        "BA",
+        "TASCO",
+        "BBGI",
+        "SIS",
+        "AKR",
+        "CHG"
+      ],
+      "heroes": [
+        "DITTO",
+        "SISB"
+      ],
+      "watch": []
+    },
+    "2026-10-14": {
+      "leaders": [
+        "TVO",
+        "NEO",
+        "KLINIQ",
+        "SCC",
+        "BBGI",
+        "BA",
+        "TASCO",
+        "SIS",
+        "STA"
+      ],
+      "heroes": [
+        "SISB"
+      ],
+      "watch": [
+        "HUMAN",
+        "MGC",
+        "MTC"
+      ]
+    },
+    "2026-10-15": {
+      "leaders": [
+        "TVO",
+        "NEO",
+        "KLINIQ",
+        "SCC",
+        "TASCO",
+        "BA",
+        "BBGI",
+        "RATCH",
+        "SIS"
+      ],
+      "heroes": [
+        "SISB",
+        "DITTO"
+      ],
+      "watch": [
+        "MGC"
+      ]
+    },
+    "2026-10-19": {
+      "leaders": [
+        "TVO",
+        "KLINIQ",
+        "BA",
+        "SCC",
+        "NEO",
+        "STA",
+        "TASCO",
+        "RATCH",
+        "SIS"
+      ],
+      "heroes": [
+        "SISB"
+      ],
+      "watch": []
+    },
+    "2026-10-20": {
+      "leaders": [
+        "TVO",
+        "PTTEP",
+        "NEO",
+        "KLINIQ",
+        "STA",
+        "TASCO",
+        "SCC",
+        "ITC",
+        "BA"
+      ],
+      "heroes": [
+        "SISB"
+      ],
+      "watch": []
+    },
+    "2026-10-21": {
+      "leaders": [
+        "TVO",
+        "KLINIQ",
+        "PTTEP",
+        "OSP",
+        "NEO",
+        "BA",
+        "STA",
+        "RATCH",
+        "SCC"
+      ],
+      "heroes": [
+        "SISB"
+      ],
+      "watch": []
+    },
+    "2026-10-22": {
+      "leaders": [
+        "PTTEP",
+        "TVO",
+        "KLINIQ",
+        "OSP",
+        "CRC",
+        "RATCH",
+        "NEO",
+        "BA",
+        "SCC"
+      ],
+      "heroes": [
+        "SISB"
+      ],
+      "watch": [
+        "MGC",
+        "SAWAD"
+      ]
+    },
+    "2026-10-26": {
+      "leaders": [
+        "TVO",
+        "PTTEP",
+        "KLINIQ",
+        "KKP",
+        "OSP",
+        "CRC",
+        "BA",
+        "RATCH",
+        "STA"
+      ],
+      "heroes": [
+        "SISB"
+      ],
+      "watch": [
+        "MGC"
+      ]
+    },
+    "2026-10-27": {
+      "leaders": [
+        "PTTEP",
+        "OSP",
+        "TVO",
+        "KKP",
+        "KLINIQ",
+        "STA",
+        "SCC",
+        "CRC",
+        "RATCH"
+      ],
+      "heroes": [
+        "SISB"
+      ],
+      "watch": [
+        "MGC"
+      ]
+    },
+    "2026-10-28": {
+      "leaders": [
+        "PTTEP",
+        "OSP",
+        "KKP",
+        "TVO",
+        "SCC",
+        "KBANK",
+        "KLINIQ",
+        "CRC",
+        "RATCH"
+      ],
+      "heroes": [
+        "SISB"
+      ],
+      "watch": []
+    },
+    "2026-10-29": {
+      "leaders": [
+        "PTTEP",
+        "KKP",
+        "OSP",
+        "TTW",
+        "TVO",
+        "KLINIQ",
+        "CREDIT",
+        "CRC",
+        "NEO"
+      ],
+      "heroes": [
+        "SISB"
+      ],
+      "watch": []
+    },
+    "2026-10-30": {
+      "leaders": [
+        "PTTEP",
+        "OSP",
+        "KKP",
+        "KLINIQ",
+        "CRC",
+        "TVO",
+        "BH",
+        "CREDIT",
+        "RATCH"
+      ],
+      "heroes": [
+        "SISB"
+      ],
+      "watch": [
+        "MTC"
+      ]
+    },
+    "2026-11-02": {
+      "leaders": [
+        "OSP",
+        "TVO",
+        "PTTEP",
+        "CRC",
+        "CREDIT",
+        "KLINIQ",
+        "RATCH",
+        "KKP",
+        "BH"
+      ],
+      "heroes": [
+        "SISB",
+        "DITTO"
+      ],
+      "watch": []
+    },
+    "2026-11-03": {
+      "leaders": [
+        "TVO",
+        "OSP",
+        "TTW",
+        "CRC",
+        "BH",
+        "PTTEP",
+        "KLINIQ",
+        "KKP",
+        "SJWD"
+      ],
+      "heroes": [
+        "SISB",
+        "DITTO"
+      ],
+      "watch": [
+        "MTC"
+      ]
+    },
+    "2026-11-04": {
+      "leaders": [
+        "OSP",
+        "TVO",
+        "TTW",
+        "SJWD",
+        "KLINIQ",
+        "CRC",
+        "BH",
+        "TOA",
+        "KKP"
+      ],
+      "heroes": [
+        "SISB",
+        "DITTO"
+      ],
+      "watch": []
+    },
+    "2026-11-05": {
+      "leaders": [
+        "OSP",
+        "TVO",
+        "CPN",
+        "BH",
+        "KLINIQ",
+        "CREDIT",
+        "TOA",
+        "AWC",
+        "SJWD"
+      ],
+      "heroes": [
+        "SISB"
+      ],
+      "watch": []
+    },
+    "2026-11-06": {
+      "leaders": [
+        "OSP",
+        "TVO",
+        "KLINIQ",
+        "SJWD",
+        "TOA",
+        "CREDIT",
+        "AWC",
+        "CRC",
+        "KKP"
+      ],
+      "heroes": [
+        "SISB",
+        "DITTO"
+      ],
+      "watch": []
+    },
+    "2026-11-09": {
+      "leaders": [
+        "OSP",
+        "TVO",
+        "CPN",
+        "TOA",
+        "KLINIQ",
+        "CREDIT",
+        "SJWD",
+        "BH",
+        "AWC"
+      ],
+      "heroes": [
+        "SISB",
+        "SAWAD"
+      ],
+      "watch": []
+    },
+    "2026-11-10": {
+      "leaders": [
+        "OSP",
+        "CPN",
+        "TVO",
+        "KLINIQ",
+        "TOA",
+        "TTW",
+        "GULF",
+        "SJWD",
+        "AWC"
+      ],
+      "heroes": [
+        "SISB",
+        "DITTO"
+      ],
+      "watch": []
+    },
+    "2026-11-11": {
+      "leaders": [
+        "OSP",
+        "CPN",
+        "KLINIQ",
+        "TVO",
+        "TOA",
+        "GULF",
+        "SJWD",
+        "BDMS",
+        "BA"
+      ],
+      "heroes": [
+        "SISB"
+      ],
+      "watch": []
+    },
+    "2026-11-12": {
+      "leaders": [
+        "OSP",
+        "CPN",
+        "TVO",
+        "KLINIQ",
+        "CRC",
+        "TOA",
+        "GULF",
+        "BA",
+        "SJWD"
+      ],
+      "heroes": [
+        "SISB"
+      ],
+      "watch": []
+    },
+    "2026-11-13": {
+      "leaders": [
+        "TVO",
+        "CPN",
+        "OSP",
+        "KLINIQ",
+        "CRC",
+        "TOA",
+        "CPALL",
+        "CREDIT",
+        "SJWD"
+      ],
+      "heroes": [
+        "SISB"
+      ],
+      "watch": []
+    },
+    "2026-11-16": {
+      "leaders": [
+        "CPN",
+        "OSP",
+        "CRC",
+        "CREDIT",
+        "CENTEL",
+        "KLINIQ",
+        "SJWD",
+        "CPALL",
+        "TVO"
+      ],
+      "heroes": [
+        "SISB"
+      ],
+      "watch": []
+    },
+    "2026-11-17": {
+      "leaders": [
+        "OSP",
+        "CPN",
+        "CHG",
+        "SJWD",
+        "CRC",
+        "CPALL",
+        "BDMS",
+        "CREDIT",
+        "CENTEL"
+      ],
+      "heroes": [
+        "SISB"
+      ],
+      "watch": [
+        "ADB",
+        "FORTH",
+        "TEAM"
+      ]
+    },
+    "2026-11-18": {
+      "leaders": [
+        "CHG",
+        "OSP",
+        "CPN",
+        "CREDIT",
+        "SJWD",
+        "CPALL",
+        "TOA",
+        "KLINIQ",
+        "CRC"
+      ],
+      "heroes": [
+        "SISB",
+        "ADB"
+      ],
+      "watch": [
+        "FORTH"
+      ]
+    },
+    "2026-11-19": {
+      "leaders": [
+        "ICHI",
+        "EGCO",
+        "CHG",
+        "OSP",
+        "SJWD",
+        "SCGD",
+        "CREDIT",
+        "MAJOR",
+        "CPALL"
+      ],
+      "heroes": [],
+      "watch": [
+        "HUMAN",
+        "UKEM"
+      ]
+    },
+    "2026-11-20": {
+      "leaders": [
+        "ICHI",
+        "CHG",
+        "EGCO",
+        "SJWD",
+        "OSP",
+        "SCGD",
+        "BDMS",
+        "CPALL",
+        "CREDIT"
+      ],
+      "heroes": [
+        "TTA"
+      ],
+      "watch": [
+        "HUMAN",
+        "STGT",
+        "UKEM"
+      ]
+    },
+    "2026-11-23": {
+      "leaders": [
+        "ICHI",
+        "CHG",
+        "BCH",
+        "EGCO",
+        "SJWD",
+        "CPALL",
+        "CREDIT",
+        "OSP",
+        "MAJOR"
+      ],
+      "heroes": [
+        "TTA"
+      ],
+      "watch": [
+        "DITTO",
+        "STGT",
+        "UKEM"
+      ]
+    },
+    "2026-11-24": {
+      "leaders": [
+        "CHG",
+        "ICHI",
+        "BCH",
+        "EGCO",
+        "MAJOR",
+        "SCGD",
+        "OSP",
+        "CREDIT",
+        "CPALL"
+      ],
+      "heroes": [
+        "TTA"
+      ],
+      "watch": [
+        "JMART",
+        "STGT",
+        "TEAM",
+        "UKEM"
+      ]
+    },
+    "2026-11-25": {
+      "leaders": [
+        "CHG",
+        "ICHI",
+        "XO",
+        "OSP",
+        "BCH",
+        "MAJOR",
+        "CPALL",
+        "SCGD",
+        "CREDIT"
+      ],
+      "heroes": [
+        "TTA",
+        "TEAM"
+      ],
+      "watch": [
+        "JMART",
+        "NCAP",
+        "STGT",
+        "UKEM"
+      ]
+    },
+    "2026-11-26": {
+      "leaders": [
+        "ICHI",
+        "CHG",
+        "XO",
+        "MAJOR",
+        "SCGD",
+        "BCH",
+        "OSP",
+        "CPALL",
+        "CREDIT"
+      ],
+      "heroes": [
+        "SPRC",
+        "PTTGC",
+        "TTA",
+        "TEAM",
+        "NCAP"
+      ],
+      "watch": [
+        "AMATA",
+        "JMART",
+        "SRICHA",
+        "STGT",
+        "UKEM"
+      ]
+    },
+    "2026-11-27": {
+      "leaders": [
+        "ICHI",
+        "CHG",
+        "XO",
+        "MAJOR",
+        "SCGD",
+        "BCH",
+        "OSP",
+        "EGCO",
+        "CPALL"
+      ],
+      "heroes": [
+        "TEAM"
+      ],
+      "watch": [
+        "JMART",
+        "NCAP",
+        "STGT",
+        "UKEM"
+      ]
+    },
+    "2026-11-30": {
+      "leaders": [
+        "ICHI",
+        "XO",
+        "CHG",
+        "SJWD",
+        "MAJOR",
+        "CPALL",
+        "EGCO",
+        "OSP",
+        "CRC"
+      ],
+      "heroes": [
+        "JMART",
+        "TEAM",
+        "NCAP"
+      ],
+      "watch": [
+        "STGT",
+        "TRT"
+      ]
+    },
+    "2026-12-01": {
+      "leaders": [
+        "ICHI",
+        "CHG",
+        "XO",
+        "KCG",
+        "SJWD",
+        "MAJOR",
+        "CREDIT",
+        "BCH",
+        "SCGD"
+      ],
+      "heroes": [
+        "JMART"
+      ],
+      "watch": [
+        "PTTGC",
+        "STGT",
+        "TEAM",
+        "TRT"
+      ]
+    },
+    "2026-12-02": {
+      "leaders": [
+        "ICHI",
+        "CHG",
+        "OSP",
+        "XO",
+        "CREDIT",
+        "CPALL",
+        "EGCO",
+        "MAJOR",
+        "BCH"
+      ],
+      "heroes": [
+        "TEAM",
+        "JMART"
+      ],
+      "watch": [
+        "PTTGC",
+        "STGT",
+        "TRT"
+      ]
+    },
+    "2026-12-03": {
+      "leaders": [
+        "ICHI",
+        "KCG",
+        "XO",
+        "CREDIT",
+        "CHG",
+        "CPAXT",
+        "MAJOR",
+        "SCGD",
+        "EGCO"
+      ],
+      "heroes": [
+        "BBIK"
+      ],
+      "watch": [
+        "PTTGC",
+        "STGT",
+        "TRT"
+      ]
+    },
+    "2026-12-04": {
+      "leaders": [
+        "ICHI",
+        "KCG",
+        "CREDIT",
+        "CHG",
+        "SJWD",
+        "CPAXT",
+        "MAJOR",
+        "CPALL",
+        "XO"
+      ],
+      "heroes": [],
+      "watch": [
+        "PTTGC",
+        "STGT",
+        "TRT"
+      ]
+    },
+    "2026-12-08": {
+      "leaders": [
+        "ICHI",
+        "CREDIT",
+        "CHG",
+        "BCH",
+        "TU",
+        "MAJOR",
+        "CPALL",
+        "CPAXT",
+        "CENTEL"
+      ],
+      "heroes": [
+        "JMART"
+      ],
+      "watch": [
+        "PTTGC",
+        "STGT",
+        "TRT"
+      ]
+    },
+    "2026-12-09": {
+      "leaders": [
+        "ICHI",
+        "BCH",
+        "CHG",
+        "TU",
+        "CREDIT",
+        "EGCO",
+        "SCGD",
+        "XO",
+        "CPAXT"
+      ],
+      "heroes": [
+        "TEAM"
+      ],
+      "watch": [
+        "JMART",
+        "PTTGC",
+        "STGT",
+        "TRT"
+      ]
+    },
+    "2026-12-11": {
+      "leaders": [
+        "ICHI",
+        "KCG",
+        "XO",
+        "BCH",
+        "EGCO",
+        "CREDIT",
+        "CHG",
+        "CPALL",
+        "SCGD"
+      ],
+      "heroes": [
+        "SPRC",
+        "JMART"
+      ],
+      "watch": [
+        "PTTGC",
+        "STGT",
+        "TEAM",
+        "TRT"
+      ]
+    },
+    "2026-12-14": {
+      "leaders": [
+        "KCG",
+        "ICHI",
+        "BCH",
+        "EGCO",
+        "CREDIT",
+        "CHG",
+        "SCGD",
+        "XO",
+        "CPALL"
+      ],
+      "heroes": [
+        "TEAM"
+      ],
+      "watch": [
+        "EASTW",
+        "PTTGC",
+        "STGT",
+        "TRT"
+      ]
+    },
+    "2026-12-15": {
+      "leaders": [
+        "ICHI",
+        "EGCO",
+        "BCH",
+        "ITC",
+        "CREDIT",
+        "XO",
+        "CHG",
+        "SCGD",
+        "SJWD"
+      ],
+      "heroes": [
+        "TTA",
+        "SPRC",
+        "TEAM"
+      ],
+      "watch": [
+        "PTTGC",
+        "STGT",
+        "TRT"
+      ]
+    },
+    "2026-12-17": {
+      "leaders": [
+        "ICHI",
+        "ITC",
+        "BCH",
+        "EGCO",
+        "XO",
+        "CREDIT",
+        "SCGD",
+        "SJWD",
+        "HUMAN"
+      ],
+      "heroes": [
+        "TTA",
+        "TEAM",
+        "EASTW"
+      ],
+      "watch": [
+        "PTTGC",
+        "STGT",
+        "UKEM"
+      ]
+    }
+  },
+  "cost_pct": 0.35,
+  "rebal_days": 21,
+  "sample_step": 5,
+  "period_label": "ม.ค. 2019 – พ.ย. 2026 (8 ปี · 947 หุ้น รวม Delisted 82 บริษัท)",
+  "methodology_note_th": "รวมหุ้น Delisted 82 บริษัท · สมมติวันรู้งบหลังสิ้นงวด 50/65 วัน · คัดทุก 5 วันทำการ · เข้าราคาปิดวันซื้อขายถัดไป · เทียบ SET ไม่รวมปันผล · หักต้นทุน 0.35% ต่อรอบ ยกเว้น SET และช่องก่อนต้นทุน · ไม่ได้ซื้อเมื่อไม่มีราคาเข้า ใช้ราคาล่าสุดหากไม่มีราคาวันออก · ช่วงถือซ้อนกัน",
+  "signal_buckets_1m": [
+    {
+      "id": "hero_nvdr",
+      "label": "Hero ยืนยัน · NVDR บวก",
+      "n": 711,
+      "n_3m": 704,
+      "unfilled": 0,
+      "gross_1m": 1.02,
+      "win_1m": 49.8,
+      "med_ex_1m": -0.12,
+      "mean_ex_1m": 0.67,
+      "win_3m": 41.2,
+      "mean_ex_3m": -0.56
+    },
+    {
+      "id": "watch",
+      "label": "เฝ้าดู · ยังไม่ยืนยัน",
+      "n": 728,
+      "n_3m": 727,
+      "unfilled": 0,
+      "gross_1m": 0.42,
+      "win_1m": 43.7,
+      "med_ex_1m": -1.32,
+      "mean_ex_1m": 0.07,
+      "win_3m": 42.9,
+      "mean_ex_3m": -1.04
+    },
+    {
+      "id": "leaders_nvdr",
+      "label": "Leader ที่แสดง · มาตรฐาน",
+      "n": 2816,
+      "n_3m": 2735,
+      "unfilled": 0,
+      "gross_1m": 0.69,
+      "win_1m": 47.4,
+      "med_ex_1m": -0.44,
+      "mean_ex_1m": 0.34,
+      "win_3m": 46.2,
+      "mean_ex_3m": 0.55
+    },
+    {
+      "id": "base_pass",
+      "label": "ผ่านเกณฑ์ฐาน",
+      "n": 21644,
+      "n_3m": 21088,
+      "unfilled": 1,
+      "gross_1m": 0.93,
+      "win_1m": 44.5,
+      "med_ex_1m": -1.24,
+      "mean_ex_1m": 0.58,
+      "win_3m": 42.9,
+      "mean_ex_3m": 1.61
+    },
+    {
+      "id": "not_pass",
+      "label": "ไม่ผ่านเกณฑ์ฐาน",
+      "n": 64622,
+      "n_3m": 63761,
+      "unfilled": 7,
+      "gross_1m": -0.48,
+      "win_1m": 41.2,
+      "med_ex_1m": -1.64,
+      "mean_ex_1m": -0.83,
+      "win_3m": 39.1,
+      "mean_ex_3m": -1.61
+    }
+  ],
+  "portfolios": [
+    {
+      "name": "Benchmark: .SET Index (0 cost)",
+      "cagr": -0.9,
+      "max_dd": -39.9,
+      "win_m": null,
+      "is_tot": 7.8,
+      "oos_tot": -13.6
+    },
+    {
+      "name": "Thai Quality-Flow + Cash (SET<=SMA200)",
+      "cagr": 2.84,
+      "max_dd": -23.1,
+      "win_m": 53.8,
+      "is_tot": 29.0,
+      "oos_tot": -3.4
+    },
+    {
+      "name": "Hero of the Weak + NVDR>0",
+      "cagr": 9.5,
+      "max_dd": -32.1,
+      "win_m": 54.9,
+      "is_tot": 78.8,
+      "oos_tot": 14.3
+    },
+    {
+      "name": "Dual-Engine Barbell (Bull->Leaders | Bear->Hero)",
+      "cagr": 9.81,
+      "max_dd": -36.9,
+      "win_m": 57.1,
+      "is_tot": 103.2,
+      "oos_tot": 2.9
+    }
+  ],
+  "recent_signals": [
+    {
+      "signal_date": "2026-12-17",
+      "entry_date": null,
+      "tk": "SJWD",
+      "sector": "TRANS",
+      "engine": "Leader",
+      "ex_1m": null,
+      "ex_to_date": null
+    },
+    {
+      "signal_date": "2026-12-17",
+      "entry_date": null,
+      "tk": "ITC",
+      "sector": "FOOD",
+      "engine": "Leader",
+      "ex_1m": null,
+      "ex_to_date": null
+    },
+    {
+      "signal_date": "2026-12-17",
+      "entry_date": null,
+      "tk": "HUMAN",
+      "sector": "ICT",
+      "engine": "Leader",
+      "ex_1m": null,
+      "ex_to_date": null
+    },
+    {
+      "signal_date": "2026-12-17",
+      "entry_date": null,
+      "tk": "TTA",
+      "sector": "TRANS",
+      "engine": "Hero",
+      "ex_1m": null,
+      "ex_to_date": null
+    },
+    {
+      "signal_date": "2026-12-17",
+      "entry_date": null,
+      "tk": "EASTW",
+      "sector": "ENERG",
+      "engine": "Hero",
+      "ex_1m": null,
+      "ex_to_date": null
+    },
+    {
+      "signal_date": "2026-12-09",
+      "entry_date": "2026-12-11",
+      "tk": "TU",
+      "sector": "FOOD",
+      "engine": "Leader",
+      "ex_1m": null,
+      "ex_to_date": -4.8
+    },
+    {
+      "signal_date": "2026-12-09",
+      "entry_date": "2026-12-11",
+      "tk": "EGCO",
+      "sector": "ENERG",
+      "engine": "Leader",
+      "ex_1m": null,
+      "ex_to_date": -1.0
+    },
+    {
+      "signal_date": "2026-12-09",
+      "entry_date": "2026-12-11",
+      "tk": "CPAXT",
+      "sector": "COMM",
+      "engine": "Leader",
+      "ex_1m": null,
+      "ex_to_date": -4.9
+    },
+    {
+      "signal_date": "2026-12-09",
+      "entry_date": "2026-12-11",
+      "tk": "TEAM",
+      "sector": "ETRON",
+      "engine": "Hero",
+      "ex_1m": null,
+      "ex_to_date": 3.8
+    },
+    {
+      "signal_date": "2026-12-01",
+      "entry_date": "2026-12-02",
+      "tk": "XO",
+      "sector": "m-AGRO",
+      "engine": "Leader",
+      "ex_1m": null,
+      "ex_to_date": -1.4
+    },
+    {
+      "signal_date": "2026-12-01",
+      "entry_date": "2026-12-02",
+      "tk": "KCG",
+      "sector": "FOOD",
+      "engine": "Leader",
+      "ex_1m": null,
+      "ex_to_date": 2.5
+    },
+    {
+      "signal_date": "2026-12-01",
+      "entry_date": "2026-12-02",
+      "tk": "JMART",
+      "sector": "ICT",
+      "engine": "Hero",
+      "ex_1m": null,
+      "ex_to_date": 2.4
+    },
+    {
+      "signal_date": "2026-11-24",
+      "entry_date": "2026-11-25",
+      "tk": "SCGD",
+      "sector": "CONMAT",
+      "engine": "Leader",
+      "ex_1m": null,
+      "ex_to_date": 20.4
+    },
+    {
+      "signal_date": "2026-11-24",
+      "entry_date": "2026-11-25",
+      "tk": "MAJOR",
+      "sector": "MEDIA",
+      "engine": "Leader",
+      "ex_1m": null,
+      "ex_to_date": 4.5
+    },
+    {
+      "signal_date": "2026-11-24",
+      "entry_date": "2026-11-25",
+      "tk": "ICHI",
+      "sector": "FOOD",
+      "engine": "Leader",
+      "ex_1m": null,
+      "ex_to_date": 12.1
+    },
+    {
+      "signal_date": "2026-11-24",
+      "entry_date": "2026-11-25",
+      "tk": "BCH",
+      "sector": "HELTH",
+      "engine": "Leader",
+      "ex_1m": null,
+      "ex_to_date": -2.9
+    },
+    {
+      "signal_date": "2026-11-17",
+      "entry_date": "2026-11-18",
+      "tk": "CREDIT",
+      "sector": "BANK",
+      "engine": "Leader",
+      "ex_1m": null,
+      "ex_to_date": 8.5
+    },
+    {
+      "signal_date": "2026-11-17",
+      "entry_date": "2026-11-18",
+      "tk": "CRC",
+      "sector": "COMM",
+      "engine": "Leader",
+      "ex_1m": null,
+      "ex_to_date": -6.4
+    },
+    {
+      "signal_date": "2026-11-17",
+      "entry_date": "2026-11-18",
+      "tk": "CPALL",
+      "sector": "COMM",
+      "engine": "Leader",
+      "ex_1m": null,
+      "ex_to_date": 4.2
+    },
+    {
+      "signal_date": "2026-11-17",
+      "entry_date": "2026-11-18",
+      "tk": "CHG",
+      "sector": "HELTH",
+      "engine": "Leader",
+      "ex_1m": null,
+      "ex_to_date": 1.2
+    },
+    {
+      "signal_date": "2026-11-17",
+      "entry_date": "2026-11-18",
+      "tk": "CENTEL",
+      "sector": "TOURISM",
+      "engine": "Leader",
+      "ex_1m": null,
+      "ex_to_date": -0.2
+    },
+    {
+      "signal_date": "2026-11-17",
+      "entry_date": "2026-11-18",
+      "tk": "BDMS",
+      "sector": "HELTH",
+      "engine": "Leader",
+      "ex_1m": null,
+      "ex_to_date": 2.3
+    },
+    {
+      "signal_date": "2026-11-10",
+      "entry_date": "2026-11-11",
+      "tk": "TOA",
+      "sector": "CONMAT",
+      "engine": "Leader",
+      "ex_1m": 4.4,
+      "ex_to_date": 1.2
+    },
+    {
+      "signal_date": "2026-11-10",
+      "entry_date": "2026-11-11",
+      "tk": "GULF",
+      "sector": "ENERG",
+      "engine": "Leader",
+      "ex_1m": -3.2,
+      "ex_to_date": -3.7
+    },
+    {
+      "signal_date": "2026-11-10",
+      "entry_date": "2026-11-11",
+      "tk": "CPN",
+      "sector": "PROP",
+      "engine": "Leader",
+      "ex_1m": 0.8,
+      "ex_to_date": -0.3
+    },
+    {
+      "signal_date": "2026-11-10",
+      "entry_date": "2026-11-11",
+      "tk": "AWC",
+      "sector": "PROP",
+      "engine": "Leader",
+      "ex_1m": 3.7,
+      "ex_to_date": 0.0
+    },
+    {
+      "signal_date": "2026-11-03",
+      "entry_date": "2026-11-04",
+      "tk": "TTW",
+      "sector": "ENERG",
+      "engine": "Leader",
+      "ex_1m": -1.9,
+      "ex_to_date": 1.8
+    },
+    {
+      "signal_date": "2026-11-03",
+      "entry_date": "2026-11-04",
+      "tk": "BH",
+      "sector": "HELTH",
+      "engine": "Leader",
+      "ex_1m": -5.2,
+      "ex_to_date": -2.2
+    },
+    {
+      "signal_date": "2026-11-03",
+      "entry_date": "2026-11-04",
+      "tk": "DITTO",
+      "sector": "ICT",
+      "engine": "Hero",
+      "ex_1m": 4.3,
+      "ex_to_date": 6.4
+    },
+    {
+      "signal_date": "2026-10-27",
+      "entry_date": "2026-10-28",
+      "tk": "PTTEP",
+      "sector": "ENERG",
+      "engine": "Leader",
+      "ex_1m": -3.6,
+      "ex_to_date": -6.7
+    }
+  ]
+}

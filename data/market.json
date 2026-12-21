@@ -1,0 +1,1123 @@
+{
+  "asof_date": "2026-12-17",
+  "diff": {
+    "prev_date": "2026-12-15",
+    "top_in": [
+      "HUMAN"
+    ],
+    "top_out": [
+      "CHG"
+    ],
+    "base_in": [],
+    "base_out": [
+      "AWC",
+      "BGRIM",
+      "HMPRO",
+      "MEGA",
+      "SAPPE",
+      "TOA",
+      "TVO"
+    ],
+    "hero_in": [
+      "EASTW"
+    ],
+    "sector_moves": [
+      {
+        "group": ".INSUR",
+        "name_th": "ประกันภัยและประกันชีวิต",
+        "from": "Leading",
+        "to": "Weakening"
+      },
+      {
+        "group": ".ENERG",
+        "name_th": "พลังงานและสาธารณูปโภค",
+        "from": "Weakening",
+        "to": "Lagging"
+      }
+    ],
+    "gainers_top5": [
+      {
+        "tk": "DELTA",
+        "chg_1d": 4.7,
+        "sector": "ETRON"
+      },
+      {
+        "tk": "SPRC",
+        "chg_1d": 3.7,
+        "sector": "ENERG"
+      },
+      {
+        "tk": "SMT",
+        "chg_1d": 3.3,
+        "sector": "ETRON"
+      },
+      {
+        "tk": "BCP",
+        "chg_1d": 3.3,
+        "sector": "ENERG"
+      },
+      {
+        "tk": "HANA",
+        "chg_1d": 3.1,
+        "sector": "ETRON"
+      }
+    ],
+    "losers_top5": [
+      {
+        "tk": "TLI",
+        "chg_1d": -6.5,
+        "sector": "INSUR"
+      },
+      {
+        "tk": "AAV",
+        "chg_1d": -6.5,
+        "sector": "TRANS"
+      },
+      {
+        "tk": "BGRIM",
+        "chg_1d": -5.6,
+        "sector": "ENERG"
+      },
+      {
+        "tk": "RATCH",
+        "chg_1d": -4.5,
+        "sector": "ENERG"
+      },
+      {
+        "tk": "RBF",
+        "chg_1d": -3.8,
+        "sector": "FOOD"
+      }
+    ],
+    "base_count_prev": 40,
+    "base_count_now": 33,
+    "watch_in": [
+      "UKEM"
+    ],
+    "watch_out": [
+      "TRT"
+    ],
+    "hero_out": [
+      "SPRC"
+    ]
+  },
+  "breadth": {
+    "set": {
+      "n": 589,
+      "gt_sma50": 155,
+      "gt_sma100": 129,
+      "gt_sma200": 221,
+      "near_52h": 141,
+      "near_52l": 233,
+      "dd_30": 134
+    },
+    "mai": {
+      "n": 217,
+      "gt_sma50": 47,
+      "gt_sma100": 40,
+      "gt_sma200": 64,
+      "near_52h": 30,
+      "near_52l": 91,
+      "dd_30": 92
+    },
+    "sectors_beat_3m": 18,
+    "sectors_total": 26,
+    "sectors_gt_sma200": 10,
+    "sectors_gt_sma200_list": [
+      ".COMM",
+      ".MEDIA",
+      ".HELTH",
+      ".TOURISM",
+      ".FOOD",
+      ".PF&REIT",
+      ".AUTO",
+      ".BANK",
+      ".IMM",
+      ".CONMAT"
+    ],
+    "leader_laggard_gap_3m": 39.3,
+    "benchmark_compare": {
+      "set_3m": -10.3,
+      "set_ex_delta_3m": -5.7,
+      "liquid_ew_3m": -7.6,
+      "delta_weight_pct": 12.5
+    }
+  },
+  "investor_flow": {
+    "set_latest_date": "2026-12-17",
+    "missing_days_warning": false,
+    "summary_m": {
+      "d1": {
+        "inst": -188.9,
+        "prop": -3746.8,
+        "foreign": 4030.6,
+        "retail": -94.9
+      },
+      "d5": {
+        "inst": 1023.4,
+        "prop": -12438.5,
+        "foreign": 14165.4,
+        "retail": -2750.3
+      },
+      "d20": {
+        "inst": 6947.8,
+        "prop": -23876.3,
+        "foreign": 16022.2,
+        "retail": 906.3
+      },
+      "ytd": {
+        "inst": -68161.9,
+        "prop": -24179.7,
+        "foreign": 48570.2,
+        "retail": 43771.4
+      }
+    },
+    "series_60d": [
+      {
+        "d": "2026-09-17",
+        "set": 1583.34,
+        "inst": 2268.6,
+        "prop": -919.6,
+        "foreign": 1651.1,
+        "retail": -3000.2
+      },
+      {
+        "d": "2026-09-18",
+        "set": 1584.15,
+        "inst": 453.0,
+        "prop": -408.4,
+        "foreign": 464.6,
+        "retail": -509.2
+      },
+      {
+        "d": "2026-09-21",
+        "set": 1598.03,
+        "inst": 1072.1,
+        "prop": 695.0,
+        "foreign": 4632.9,
+        "retail": -6399.9
+      },
+      {
+        "d": "2026-09-22",
+        "set": 1604.44,
+        "inst": 857.5,
+        "prop": 769.7,
+        "foreign": -3000.5,
+        "retail": 1373.3
+      },
+      {
+        "d": "2026-09-23",
+        "set": 1610.7,
+        "inst": -281.5,
+        "prop": 443.9,
+        "foreign": -1168.6,
+        "retail": 1006.1
+      },
+      {
+        "d": "2026-09-24",
+        "set": 1602.58,
+        "inst": -3436.0,
+        "prop": 693.7,
+        "foreign": -661.3,
+        "retail": 3403.6
+      },
+      {
+        "d": "2026-09-25",
+        "set": 1607.63,
+        "inst": 746.4,
+        "prop": 346.6,
+        "foreign": -3386.6,
+        "retail": 2293.7
+      },
+      {
+        "d": "2026-09-28",
+        "set": 1602.37,
+        "inst": -620.9,
+        "prop": -36.7,
+        "foreign": -3935.1,
+        "retail": 4592.7
+      },
+      {
+        "d": "2026-09-29",
+        "set": 1594.3,
+        "inst": 253.6,
+        "prop": 1424.2,
+        "foreign": -7685.2,
+        "retail": 6007.4
+      },
+      {
+        "d": "2026-09-30",
+        "set": 1559.01,
+        "inst": -2935.5,
+        "prop": -133.7,
+        "foreign": -10735.2,
+        "retail": 13804.4
+      },
+      {
+        "d": "2026-10-01",
+        "set": 1563.91,
+        "inst": -477.7,
+        "prop": -3562.8,
+        "foreign": 4554.7,
+        "retail": -514.2
+      },
+      {
+        "d": "2026-10-02",
+        "set": 1571.62,
+        "inst": 1543.1,
+        "prop": -850.5,
+        "foreign": 649.8,
+        "retail": -1342.4
+      },
+      {
+        "d": "2026-10-05",
+        "set": 1576.45,
+        "inst": 1528.1,
+        "prop": -2257.5,
+        "foreign": 1279.5,
+        "retail": -550.1
+      },
+      {
+        "d": "2026-10-06",
+        "set": 1582.22,
+        "inst": 1261.2,
+        "prop": -2491.6,
+        "foreign": 829.2,
+        "retail": 401.2
+      },
+      {
+        "d": "2026-10-07",
+        "set": 1584.63,
+        "inst": 13.5,
+        "prop": 1720.3,
+        "foreign": -622.1,
+        "retail": -1111.7
+      },
+      {
+        "d": "2026-10-08",
+        "set": 1570.61,
+        "inst": 61.4,
+        "prop": -6361.7,
+        "foreign": 6488.8,
+        "retail": -188.5
+      },
+      {
+        "d": "2026-10-09",
+        "set": 1577.65,
+        "inst": 412.7,
+        "prop": -114.5,
+        "foreign": -19.5,
+        "retail": -278.7
+      },
+      {
+        "d": "2026-10-12",
+        "set": 1571.74,
+        "inst": 727.3,
+        "prop": 266.9,
+        "foreign": -1125.0,
+        "retail": 130.8
+      },
+      {
+        "d": "2026-10-14",
+        "set": 1575.88,
+        "inst": -692.8,
+        "prop": 5691.0,
+        "foreign": -5112.0,
+        "retail": 113.9
+      },
+      {
+        "d": "2026-10-15",
+        "set": 1573.01,
+        "inst": 1399.0,
+        "prop": -2111.5,
+        "foreign": 894.3,
+        "retail": -181.8
+      },
+      {
+        "d": "2026-10-19",
+        "set": 1571.72,
+        "inst": 1212.5,
+        "prop": -2136.3,
+        "foreign": 1042.7,
+        "retail": -118.8
+      },
+      {
+        "d": "2026-10-20",
+        "set": 1554.94,
+        "inst": -2256.0,
+        "prop": 139.4,
+        "foreign": 2807.4,
+        "retail": -690.8
+      },
+      {
+        "d": "2026-10-21",
+        "set": 1556.09,
+        "inst": -1731.5,
+        "prop": 1545.2,
+        "foreign": 552.2,
+        "retail": -365.9
+      },
+      {
+        "d": "2026-10-22",
+        "set": 1562.67,
+        "inst": 2109.0,
+        "prop": 3466.0,
+        "foreign": -5376.7,
+        "retail": -198.3
+      },
+      {
+        "d": "2026-10-26",
+        "set": 1579.03,
+        "inst": 109.1,
+        "prop": 3532.9,
+        "foreign": -5221.4,
+        "retail": 1579.3
+      },
+      {
+        "d": "2026-10-27",
+        "set": 1575.02,
+        "inst": 719.6,
+        "prop": 952.4,
+        "foreign": -1102.2,
+        "retail": -569.8
+      },
+      {
+        "d": "2026-10-28",
+        "set": 1566.1,
+        "inst": 1378.3,
+        "prop": -2223.4,
+        "foreign": 159.9,
+        "retail": 685.2
+      },
+      {
+        "d": "2026-10-29",
+        "set": 1544.6,
+        "inst": -1233.8,
+        "prop": -2860.4,
+        "foreign": 4034.7,
+        "retail": 59.5
+      },
+      {
+        "d": "2026-10-30",
+        "set": 1518.59,
+        "inst": -1094.9,
+        "prop": 1058.6,
+        "foreign": 365.8,
+        "retail": -329.5
+      },
+      {
+        "d": "2026-11-02",
+        "set": 1507.2,
+        "inst": -113.0,
+        "prop": 995.2,
+        "foreign": 449.5,
+        "retail": -1331.7
+      },
+      {
+        "d": "2026-11-03",
+        "set": 1491.01,
+        "inst": -810.2,
+        "prop": 632.8,
+        "foreign": 1345.1,
+        "retail": -1167.8
+      },
+      {
+        "d": "2026-11-04",
+        "set": 1502.09,
+        "inst": 2491.9,
+        "prop": -1870.6,
+        "foreign": 1379.8,
+        "retail": -2001.2
+      },
+      {
+        "d": "2026-11-05",
+        "set": 1497.99,
+        "inst": 1027.5,
+        "prop": 39.3,
+        "foreign": -7.8,
+        "retail": -1058.9
+      },
+      {
+        "d": "2026-11-06",
+        "set": 1465.7,
+        "inst": -824.2,
+        "prop": -4794.8,
+        "foreign": 5597.4,
+        "retail": 21.6
+      },
+      {
+        "d": "2026-11-09",
+        "set": 1473.07,
+        "inst": 1541.0,
+        "prop": -2500.9,
+        "foreign": 1373.7,
+        "retail": -413.8
+      },
+      {
+        "d": "2026-11-10",
+        "set": 1496.31,
+        "inst": 1877.3,
+        "prop": 681.8,
+        "foreign": -2243.4,
+        "retail": -315.7
+      },
+      {
+        "d": "2026-11-11",
+        "set": 1502.11,
+        "inst": 1395.0,
+        "prop": -712.6,
+        "foreign": -189.1,
+        "retail": -493.2
+      },
+      {
+        "d": "2026-11-12",
+        "set": 1499.06,
+        "inst": -1064.4,
+        "prop": 1711.1,
+        "foreign": -138.6,
+        "retail": -508.2
+      },
+      {
+        "d": "2026-11-13",
+        "set": 1504.88,
+        "inst": 382.2,
+        "prop": 4355.9,
+        "foreign": -4480.8,
+        "retail": -257.3
+      },
+      {
+        "d": "2026-11-16",
+        "set": 1499.53,
+        "inst": -81.2,
+        "prop": 1200.3,
+        "foreign": -728.4,
+        "retail": -390.8
+      },
+      {
+        "d": "2026-11-17",
+        "set": 1474.68,
+        "inst": -1083.4,
+        "prop": -996.8,
+        "foreign": 3879.9,
+        "retail": -1799.7
+      },
+      {
+        "d": "2026-11-18",
+        "set": 1472.01,
+        "inst": -1377.5,
+        "prop": -34.2,
+        "foreign": 1148.1,
+        "retail": 263.6
+      },
+      {
+        "d": "2026-11-19",
+        "set": 1472.64,
+        "inst": -231.7,
+        "prop": -2495.2,
+        "foreign": 3031.5,
+        "retail": -304.6
+      },
+      {
+        "d": "2026-11-20",
+        "set": 1453.28,
+        "inst": 714.8,
+        "prop": -2366.2,
+        "foreign": 2218.1,
+        "retail": -566.7
+      },
+      {
+        "d": "2026-11-23",
+        "set": 1454.49,
+        "inst": -1197.1,
+        "prop": 682.4,
+        "foreign": 736.9,
+        "retail": -222.2
+      },
+      {
+        "d": "2026-11-24",
+        "set": 1451.65,
+        "inst": 1340.3,
+        "prop": -5269.7,
+        "foreign": 3192.1,
+        "retail": 737.3
+      },
+      {
+        "d": "2026-11-25",
+        "set": 1428.5,
+        "inst": -3167.8,
+        "prop": -1179.9,
+        "foreign": 5556.7,
+        "retail": -1208.9
+      },
+      {
+        "d": "2026-11-26",
+        "set": 1414.44,
+        "inst": -2506.8,
+        "prop": -2582.7,
+        "foreign": 3801.2,
+        "retail": 1288.3
+      },
+      {
+        "d": "2026-11-27",
+        "set": 1440.29,
+        "inst": 975.5,
+        "prop": -38.7,
+        "foreign": -1030.4,
+        "retail": 93.7
+      },
+      {
+        "d": "2026-11-30",
+        "set": 1470.67,
+        "inst": 48.2,
+        "prop": 5497.8,
+        "foreign": -11222.8,
+        "retail": 5676.9
+      },
+      {
+        "d": "2026-12-01",
+        "set": 1467.51,
+        "inst": 1402.8,
+        "prop": -192.1,
+        "foreign": -4.8,
+        "retail": -1205.9
+      },
+      {
+        "d": "2026-12-02",
+        "set": 1457.04,
+        "inst": 14047.5,
+        "prop": -3345.4,
+        "foreign": -10384.8,
+        "retail": -317.4
+      },
+      {
+        "d": "2026-12-03",
+        "set": 1477.07,
+        "inst": -499.4,
+        "prop": 1117.0,
+        "foreign": -1961.2,
+        "retail": 1343.6
+      },
+      {
+        "d": "2026-12-04",
+        "set": 1467.22,
+        "inst": -750.1,
+        "prop": -1961.1,
+        "foreign": 2473.3,
+        "retail": 237.9
+      },
+      {
+        "d": "2026-12-08",
+        "set": 1467.57,
+        "inst": -1790.8,
+        "prop": 1727.0,
+        "foreign": 423.2,
+        "retail": -359.4
+      },
+      {
+        "d": "2026-12-09",
+        "set": 1455.44,
+        "inst": 267.3,
+        "prop": -2297.7,
+        "foreign": 2517.3,
+        "retail": -486.9
+      },
+      {
+        "d": "2026-12-11",
+        "set": 1436.03,
+        "inst": -515.3,
+        "prop": -2387.9,
+        "foreign": 4100.4,
+        "retail": -1197.2
+      },
+      {
+        "d": "2026-12-14",
+        "set": 1450.43,
+        "inst": 324.6,
+        "prop": 368.4,
+        "foreign": -350.2,
+        "retail": -342.8
+      },
+      {
+        "d": "2026-12-15",
+        "set": 1441.49,
+        "inst": 1135.7,
+        "prop": -4374.5,
+        "foreign": 3867.3,
+        "retail": -628.5
+      },
+      {
+        "d": "2026-12-17",
+        "set": 1439.8,
+        "inst": -188.9,
+        "prop": -3746.8,
+        "foreign": 4030.6,
+        "retail": -94.9
+      }
+    ]
+  },
+  "risk_regime_sectors": {
+    "verdict_th": "ตลาดเอียงตั้งรับ (Defensive): กลุ่มตั้งรับชนะตลาด 6/6 vs กลุ่มวัฏจักร 4/6",
+    "cyclical": [
+      {
+        "sym": ".TOURISM",
+        "name": "การท่องเที่ยวและสันทนาการ",
+        "r3m_vs_set": 10.7,
+        "trend": "Uptrend"
+      },
+      {
+        "sym": ".PROP",
+        "name": "พัฒนาอสังหาริมทรัพย์",
+        "r3m_vs_set": 5.8,
+        "trend": "Downtrend"
+      },
+      {
+        "sym": ".FIN",
+        "name": "เงินทุนและหลักทรัพย์",
+        "r3m_vs_set": 3.3,
+        "trend": "Downtrend"
+      },
+      {
+        "sym": ".ENERG",
+        "name": "พลังงานและสาธารณูปโภค",
+        "r3m_vs_set": 0.4,
+        "trend": "Downtrend"
+      },
+      {
+        "sym": ".PETRO",
+        "name": "ปิโตรเคมีและเคมีภัณฑ์",
+        "r3m_vs_set": -11.5,
+        "trend": "Downtrend"
+      },
+      {
+        "sym": ".ETRON",
+        "name": "ชิ้นส่วนอิเล็กทรอนิกส์",
+        "r3m_vs_set": -22.7,
+        "trend": "Downtrend"
+      }
+    ],
+    "defensive": [
+      {
+        "sym": ".COMM",
+        "name": "พาณิชย์",
+        "r3m_vs_set": 16.6,
+        "trend": "Uptrend"
+      },
+      {
+        "sym": ".HELTH",
+        "name": "การแพทย์",
+        "r3m_vs_set": 10.8,
+        "trend": "Uptrend"
+      },
+      {
+        "sym": ".FOOD",
+        "name": "อาหารและเครื่องดื่ม",
+        "r3m_vs_set": 9.1,
+        "trend": "Uptrend"
+      },
+      {
+        "sym": ".PF&REIT",
+        "name": "กองทุนรวมอสังหาฯ และ REIT",
+        "r3m_vs_set": 8.8,
+        "trend": "Mixed"
+      },
+      {
+        "sym": ".BANK",
+        "name": "ธนาคาร",
+        "r3m_vs_set": 6.5,
+        "trend": "Mixed"
+      },
+      {
+        "sym": ".ICT",
+        "name": "เทคโนโลยีสารสนเทศและการสื่อสาร",
+        "r3m_vs_set": 3.6,
+        "trend": "Downtrend"
+      }
+    ]
+  },
+  "top10_tracker": {
+    "delta_distortion_note": "DELTA มีน้ำหนัก 12.6% ของตลาด SET — ผลตอบแทน 3 เดือน -33.0% ส่งผลต่อดัชนี SET ราว -4.5 จุด % (SET -10.3% vs SET ex-DELTA -5.7%)",
+    "rows": [
+      {
+        "tk": "DELTA",
+        "sector": "ETRON",
+        "mcap_bn": 2207.9,
+        "weight_pct": 12.6,
+        "px": 177.0,
+        "w1": -1.1,
+        "m1": -6.8,
+        "m3": -33.0,
+        "ytd": 2.3,
+        "nvdr_20d_m": -1130.2,
+        "trend": "Downtrend"
+      },
+      {
+        "tk": "PTT",
+        "sector": "ENERG",
+        "mcap_bn": 1056.5,
+        "weight_pct": 6.0,
+        "px": 37.3,
+        "w1": -2.9,
+        "m1": -1.8,
+        "m3": -11.2,
+        "ytd": 16.6,
+        "nvdr_20d_m": -4472.5,
+        "trend": "Downtrend"
+      },
+      {
+        "tk": "ADVANC",
+        "sector": "ICT",
+        "mcap_bn": 984.5,
+        "weight_pct": 5.6,
+        "px": 331.0,
+        "w1": -0.6,
+        "m1": -3.2,
+        "m3": -6.5,
+        "ytd": 5.8,
+        "nvdr_20d_m": 944.8,
+        "trend": "Downtrend"
+      },
+      {
+        "tk": "GULF",
+        "sector": "ENERG",
+        "mcap_bn": 874.0,
+        "weight_pct": 5.0,
+        "px": 58.5,
+        "w1": -2.9,
+        "m1": -6.4,
+        "m3": -5.3,
+        "ytd": 40.1,
+        "nvdr_20d_m": -1874.6,
+        "trend": "Downtrend"
+      },
+      {
+        "tk": "AOT",
+        "sector": "TRANS",
+        "mcap_bn": 767.9,
+        "weight_pct": 4.4,
+        "px": 53.75,
+        "w1": -0.9,
+        "m1": -13.0,
+        "m3": -12.6,
+        "ytd": 1.4,
+        "nvdr_20d_m": 300.4,
+        "trend": "Downtrend"
+      },
+      {
+        "tk": "KTB",
+        "sector": "BANK",
+        "mcap_bn": 591.2,
+        "weight_pct": 3.4,
+        "px": 42.3,
+        "w1": -3.6,
+        "m1": -3.9,
+        "m3": -3.3,
+        "ytd": 49.7,
+        "nvdr_20d_m": -1510.5,
+        "trend": "Mixed"
+      },
+      {
+        "tk": "KBANK",
+        "sector": "BANK",
+        "mcap_bn": 575.7,
+        "weight_pct": 3.3,
+        "px": 243.0,
+        "w1": -4.3,
+        "m1": -4.3,
+        "m3": -0.4,
+        "ytd": 24.9,
+        "nvdr_20d_m": -3002.8,
+        "trend": "Mixed"
+      },
+      {
+        "tk": "PTTEP",
+        "sector": "ENERG",
+        "mcap_bn": 551.8,
+        "weight_pct": 3.1,
+        "px": 139.0,
+        "w1": -2.8,
+        "m1": -3.8,
+        "m3": -9.4,
+        "ytd": 23.0,
+        "nvdr_20d_m": -4127.8,
+        "trend": "Downtrend"
+      },
+      {
+        "tk": "SCB",
+        "sector": "BANK",
+        "mcap_bn": 506.7,
+        "weight_pct": 2.9,
+        "px": 150.5,
+        "w1": -2.9,
+        "m1": -2.6,
+        "m3": 1.3,
+        "ytd": 8.3,
+        "nvdr_20d_m": 1094.2,
+        "trend": "Mixed"
+      },
+      {
+        "tk": "CPALL",
+        "sector": "COMM",
+        "mcap_bn": 455.9,
+        "weight_pct": 2.6,
+        "px": 50.75,
+        "w1": -1.0,
+        "m1": 2.5,
+        "m3": 11.5,
+        "ytd": 16.7,
+        "nvdr_20d_m": 2867.9,
+        "trend": "Uptrend"
+      }
+    ]
+  },
+  "global_macro": {
+    "enabled": false,
+    "asof": null,
+    "source": null,
+    "items": []
+  },
+  "insider_59_2": {
+    "enabled": true,
+    "asof_date": "2026-12-18",
+    "source": "SEC Form 59-2 (r59_raw.md)",
+    "total_tx": 42,
+    "total_buy_m": 30.12,
+    "total_sell_m": 0.5,
+    "net_m": 29.62,
+    "top_buys": [
+      {
+        "tk": "SPALI",
+        "net_m": 19.09,
+        "buy_m": 19.09,
+        "sell_m": 0.0,
+        "tx_count": 2,
+        "latest_date": "2026-12-17",
+        "side": "buy",
+        "executives": [
+          "นาง อัจฉรา ตั้งมติธรรม"
+        ]
+      },
+      {
+        "tk": "BCH",
+        "net_m": 5.38,
+        "buy_m": 5.38,
+        "sell_m": 0.0,
+        "tx_count": 2,
+        "latest_date": "2026-12-17",
+        "side": "buy",
+        "executives": [
+          "นาย กันตพร หาญพาณิชย์",
+          "นางสาว พรสุดา หาญพาณิชย์"
+        ]
+      },
+      {
+        "tk": "RCL",
+        "net_m": 3.79,
+        "buy_m": 3.79,
+        "sell_m": 0.0,
+        "tx_count": 2,
+        "latest_date": "2026-12-17",
+        "side": "buy",
+        "executives": [
+          "นาย ทวินโชค ตันธุวนิตย์"
+        ]
+      },
+      {
+        "tk": "KCG",
+        "net_m": 0.53,
+        "buy_m": 0.53,
+        "sell_m": 0.0,
+        "tx_count": 2,
+        "latest_date": "2026-12-17",
+        "side": "buy",
+        "executives": [
+          "นาย ทรงธรรม เพียรพัฒนาวิทย์"
+        ]
+      },
+      {
+        "tk": "DEXON",
+        "net_m": 0.46,
+        "buy_m": 0.46,
+        "sell_m": 0.0,
+        "tx_count": 7,
+        "latest_date": "2026-12-17",
+        "side": "buy",
+        "executives": [
+          "นาย มาร์ติน สตูวิค",
+          "นาย จาร์โน เดอ จอง"
+        ]
+      },
+      {
+        "tk": "BGC",
+        "net_m": 0.42,
+        "buy_m": 0.42,
+        "sell_m": 0.0,
+        "tx_count": 1,
+        "latest_date": "2026-12-17",
+        "side": "buy",
+        "executives": [
+          "นาย ปวิณ ภิรมย์ภักดี"
+        ]
+      },
+      {
+        "tk": "BIS",
+        "net_m": 0.12,
+        "buy_m": 0.12,
+        "sell_m": 0.0,
+        "tx_count": 1,
+        "latest_date": "2026-12-17",
+        "side": "buy",
+        "executives": [
+          "นาย ปรเมศวร์ ขำภักตร์"
+        ]
+      },
+      {
+        "tk": "WHAIR",
+        "net_m": 0.1,
+        "buy_m": 0.1,
+        "sell_m": 0.0,
+        "tx_count": 1,
+        "latest_date": "2026-12-17",
+        "side": "buy",
+        "executives": [
+          "นางสาว จรีพร จารุกรสกุล"
+        ]
+      }
+    ],
+    "top_sells": [
+      {
+        "tk": "SKY",
+        "net_m": -0.35,
+        "buy_m": 0.0,
+        "sell_m": 0.35,
+        "tx_count": 5,
+        "latest_date": "2026-12-17",
+        "side": "sell",
+        "executives": [
+          "นาย รัช ตันตนันตา"
+        ]
+      },
+      {
+        "tk": "SMO",
+        "net_m": -0.08,
+        "buy_m": 0.0,
+        "sell_m": 0.08,
+        "tx_count": 2,
+        "latest_date": "2026-12-18",
+        "side": "sell",
+        "executives": [
+          "นาย กุศล ศรีเปารยะ"
+        ]
+      },
+      {
+        "tk": "FTE",
+        "net_m": -0.07,
+        "buy_m": 0.0,
+        "sell_m": 0.07,
+        "tx_count": 3,
+        "latest_date": "2026-12-18",
+        "side": "sell",
+        "executives": [
+          "นาย ประพันธ์ จิตรเจริญชัย"
+        ]
+      }
+    ]
+  },
+  "cash_balance": {
+    "enabled": true,
+    "asof_date": "2026-12-18",
+    "at_risk_count": 0,
+    "notable_count": 4,
+    "watch_list": [
+      {
+        "tk": "BKA",
+        "status": "NORMAL",
+        "progress_pct": 37.3,
+        "turnover_pct": 14.9,
+        "avg_val_m": 4.7,
+        "hit_pe": true,
+        "hit_value": false
+      },
+      {
+        "tk": "EMPIRE",
+        "status": "NORMAL",
+        "progress_pct": 21.2,
+        "turnover_pct": 8.5,
+        "avg_val_m": 4.0,
+        "hit_pe": true,
+        "hit_value": false
+      },
+      {
+        "tk": "HANA",
+        "status": "NORMAL",
+        "progress_pct": 16.4,
+        "turnover_pct": 6.6,
+        "avg_val_m": 1133.7,
+        "hit_pe": false,
+        "hit_value": true
+      },
+      {
+        "tk": "KCE",
+        "status": "NORMAL",
+        "progress_pct": 14.5,
+        "turnover_pct": 5.8,
+        "avg_val_m": 1686.4,
+        "hit_pe": true,
+        "hit_value": true
+      },
+      {
+        "tk": "SMT",
+        "status": "NORMAL",
+        "progress_pct": 10.1,
+        "turnover_pct": 4.1,
+        "avg_val_m": 85.5,
+        "hit_pe": false,
+        "hit_value": false
+      },
+      {
+        "tk": "CNT",
+        "status": "NORMAL",
+        "progress_pct": 9.2,
+        "turnover_pct": 3.7,
+        "avg_val_m": 29.5,
+        "hit_pe": false,
+        "hit_value": false
+      },
+      {
+        "tk": "BGRIM",
+        "status": "NORMAL",
+        "progress_pct": 8.5,
+        "turnover_pct": 3.4,
+        "avg_val_m": 899.3,
+        "hit_pe": false,
+        "hit_value": true
+      },
+      {
+        "tk": "GROREIT",
+        "status": "NORMAL",
+        "progress_pct": 8.2,
+        "turnover_pct": 3.3,
+        "avg_val_m": 61.8,
+        "hit_pe": true,
+        "hit_value": false
+      },
+      {
+        "tk": "STA",
+        "status": "NORMAL",
+        "progress_pct": 7.7,
+        "turnover_pct": 3.1,
+        "avg_val_m": 394.3,
+        "hit_pe": false,
+        "hit_value": true
+      },
+      {
+        "tk": "BBIK",
+        "status": "NORMAL",
+        "progress_pct": 7.2,
+        "turnover_pct": 2.9,
+        "avg_val_m": 57.3,
+        "hit_pe": false,
+        "hit_value": false
+      }
+    ]
+  }
+}
