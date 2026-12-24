@@ -2113,3 +2113,70 @@ footer.site-foot {
 .history-row {display:grid;grid-template-columns:160px 1fr;gap:4px 8px;padding:9px 0;align-items:baseline;border-top:1px solid var(--line)}
 .history-row .num {white-space:normal;overflow-wrap:anywhere;font-size:13px;line-height:1.7}
 @media (max-width:640px) {.history-row {grid-template-columns:1fr}}
+
+/* Stock chart and the Strategies workspace use the existing theme in both editions. */
+.stock-chart,.v2-card,.v2-market {
+  background:var(--bg);border:1px solid var(--line-strong);border-radius:var(--radius);
+  box-shadow:var(--shadow-sm);min-width:0;max-width:100%;overflow:hidden
+}
+.stock-chart{padding:12px;flex:none;color:var(--ink-strong);font-size:13px}
+.stock-chart>strong{display:block;font-size:16px;margin:0 0 8px}
+.chart-bar,.v2-caption,.v2-links,.v2-symbol{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.chart-bar{margin:5px 0}
+.chart-bar button,.v2-links a,.v2-tk{
+  border:1px solid var(--line-strong);border-radius:var(--radius-sm);background:var(--bg);
+  color:var(--ink);font:inherit;font-weight:600;line-height:1.35;padding:5px 9px;cursor:pointer
+}
+.chart-bar button:hover,.v2-links a:hover,.v2-tk:hover{background:var(--vino-soft);color:var(--vino)}
+.chart-bar button[aria-pressed=true],.v2-links a[aria-current=page]{background:var(--ink);color:var(--on-ink);border-color:var(--ink)}
+.chart-bar button:disabled{opacity:.45;cursor:default}
+.chart-expand{margin-left:auto}
+.chart-bar input{flex:1;min-width:75px;accent-color:var(--vino)}
+.chart-prices,.chart-info,.chart-caption{font-size:12px;line-height:1.65;white-space:normal;display:block}
+.chart-prices{background:var(--bg-alt);margin-top:6px;padding:6px;border-radius:var(--radius-sm)}
+.chart-info{margin:6px 0}
+.stock-chart canvas{width:100%;height:306px;display:block;touch-action:pan-y;cursor:crosshair}
+.drawer.chart-wide{width:100%;max-width:none}
+.chart-wide .drawer-body>*:not(.stock-chart),.chart-wide .drawer-foot{display:none}
+.chart-wide .stock-chart canvas{height:clamp(255px,calc(100dvh - 410px),920px)}
+.chart-wide .drawer-body{padding:8px}
+.chart-list,.v2-scroll{overflow:auto;max-width:100%;scrollbar-width:thin}
+.chart-list{max-height:280px}
+.stock-chart summary,.v2-card summary{cursor:pointer;color:var(--vino);font-weight:600;padding:6px 0}
+.v2-page{min-width:0;max-width:100%;font-size:14px;line-height:1.55}
+.v2-card,.v2-market{margin-bottom:14px;padding:16px 18px}
+.v2-market{border-top:3px solid var(--vino)}
+.v2-caption{gap:8px 12px;margin-bottom:9px}
+.v2-caption h3,.v2-caption strong{font-size:18px;margin:0;color:var(--ink-strong)}
+.v2-caption small,.v2-card p,.v2-market small{color:var(--ink);font-size:13px}
+.v2-caption a,.v2-page a:not(.v2-links a){font-weight:600;color:var(--vino)}
+.v2-metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(126px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-bottom:8px}
+.v2-metric{background:var(--bg-alt);padding:8px 14px}
+.v2-metric strong{display:block;color:var(--ink-strong);font-size:20px}
+.v2-links{margin:0 0 14px}
+.v2-links a{text-decoration:none;display:flex;align-items:center;justify-content:space-between;gap:6px;flex:1;white-space:nowrap;padding:9px 10px}
+.v2-links b,.v2-label{border-radius:12px;font-size:12px;font-weight:600;background:var(--bg-alt);color:var(--ink);padding:2px 9px}
+.v2-label.good{background:var(--up-soft);color:var(--up)}
+.v2-label.wait{background:var(--warn-bg);color:var(--warn-ink)}
+.v2-card p{margin:7px 0 12px}
+.v2-card p:last-child{margin:12px 0 0}
+.v2-empty{background:var(--bg-alt);border:1px dashed var(--line-strong);padding:14px;border-radius:var(--radius);color:var(--ink)}
+.v2-symbol{flex-wrap:nowrap;gap:4px}
+.v2-tk{border:0;background:none;color:var(--vino);font-weight:700;padding:4px 6px;text-decoration:underline;text-underline-offset:3px}
+.v2-table,.chart-list table{width:100%;border-collapse:separate;border-spacing:0;font:13px var(--mono);font-variant-numeric:tabular-nums}
+.v2-table :is(th,td),.chart-list :is(th,td){white-space:nowrap;text-align:right;padding:9px 12px;border-bottom:1px solid var(--line);background:var(--bg);color:var(--ink-strong)}
+.v2-table :is(th,td):first-child{position:sticky;left:0;text-align:left;box-shadow:1px 0 var(--line)}
+.v2-table th,.chart-list th{background:var(--steel);font:600 13px var(--sans)}
+.v2-table tr:hover td{background:var(--row-hover)}
+.v2-page details{max-height:400px;overflow:auto}
+@media(max-width:640px){
+  .v2-card,.v2-market{padding:12px}
+  .v2-metrics{grid-template-columns:repeat(3,1fr)}
+  .v2-metric{padding:6px 8px}
+  .v2-metric strong{font-size:16px}
+  .v2-links a{font-size:13px;padding:7px}
+  .v2-table :is(th,td){padding:8px}
+  .stock-chart{padding:9px}
+  .chart-bar button{padding:6px 7px;font-size:12px}
+  .stock-chart canvas{height:272px}
+}

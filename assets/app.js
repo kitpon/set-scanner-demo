@@ -8,6 +8,7 @@
  * - Clean View Context passed to WP7 view modules (./views/<tab>.js).
  */
 
+import { mountChart } from './stock_chart.js';
 import {
   DASH,
   el,
@@ -30,7 +31,8 @@ import {
 
 const THEME_KEY = 'set_scanner_gpt_theme';
 const WATCHLIST_KEY = 'set_scanner_watchlist_gpt';
-const VALID_TABS = ['market', 'rotation', 'scanner', 'calendar', 'track'];
+const VALID_TABS = ['market', 'rotation', 'scanner', 'strategies', 'calendar', 'track'];
+let disposeChart;
 const DISCLAIMER_SHORT = 'ผลการคัดกรองตามเกณฑ์ ไม่ใช่คำแนะนำการลงทุน';
 
 const state = {
@@ -133,6 +135,9 @@ export function toggleStar(tk) {
   }
   saveWatchlist();
   updateWatchlistButton();
+    document.querySelectorAll('.v2-symbol .star-btn').forEach(button=>{
+      if(button.getAttribute('aria-label')==='รายการโปรด '+sym)button.textContent=starred?'★':'☆';
+    });
   if (state.openDrawer === 'watchlist') renderWatchlistDrawer();
   if (state.openDrawer === 'stock' && state.activeTicker === sym) {
     const starBtn = dom.stockDrawer.querySelector('.star-btn');
@@ -221,9 +226,16 @@ async function resolveDataBaseAndMeta() {
   throw new Error('ไม่สามารถโหลดไฟล์ข้อมูล meta.json จาก ./data/ หรือ ../mock/ ได้');
 }
 
-export async function loadJson(filename) {
+export async function loadJson(filename, refresh=false) {
+  if (refresh) state.cache.delete(filename);
   if (state.cache.has(filename)) return state.cache.get(filename);
-  const data = await tryFetchJson(`${state.dataBase}/${filename}`);
+  const data = window.SCANNER_CHARTS?.[filename] ? JSON.parse(window.SCANNER_CHARTS[filename])
+    : window.SCANNER_DATA ? window.SCANNER_DATA[filename]
+    : await tryFetchJson(`${state.dataBase}/${filename}`);
+  if (filename.startsWith('charts/')) {
+    const keys = [...state.cache.keys()].filter(k => k.startsWith('charts/') && !k.endsWith('manifest.json'));
+    if (keys.length >= 12) state.cache.delete(keys[0]);
+  }
   state.cache.set(filename, data);
   return data;
 }
@@ -500,6 +512,7 @@ function selectSearchMatch(tk) {
    Slide-Over Drawer Controls
    ========================================================================== */
 function closeDrawers() {
+  disposeChart?.();
   state.openDrawer = null;
   state.clearConfirmPending = false;
   dom.backdrop.classList.remove('open');
@@ -726,6 +739,7 @@ function renderWatchlistDrawer() {
 }
 
 export function openWatchlistDrawer() {
+  disposeChart?.();
   state.clearConfirmPending = false;
   dom.stockDrawer.classList.remove('open');
   dom.stockDrawer.setAttribute('aria-hidden', 'true');
@@ -1221,6 +1235,10 @@ export function renderStockDrawerInto(drawer, rawTk, rec, opts = {}) {
     ])
   );
 
+  if (drawer === dom.stockDrawer && typeof ResizeObserver !== 'undefined' && !state.isMock) {
+    disposeChart?.();
+    disposeChart = mountChart(body, drawer, tk, metaData, loadJson);
+  }
   // Business description
   if (rec.biz_th) {
     body.appendChild(el('div', { class: 'drawer-biz' }, rec.biz_th));
@@ -1419,6 +1437,10 @@ function wireEvents() {
   // Keyboard shortcuts: Esc closes drawer, '/' focuses search
   document.addEventListener('keydown', (ev) => {
     if (ev.key === 'Escape' && state.openDrawer) {
+      if (dom.stockDrawer.classList.contains('chart-wide')) {
+        dom.stockDrawer.querySelector('.chart-expand')?.click();
+        return;
+      }
       closeDrawers();
       return;
     }

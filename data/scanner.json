@@ -1,5 +1,5 @@
 {
-  "asof_date": "2026-12-17",
+  "asof_date": "2026-12-23",
   "regime_code": "BEAR",
   "criteria_summary": {
     "base_rules_th": [
@@ -20,375 +20,422 @@
   "tiers": {
     "high": {
       "min_val_m": 50.0,
-      "n_liquid": 85,
+      "n_liquid": 81,
       "top_leaders": [
-        "ICHI",
+        "TU",
         "ITC",
         "BCH",
         "EGCO",
+        "BDMS",
         "CPALL",
-        "CHG",
-        "BA",
         "CENTEL"
       ],
       "pass_capped": [
-        "TU",
-        "OSP",
+        "ICHI",
         "CBG",
-        "BDMS"
+        "OSP"
       ],
       "base_pass": [
-        "ICHI",
+        "TU",
         "ITC",
         "BCH",
         "EGCO",
-        "CPALL",
-        "CHG",
-        "BA",
-        "CENTEL",
-        "TU",
-        "OSP",
-        "CBG",
         "BDMS",
+        "CPALL",
+        "CENTEL",
+        "ICHI",
+        "CBG",
+        "OSP",
+        "SCB",
         "BJC",
+        "KTB",
+        "KBANK",
         "BEM",
-        "CRC",
+        "TCAP",
+        "CHG",
         "GLOBAL",
-        "BTG",
+        "MINT",
         "AP",
-        "CPAXT",
-        "MINT"
+        "TFG",
+        "CPAXT"
       ],
-      "watch_ma": [
-        "PLANB"
-      ],
+      "watch_ma": [],
       "excluded_for_fund_or_nvdr": [
         {
+          "tk": "SCB",
+          "reason_th": "กำไรสุทธิ YoY ไม่เติบโต (Bank-Aware)"
+        },
+        {
           "tk": "BJC",
-          "reason_th": "NVDR 20 วันไม่เป็นบวก (-48.6 ลบ.)"
+          "reason_th": "NVDR 20 วันไม่เป็นบวก (-164.4 ลบ.)"
+        },
+        {
+          "tk": "KTB",
+          "reason_th": "กำไรสุทธิ YoY ไม่เติบโต (Bank-Aware)"
+        },
+        {
+          "tk": "KBANK",
+          "reason_th": "กำไรสุทธิ YoY ไม่เติบโต (Bank-Aware) และ NVDR 20 วันไม่เป็นบวก (-2369.4 ลบ.)"
         },
         {
           "tk": "BEM",
-          "reason_th": "NVDR 20 วันไม่เป็นบวก (-73.6 ลบ.)"
+          "reason_th": "NVDR 20 วันไม่เป็นบวก (-54.4 ลบ.)"
+        },
+        {
+          "tk": "TCAP",
+          "reason_th": "NVDR 20 วันไม่เป็นบวก (-1062.8 ลบ.)"
+        },
+        {
+          "tk": "CHG",
+          "reason_th": "NVDR 20 วันไม่เป็นบวก (-18.4 ลบ.)"
         }
       ]
     },
     "standard": {
       "min_val_m": 10.0,
-      "n_liquid": 142,
+      "n_liquid": 137,
       "top_leaders": [
+        "TU",
         "ICHI",
-        "ITC",
+        "HUMAN",
         "BCH",
         "EGCO",
-        "XO",
         "CREDIT",
-        "SCGD",
+        "XO",
         "SJWD",
-        "HUMAN"
+        "SCGD"
       ],
       "pass_capped": [
-        "TU",
-        "OSP",
+        "ITC",
         "CBG",
-        "MAJOR",
-        "CPALL",
         "PR9",
+        "OSP",
         "BDMS",
-        "CHG",
-        "BA",
+        "CPALL",
         "CENTEL",
-        "KLINIQ",
         "RBF"
       ],
       "base_pass": [
+        "TU",
         "ICHI",
-        "ITC",
+        "HUMAN",
         "BCH",
         "EGCO",
-        "XO",
         "CREDIT",
-        "SCGD",
+        "XO",
         "SJWD",
-        "HUMAN",
-        "TU",
-        "OSP",
+        "SCGD",
+        "ITC",
         "CBG",
-        "MAJOR",
-        "CPALL",
         "PR9",
+        "OSP",
         "BDMS",
-        "CHG",
-        "BA",
+        "CPALL",
         "CENTEL",
-        "KLINIQ",
         "RBF",
-        "SCCC",
         "SAT",
-        "TKN",
+        "SCCC",
+        "SCB",
+        "MAJOR",
         "BJC",
+        "TVO",
+        "KTB",
+        "KBANK",
+        "TKN",
         "BEM",
-        "CRC",
+        "RWI",
+        "TCAP",
+        "CHG",
         "GLOBAL",
-        "SSP",
-        "BTG",
+        "MINT",
         "AP",
+        "BTG",
+        "TFG",
         "CPAXT",
-        "MINT"
+        "SAPPE"
       ],
       "watch_ma": [
+        "SSP",
         "BBIK",
-        "PLANB",
-        "THG",
-        "KGEN"
+        "THG"
       ],
       "excluded_for_fund_or_nvdr": [
-        {
-          "tk": "SCCC",
-          "reason_th": "NVDR 20 วันไม่เป็นบวก (-45.2 ลบ.)"
-        },
         {
           "tk": "SAT",
           "reason_th": "รายได้และกำไรสุทธิ YoY ไม่เติบโต"
         },
         {
+          "tk": "SCCC",
+          "reason_th": "NVDR 20 วันไม่เป็นบวก (-54.8 ลบ.)"
+        },
+        {
+          "tk": "SCB",
+          "reason_th": "กำไรสุทธิ YoY ไม่เติบโต (Bank-Aware)"
+        },
+        {
+          "tk": "MAJOR",
+          "reason_th": "NVDR 20 วันไม่เป็นบวก (-4.6 ลบ.)"
+        },
+        {
           "tk": "BJC",
-          "reason_th": "NVDR 20 วันไม่เป็นบวก (-48.6 ลบ.)"
+          "reason_th": "NVDR 20 วันไม่เป็นบวก (-164.4 ลบ.)"
+        },
+        {
+          "tk": "TVO",
+          "reason_th": "NVDR 20 วันไม่เป็นบวก (-5.2 ลบ.)"
+        },
+        {
+          "tk": "KTB",
+          "reason_th": "กำไรสุทธิ YoY ไม่เติบโต (Bank-Aware)"
+        },
+        {
+          "tk": "KBANK",
+          "reason_th": "กำไรสุทธิ YoY ไม่เติบโต (Bank-Aware) และ NVDR 20 วันไม่เป็นบวก (-2369.4 ลบ.)"
         },
         {
           "tk": "BEM",
-          "reason_th": "NVDR 20 วันไม่เป็นบวก (-73.6 ลบ.)"
+          "reason_th": "NVDR 20 วันไม่เป็นบวก (-54.4 ลบ.)"
+        },
+        {
+          "tk": "TCAP",
+          "reason_th": "NVDR 20 วันไม่เป็นบวก (-1062.8 ลบ.)"
+        },
+        {
+          "tk": "CHG",
+          "reason_th": "NVDR 20 วันไม่เป็นบวก (-18.4 ลบ.)"
         }
       ]
     },
     "broad": {
       "min_val_m": 3.0,
-      "n_liquid": 203,
+      "n_liquid": 192,
       "top_leaders": [
-        "ICHI",
         "KCG",
+        "TU",
+        "RJH",
+        "KGI",
+        "HUMAN",
         "BCH",
         "EGCO",
-        "XO",
         "CREDIT",
-        "SCGD",
-        "SJWD",
-        "HUMAN"
+        "XO"
       ],
       "pass_capped": [
         "FM",
-        "ITC",
-        "TU",
-        "OSP",
-        "CBG",
-        "TIPH",
-        "AAI",
-        "CPALL",
-        "PR9",
-        "CHG",
-        "BDMS",
-        "MAJOR",
-        "RJH",
-        "STANLY",
-        "BA",
-        "NSL",
-        "CENTEL",
-        "RBF",
-        "KLINIQ"
-      ],
-      "base_pass": [
         "ICHI",
-        "KCG",
-        "BCH",
-        "EGCO",
-        "XO",
-        "CREDIT",
+        "ITC",
         "SCGD",
         "SJWD",
-        "HUMAN",
-        "FM",
-        "ITC",
-        "TU",
-        "OSP",
         "CBG",
-        "TIPH",
-        "AAI",
-        "CPALL",
         "PR9",
-        "CHG",
-        "BDMS",
-        "MAJOR",
-        "RJH",
+        "TIPH",
+        "GABLE",
+        "OSP",
         "STANLY",
-        "BA",
+        "BDMS",
+        "CPALL",
+        "NSL",
+        "CENTEL",
+        "RBF"
+      ],
+      "base_pass": [
+        "KCG",
+        "TU",
+        "RJH",
+        "KGI",
+        "HUMAN",
+        "BCH",
+        "EGCO",
+        "CREDIT",
+        "XO",
+        "FM",
+        "ICHI",
+        "ITC",
+        "SCGD",
+        "SJWD",
+        "CBG",
+        "PR9",
+        "TIPH",
+        "GABLE",
+        "OSP",
+        "STANLY",
+        "BDMS",
+        "CPALL",
         "NSL",
         "CENTEL",
         "RBF",
-        "KLINIQ",
+        "SAT",
         "METCO",
+        "SCCC",
+        "SIMAT",
         "RAM",
         "ILM",
-        "SCCC",
-        "SAT",
-        "SIMAT",
-        "TKN",
-        "MADAME",
+        "SCB",
+        "MAJOR",
         "BJC",
-        "PLAT",
-        "GABLE",
+        "TVO",
+        "MADAME",
+        "KLINIQ",
+        "KTB",
+        "KBANK",
+        "TKN",
         "BEM",
-        "CRC",
-        "GLOBAL",
-        "SSP",
-        "NYT",
-        "SAV",
-        "WPH",
-        "BTG",
-        "AP",
-        "CPAXT",
         "RWI",
-        "MINT"
+        "TCAP",
+        "CHG",
+        "NYT",
+        "GLOBAL",
+        "MINT",
+        "WPH",
+        "AP",
+        "BTG",
+        "TFG",
+        "CPAXT",
+        "SAV",
+        "SAPPE"
       ],
       "watch_ma": [
+        "SSP",
         "BBIK",
-        "PLANB",
         "THG",
-        "NTF",
-        "KGEN"
+        "SRICHA",
+        "NTF"
       ],
       "excluded_for_fund_or_nvdr": [
-        {
-          "tk": "METCO",
-          "reason_th": "รายได้และกำไรสุทธิ YoY ไม่เติบโต และ NVDR 20 วันไม่เป็นบวก (-9.5 ลบ.)"
-        },
-        {
-          "tk": "RAM",
-          "reason_th": "NVDR 20 วันไม่เป็นบวก (-0.5 ลบ.)"
-        },
-        {
-          "tk": "ILM",
-          "reason_th": "NVDR 20 วันไม่เป็นบวก (-4.0 ลบ.)"
-        },
-        {
-          "tk": "SCCC",
-          "reason_th": "NVDR 20 วันไม่เป็นบวก (-45.2 ลบ.)"
-        },
         {
           "tk": "SAT",
           "reason_th": "รายได้และกำไรสุทธิ YoY ไม่เติบโต"
         },
         {
+          "tk": "METCO",
+          "reason_th": "รายได้และกำไรสุทธิ YoY ไม่เติบโต และ NVDR 20 วันไม่เป็นบวก (-9.3 ลบ.)"
+        },
+        {
+          "tk": "SCCC",
+          "reason_th": "NVDR 20 วันไม่เป็นบวก (-54.8 ลบ.)"
+        },
+        {
           "tk": "SIMAT",
-          "reason_th": "กำไรสุทธิ TTM ติดลบ และ NVDR 20 วันไม่เป็นบวก (-0.2 ลบ.)"
+          "reason_th": "กำไรสุทธิ TTM ติดลบ และ NVDR 20 วันไม่เป็นบวก (-0.3 ลบ.)"
+        },
+        {
+          "tk": "RAM",
+          "reason_th": "NVDR 20 วันไม่เป็นบวก (-0.1 ลบ.)"
+        },
+        {
+          "tk": "ILM",
+          "reason_th": "NVDR 20 วันไม่เป็นบวก (-3.6 ลบ.)"
+        },
+        {
+          "tk": "SCB",
+          "reason_th": "กำไรสุทธิ YoY ไม่เติบโต (Bank-Aware)"
+        },
+        {
+          "tk": "MAJOR",
+          "reason_th": "NVDR 20 วันไม่เป็นบวก (-4.6 ลบ.)"
         },
         {
           "tk": "BJC",
-          "reason_th": "NVDR 20 วันไม่เป็นบวก (-48.6 ลบ.)"
+          "reason_th": "NVDR 20 วันไม่เป็นบวก (-164.4 ลบ.)"
         },
         {
-          "tk": "PLAT",
-          "reason_th": "NVDR 20 วันไม่เป็นบวก (-5.6 ลบ.)"
+          "tk": "TVO",
+          "reason_th": "NVDR 20 วันไม่เป็นบวก (-5.2 ลบ.)"
         },
         {
-          "tk": "GABLE",
-          "reason_th": "NVDR 20 วันไม่เป็นบวก (-0.4 ลบ.)"
+          "tk": "KLINIQ",
+          "reason_th": "NVDR 20 วันไม่เป็นบวก (-0.1 ลบ.)"
+        },
+        {
+          "tk": "KTB",
+          "reason_th": "กำไรสุทธิ YoY ไม่เติบโต (Bank-Aware)"
+        },
+        {
+          "tk": "KBANK",
+          "reason_th": "กำไรสุทธิ YoY ไม่เติบโต (Bank-Aware) และ NVDR 20 วันไม่เป็นบวก (-2369.4 ลบ.)"
         },
         {
           "tk": "BEM",
-          "reason_th": "NVDR 20 วันไม่เป็นบวก (-73.6 ลบ.)"
+          "reason_th": "NVDR 20 วันไม่เป็นบวก (-54.4 ลบ.)"
+        },
+        {
+          "tk": "TCAP",
+          "reason_th": "NVDR 20 วันไม่เป็นบวก (-1062.8 ลบ.)"
+        },
+        {
+          "tk": "CHG",
+          "reason_th": "NVDR 20 วันไม่เป็นบวก (-18.4 ลบ.)"
         }
       ]
     }
   },
   "hero_of_weak": {
-    "weak_sectors_count": 13,
-    "checked_stocks_count": 30,
-    "clean_count": 10,
+    "weak_sectors_count": 9,
+    "checked_stocks_count": 25,
+    "clean_count": 8,
     "heroes": [
       {
-        "tk": "TTA",
-        "sector": "TRANS",
-        "from_hi": -25.3,
-        "nvdr_20d_m": 8.9,
+        "tk": "SCGP",
+        "sector": "PKG",
+        "from_hi": -26.1,
+        "nvdr_20d_m": 486.5,
         "nvdr_buying_dip": true,
-        "pe": 5.4,
-        "pbv": 0.25,
-        "div_yield": 6.1,
-        "fund_note_th": "กำไรสุทธิ Q3/2026 +125.5% YoY · D/E 0.50x · ปันผล 6.1% · ต่างชาติเริ่มเก็บสวน"
+        "pe": 14.3,
+        "pbv": 1.29,
+        "div_yield": 3.6,
+        "fund_note_th": "กำไรสุทธิ Q3/2026 +126.1% YoY · D/E 0.93x · ปันผล 3.6% · ต่างชาติเริ่มเก็บสวน"
       },
       {
         "tk": "TEAM",
         "sector": "ETRON",
-        "from_hi": -29.5,
-        "nvdr_20d_m": 2.9,
+        "from_hi": -31.9,
+        "nvdr_20d_m": 4.4,
         "nvdr_buying_dip": true,
-        "pe": 9.6,
-        "pbv": 2.03,
-        "div_yield": 5.7,
-        "fund_note_th": "กำไรสุทธิ Q3/2026 +135.8% YoY · เงินสดสุทธิ · ปันผล 5.7% · ต่างชาติเริ่มเก็บสวน"
-      },
-      {
-        "tk": "EASTW",
-        "sector": "ENERG",
-        "from_hi": -46.9,
-        "nvdr_20d_m": 0.1,
-        "nvdr_buying_dip": true,
-        "pe": 30.9,
-        "pbv": 0.44,
-        "div_yield": 0.6,
-        "fund_note_th": "รายได้ Q3/2026 +7.5% YoY · D/E 1.37x · ปันผล 0.6% · ต่างชาติเริ่มเก็บสวน"
+        "pe": 9.3,
+        "pbv": 1.96,
+        "div_yield": 5.9,
+        "fund_note_th": "กำไรสุทธิ Q3/2026 +135.8% YoY · เงินสดสุทธิ · ปันผล 5.9% · ต่างชาติเริ่มเก็บสวน"
       }
     ],
     "watch": [
       {
-        "tk": "UKEM",
-        "sector": "m-INDUS",
-        "from_hi": -40.5,
-        "nvdr_20d_m": -1.7,
+        "tk": "EASTW",
+        "sector": "ENERG",
+        "from_hi": -46.6,
+        "nvdr_20d_m": -0.7,
         "nvdr_buying_dip": false,
-        "pe": 2.8,
-        "pbv": 0.93,
-        "div_yield": 1.5,
-        "fund_note_th": "กำไรสุทธิ Q3/2026 +83.8% YoY · D/E 0.73x · ปันผล 1.5% · ไม่มีธงแดง (รอ NVDR ยืนยัน)"
-      },
-      {
-        "tk": "PTTGC",
-        "sector": "PETRO",
-        "from_hi": -30.1,
-        "nvdr_20d_m": -1006.1,
-        "nvdr_buying_dip": false,
-        "pe": 8.7,
-        "pbv": 0.55,
-        "div_yield": 2.9,
-        "fund_note_th": "รายได้ Q3/2026 +30.1% YoY · D/E 1.07x · ปันผล 2.9% · ไม่มีธงแดง (รอ NVDR ยืนยัน)"
+        "pe": 31.1,
+        "pbv": 0.45,
+        "div_yield": 0.6,
+        "fund_note_th": "รายได้ Q3/2026 +7.5% YoY · D/E 1.37x · ปันผล 0.6% · ไม่มีธงแดง (รอ NVDR ยืนยัน)"
       },
       {
         "tk": "STGT",
         "sector": "PERSON",
-        "from_hi": -27.9,
-        "nvdr_20d_m": -23.0,
+        "from_hi": -27.4,
+        "nvdr_20d_m": -8.1,
         "nvdr_buying_dip": false,
-        "pe": 30.6,
+        "pe": 30.8,
         "pbv": 0.61,
         "div_yield": 8.4,
         "fund_note_th": "รายได้ Q3/2026 +3.6% YoY · D/E 0.20x · ปันผล 8.4% · ไม่มีธงแดง (รอ NVDR ยืนยัน)"
+      },
+      {
+        "tk": "PTTGC",
+        "sector": "PETRO",
+        "from_hi": -31.8,
+        "nvdr_20d_m": -737.6,
+        "nvdr_buying_dip": false,
+        "pe": 8.5,
+        "pbv": 0.53,
+        "div_yield": 3.0,
+        "fund_note_th": "รายได้ Q3/2026 +30.1% YoY · D/E 1.07x · ปันผล 3.0% · ไม่มีธงแดง (รอ NVDR ยืนยัน)"
       }
     ],
     "sector_audit": [
       {
-        "sector": "m-INDUS",
-        "sec_3m": -21.3,
-        "checked": 2,
-        "hero": null,
-        "other_clean": [
-          "UKEM",
-          "TRT"
-        ],
-        "rejected": []
-      },
-      {
         "sector": "PETRO",
-        "sec_3m": -21.0,
+        "sec_3m": -23.8,
         "checked": 1,
         "hero": null,
         "other_clean": [
@@ -398,23 +445,15 @@
       },
       {
         "sector": "PKG",
-        "sec_3m": -20.3,
-        "checked": 0,
-        "hero": null,
-        "other_clean": [],
-        "rejected": []
-      },
-      {
-        "sector": "IMM",
-        "sec_3m": -18.5,
-        "checked": 0,
-        "hero": null,
+        "sec_3m": -23.1,
+        "checked": 1,
+        "hero": "SCGP",
         "other_clean": [],
         "rejected": []
       },
       {
         "sector": "PERSON",
-        "sec_3m": -18.4,
+        "sec_3m": -18.9,
         "checked": 2,
         "hero": null,
         "other_clean": [
@@ -431,17 +470,11 @@
       },
       {
         "sector": "CONS",
-        "sec_3m": -16.6,
-        "checked": 3,
+        "sec_3m": -15.8,
+        "checked": 2,
         "hero": null,
         "other_clean": [],
         "rejected": [
-          {
-            "tk": "STECON",
-            "reasons": [
-              "มีหนี้สุทธิและกระแสเงินสดอิสระ (FCF) ติดลบ"
-            ]
-          },
           {
             "tk": "STPI",
             "reasons": [
@@ -458,7 +491,7 @@
       },
       {
         "sector": "ETRON",
-        "sec_3m": -14.3,
+        "sec_3m": -14.1,
         "checked": 5,
         "hero": "TEAM",
         "other_clean": [],
@@ -492,24 +525,17 @@
       },
       {
         "sector": "INSUR",
-        "sec_3m": -13.0,
-        "checked": 1,
+        "sec_3m": -14.1,
+        "checked": 0,
         "hero": null,
         "other_clean": [],
-        "rejected": [
-          {
-            "tk": "BLA",
-            "reasons": [
-              "กำไรสุทธิ YoY หดตัว (Bank-Aware)"
-            ]
-          }
-        ]
+        "rejected": []
       },
       {
         "sector": "TRANS",
-        "sec_3m": -12.6,
-        "checked": 4,
-        "hero": "TTA",
+        "sec_3m": -12.3,
+        "checked": 3,
+        "hero": null,
         "other_clean": [],
         "rejected": [
           {
@@ -534,37 +560,15 @@
         ]
       },
       {
-        "sector": "CONMAT",
-        "sec_3m": -10.9,
-        "checked": 0,
-        "hero": null,
-        "other_clean": [],
-        "rejected": []
-      },
-      {
-        "sector": "PROF",
-        "sec_3m": -10.8,
-        "checked": 1,
-        "hero": null,
-        "other_clean": [],
-        "rejected": [
-          {
-            "tk": "SISB",
-            "reasons": [
-              "รายได้และกำไรสุทธิหดตัว YoY"
-            ]
-          }
-        ]
-      },
-      {
         "sector": "ENERG",
-        "sec_3m": -10.7,
+        "sec_3m": -11.4,
         "checked": 10,
-        "hero": "EASTW",
+        "hero": null,
         "other_clean": [
+          "EASTW",
           "IRPC",
-          "BBGI",
-          "TOP"
+          "TOP",
+          "BBGI"
         ],
         "rejected": [
           {
@@ -587,16 +591,16 @@
             ]
           },
           {
-            "tk": "SPCG",
-            "reasons": [
-              "รายได้และกำไรสุทธิหดตัว YoY"
-            ]
-          },
-          {
             "tk": "TSE",
             "reasons": [
               "รายได้และกำไรสุทธิหดตัว YoY",
               "มีหนี้สุทธิและกระแสเงินสดอิสระ (FCF) ติดลบ"
+            ]
+          },
+          {
+            "tk": "SPCG",
+            "reasons": [
+              "รายได้และกำไรสุทธิหดตัว YoY"
             ]
           },
           {
@@ -609,14 +613,14 @@
         ]
       },
       {
-        "sector": "AGRI",
-        "sec_3m": -10.6,
+        "sector": "PROF",
+        "sec_3m": -10.4,
         "checked": 1,
         "hero": null,
         "other_clean": [],
         "rejected": [
           {
-            "tk": "UVAN",
+            "tk": "SISB",
             "reasons": [
               "รายได้และกำไรสุทธิหดตัว YoY"
             ]

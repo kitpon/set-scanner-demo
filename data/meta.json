@@ -1,26 +1,26 @@
 {
   "schema_version": "1.0",
-  "asof_date": "2026-12-17",
-  "asof_th": "17 ธ.ค. 2026",
+  "asof_date": "2026-12-23",
+  "asof_th": "23 ธ.ค. 2026",
   "data_mode": "official",
   "set_index": {
-    "close": 1439.8,
-    "chg_1d_pct": -0.12,
-    "turnover_m": 47034.1
+    "close": 1453.43,
+    "chg_1d_pct": -0.08,
+    "turnover_m": 36436.8
   },
   "regime": {
     "code": "BEAR",
     "label_th": "โหมดตลาดขาลง (Defensive)",
-    "set_vs_sma200_pct": -6.2,
-    "breadth_sma200_pct": 37.5,
+    "set_vs_sma200_pct": -5.3,
+    "breadth_sma200_pct": 38.1,
     "guidance_th": "SET อยู่ใต้เส้นเฉลี่ย 200 วัน — โมเมนตัมเสี่ยงสูง แสดง Hero ที่มี NVDR ยืนยันก่อน Leader เพื่อตรวจต่อ"
   },
   "counts": {
-    "universe_common": 806,
-    "liquid_standard": 142,
+    "universe_common": 797,
+    "liquid_standard": 137,
     "top_leaders": 9,
-    "base_pass": 33,
-    "hero_of_weak": 3
+    "base_pass": 37,
+    "hero_of_weak": 2
   },
   "phase2_enabled": {
     "calendar": true,
@@ -32,54 +32,61 @@
   "system": "SET Scanner GPT",
   "rules_version": "137910d97c23",
   "health": {
-    "expected_date": "2026-12-18",
+    "expected_date": "2026-12-24",
     "stale": true,
-    "pending_date": "2026-12-18",
+    "pending_date": "2026-12-24",
     "coverage": {
-      "prices": 806,
-      "market_cap": 842,
-      "nvdr": 480
+      "prices": 797,
+      "market_cap": 843,
+      "nvdr": 485
     }
   },
   "context_dates": {
-    "form59": "2026-12-18",
-    "cash_balance": "2026-12-18",
+    "form59": "2026-12-23",
+    "cash_balance": "2026-12-24",
     "macro": null
   },
   "filing_lag_days": [
     50,
     65
   ],
-  "prev_date": "2026-12-15",
-  "built_at": "2026-12-20T15:39:45+07:00",
+  "prev_date": "2026-12-17",
+  "built_at": "2026-12-24T21:01:44+07:00",
   "watchlist_changes": {
     "top_in": [
-      "HUMAN"
+      "TU"
     ],
     "top_out": [
-      "CHG"
+      "ITC"
     ],
-    "base_in": [],
-    "base_out": [
-      "AWC",
-      "BGRIM",
-      "HMPRO",
-      "MEGA",
+    "base_in": [
+      "KBANK",
+      "KTB",
+      "RWI",
       "SAPPE",
-      "TOA",
+      "SCB",
+      "TCAP",
+      "TFG",
       "TVO"
     ],
+    "base_out": [
+      "BA",
+      "CRC",
+      "KLINIQ",
+      "SSP"
+    ],
     "hero_in": [
-      "EASTW"
+      "SCGP"
     ],
     "hero_out": [
-      "SPRC"
+      "EASTW",
+      "TTA"
     ],
     "watch_in": [
-      "UKEM"
+      "EASTW"
     ],
     "watch_out": [
-      "TRT"
+      "UKEM"
     ]
   }
 }

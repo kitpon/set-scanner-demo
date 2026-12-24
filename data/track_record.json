@@ -1,97 +1,28 @@
 {
-  "asof_date": "2026-12-17",
+  "asof_date": "2026-12-23",
   "selections": {
     "leaders": [
+      "TU",
       "ICHI",
-      "ITC",
+      "HUMAN",
       "BCH",
       "EGCO",
-      "XO",
       "CREDIT",
-      "SCGD",
+      "XO",
       "SJWD",
-      "HUMAN"
+      "SCGD"
     ],
     "heroes": [
-      "TTA",
-      "TEAM",
-      "EASTW"
+      "SCGP",
+      "TEAM"
     ],
     "watch": [
+      "EASTW",
       "PTTGC",
-      "STGT",
-      "UKEM"
+      "STGT"
     ]
   },
   "selection_history": {
-    "2026-09-17": {
-      "leaders": [
-        "ITC",
-        "TTB",
-        "KBANK",
-        "TIPH",
-        "SCC",
-        "TU",
-        "AKR",
-        "CENTEL",
-        "PRM"
-      ],
-      "heroes": [],
-      "watch": [
-        "BWG"
-      ]
-    },
-    "2026-09-18": {
-      "leaders": [
-        "TTB",
-        "SCC",
-        "CENTEL",
-        "KBANK",
-        "CBG",
-        "TASCO",
-        "TU",
-        "RCL",
-        "PTTGC"
-      ],
-      "heroes": [
-        "SISB"
-      ],
-      "watch": []
-    },
-    "2026-09-21": {
-      "leaders": [
-        "SCC",
-        "TTB",
-        "KBANK",
-        "TU",
-        "AKR",
-        "CENTEL",
-        "STECON",
-        "TASCO",
-        "PRM"
-      ],
-      "heroes": [
-        "SISB"
-      ],
-      "watch": []
-    },
-    "2026-09-22": {
-      "leaders": [
-        "SCC",
-        "KBANK",
-        "TTB",
-        "TU",
-        "TVO",
-        "CENTEL",
-        "PTT",
-        "PTTGC",
-        "BBGI"
-      ],
-      "heroes": [
-        "SISB"
-      ],
-      "watch": []
-    },
     "2026-09-23": {
       "leaders": [
         "SCC",
@@ -1141,6 +1072,95 @@
         "STGT",
         "UKEM"
       ]
+    },
+    "2026-12-18": {
+      "leaders": [
+        "ICHI",
+        "TU",
+        "BCH",
+        "CREDIT",
+        "SCGD",
+        "SJWD",
+        "HUMAN",
+        "XO",
+        "CPALL"
+      ],
+      "heroes": [
+        "TTA",
+        "TEAM",
+        "EASTW"
+      ],
+      "watch": [
+        "PTTGC",
+        "STGT",
+        "UKEM"
+      ]
+    },
+    "2026-12-21": {
+      "leaders": [
+        "KCG",
+        "ICHI",
+        "SJWD",
+        "EGCO",
+        "BCH",
+        "CREDIT",
+        "XO",
+        "HUMAN",
+        "MAJOR"
+      ],
+      "heroes": [
+        "TTA",
+        "TEAM"
+      ],
+      "watch": [
+        "EASTW",
+        "PTTGC",
+        "STGT",
+        "UKEM"
+      ]
+    },
+    "2026-12-22": {
+      "leaders": [
+        "KCG",
+        "TU",
+        "SJWD",
+        "BCH",
+        "EGCO",
+        "XO",
+        "CREDIT",
+        "HUMAN",
+        "PR9"
+      ],
+      "heroes": [
+        "TEAM"
+      ],
+      "watch": [
+        "PTTGC",
+        "STGT",
+        "UKEM"
+      ]
+    },
+    "2026-12-23": {
+      "leaders": [
+        "TU",
+        "ICHI",
+        "HUMAN",
+        "BCH",
+        "EGCO",
+        "CREDIT",
+        "XO",
+        "SJWD",
+        "SCGD"
+      ],
+      "heroes": [
+        "SCGP",
+        "TEAM"
+      ],
+      "watch": [
+        "EASTW",
+        "PTTGC",
+        "STGT"
+      ]
     }
   },
   "cost_pct": 0.35,
@@ -1152,67 +1172,67 @@
     {
       "id": "hero_nvdr",
       "label": "Hero ยืนยัน · NVDR บวก",
-      "n": 711,
+      "n": 713,
       "n_3m": 704,
       "unfilled": 0,
-      "gross_1m": 1.02,
-      "win_1m": 49.8,
-      "med_ex_1m": -0.12,
-      "mean_ex_1m": 0.67,
+      "gross_1m": 1.01,
+      "win_1m": 49.6,
+      "med_ex_1m": -0.16,
+      "mean_ex_1m": 0.66,
       "win_3m": 41.2,
       "mean_ex_3m": -0.56
     },
     {
       "id": "watch",
       "label": "เฝ้าดู · ยังไม่ยืนยัน",
-      "n": 728,
-      "n_3m": 727,
+      "n": 729,
+      "n_3m": 728,
       "unfilled": 0,
-      "gross_1m": 0.42,
-      "win_1m": 43.7,
-      "med_ex_1m": -1.32,
-      "mean_ex_1m": 0.07,
+      "gross_1m": 0.4,
+      "win_1m": 43.6,
+      "med_ex_1m": -1.36,
+      "mean_ex_1m": 0.05,
       "win_3m": 42.9,
       "mean_ex_3m": -1.04
     },
     {
       "id": "leaders_nvdr",
       "label": "Leader ที่แสดง · มาตรฐาน",
-      "n": 2816,
-      "n_3m": 2735,
+      "n": 2825,
+      "n_3m": 2744,
       "unfilled": 0,
       "gross_1m": 0.69,
-      "win_1m": 47.4,
-      "med_ex_1m": -0.44,
+      "win_1m": 47.5,
+      "med_ex_1m": -0.42,
       "mean_ex_1m": 0.34,
-      "win_3m": 46.2,
-      "mean_ex_3m": 0.55
+      "win_3m": 46.1,
+      "mean_ex_3m": 0.53
     },
     {
       "id": "base_pass",
       "label": "ผ่านเกณฑ์ฐาน",
-      "n": 21644,
-      "n_3m": 21088,
+      "n": 21682,
+      "n_3m": 21158,
       "unfilled": 1,
-      "gross_1m": 0.93,
-      "win_1m": 44.5,
-      "med_ex_1m": -1.24,
-      "mean_ex_1m": 0.58,
+      "gross_1m": 0.94,
+      "win_1m": 44.6,
+      "med_ex_1m": -1.23,
+      "mean_ex_1m": 0.59,
       "win_3m": 42.9,
-      "mean_ex_3m": 1.61
+      "mean_ex_3m": 1.6
     },
     {
       "id": "not_pass",
       "label": "ไม่ผ่านเกณฑ์ฐาน",
-      "n": 64622,
-      "n_3m": 63761,
+      "n": 64734,
+      "n_3m": 63866,
       "unfilled": 7,
       "gross_1m": -0.48,
       "win_1m": 41.2,
       "med_ex_1m": -1.64,
       "mean_ex_1m": -0.83,
       "win_3m": 39.1,
-      "mean_ex_3m": -1.61
+      "mean_ex_3m": -1.6
     }
   ],
   "portfolios": [
@@ -1251,274 +1271,274 @@
   ],
   "recent_signals": [
     {
-      "signal_date": "2026-12-17",
+      "signal_date": "2026-12-23",
       "entry_date": null,
-      "tk": "SJWD",
-      "sector": "TRANS",
-      "engine": "Leader",
-      "ex_1m": null,
-      "ex_to_date": null
-    },
-    {
-      "signal_date": "2026-12-17",
-      "entry_date": null,
-      "tk": "ITC",
-      "sector": "FOOD",
-      "engine": "Leader",
-      "ex_1m": null,
-      "ex_to_date": null
-    },
-    {
-      "signal_date": "2026-12-17",
-      "entry_date": null,
-      "tk": "HUMAN",
-      "sector": "ICT",
-      "engine": "Leader",
-      "ex_1m": null,
-      "ex_to_date": null
-    },
-    {
-      "signal_date": "2026-12-17",
-      "entry_date": null,
-      "tk": "TTA",
-      "sector": "TRANS",
-      "engine": "Hero",
-      "ex_1m": null,
-      "ex_to_date": null
-    },
-    {
-      "signal_date": "2026-12-17",
-      "entry_date": null,
-      "tk": "EASTW",
-      "sector": "ENERG",
-      "engine": "Hero",
-      "ex_1m": null,
-      "ex_to_date": null
-    },
-    {
-      "signal_date": "2026-12-09",
-      "entry_date": "2026-12-11",
       "tk": "TU",
       "sector": "FOOD",
       "engine": "Leader",
       "ex_1m": null,
-      "ex_to_date": -4.8
+      "ex_to_date": null
     },
     {
-      "signal_date": "2026-12-09",
-      "entry_date": "2026-12-11",
+      "signal_date": "2026-12-23",
+      "entry_date": null,
+      "tk": "SCGP",
+      "sector": "PKG",
+      "engine": "Hero",
+      "ex_1m": null,
+      "ex_to_date": null
+    },
+    {
+      "signal_date": "2026-12-17",
+      "entry_date": "2026-12-18",
+      "tk": "XO",
+      "sector": "m-AGRO",
+      "engine": "Leader",
+      "ex_1m": null,
+      "ex_to_date": 2.0
+    },
+    {
+      "signal_date": "2026-12-17",
+      "entry_date": "2026-12-18",
+      "tk": "SJWD",
+      "sector": "TRANS",
+      "engine": "Leader",
+      "ex_1m": null,
+      "ex_to_date": 0.6
+    },
+    {
+      "signal_date": "2026-12-17",
+      "entry_date": "2026-12-18",
+      "tk": "SCGD",
+      "sector": "CONMAT",
+      "engine": "Leader",
+      "ex_1m": null,
+      "ex_to_date": -1.5
+    },
+    {
+      "signal_date": "2026-12-17",
+      "entry_date": "2026-12-18",
+      "tk": "ITC",
+      "sector": "FOOD",
+      "engine": "Leader",
+      "ex_1m": null,
+      "ex_to_date": -1.2
+    },
+    {
+      "signal_date": "2026-12-17",
+      "entry_date": "2026-12-18",
+      "tk": "HUMAN",
+      "sector": "ICT",
+      "engine": "Leader",
+      "ex_1m": null,
+      "ex_to_date": 1.5
+    },
+    {
+      "signal_date": "2026-12-17",
+      "entry_date": "2026-12-18",
       "tk": "EGCO",
       "sector": "ENERG",
       "engine": "Leader",
       "ex_1m": null,
-      "ex_to_date": -1.0
+      "ex_to_date": -0.4
     },
     {
-      "signal_date": "2026-12-09",
-      "entry_date": "2026-12-11",
+      "signal_date": "2026-12-17",
+      "entry_date": "2026-12-18",
+      "tk": "TTA",
+      "sector": "TRANS",
+      "engine": "Hero",
+      "ex_1m": null,
+      "ex_to_date": -0.3
+    },
+    {
+      "signal_date": "2026-12-17",
+      "entry_date": "2026-12-18",
+      "tk": "TEAM",
+      "sector": "ETRON",
+      "engine": "Hero",
+      "ex_1m": null,
+      "ex_to_date": -3.7
+    },
+    {
+      "signal_date": "2026-12-17",
+      "entry_date": "2026-12-18",
+      "tk": "EASTW",
+      "sector": "ENERG",
+      "engine": "Hero",
+      "ex_1m": null,
+      "ex_to_date": -1.8
+    },
+    {
+      "signal_date": "2026-12-08",
+      "entry_date": "2026-12-09",
+      "tk": "CREDIT",
+      "sector": "BANK",
+      "engine": "Leader",
+      "ex_1m": null,
+      "ex_to_date": -4.7
+    },
+    {
+      "signal_date": "2026-12-08",
+      "entry_date": "2026-12-09",
       "tk": "CPAXT",
       "sector": "COMM",
+      "engine": "Leader",
+      "ex_1m": null,
+      "ex_to_date": -4.5
+    },
+    {
+      "signal_date": "2026-12-08",
+      "entry_date": "2026-12-09",
+      "tk": "CENTEL",
+      "sector": "TOURISM",
+      "engine": "Leader",
+      "ex_1m": null,
+      "ex_to_date": -7.2
+    },
+    {
+      "signal_date": "2026-12-08",
+      "entry_date": "2026-12-09",
+      "tk": "BCH",
+      "sector": "HELTH",
       "engine": "Leader",
       "ex_1m": null,
       "ex_to_date": -4.9
     },
     {
-      "signal_date": "2026-12-09",
-      "entry_date": "2026-12-11",
-      "tk": "TEAM",
-      "sector": "ETRON",
-      "engine": "Hero",
-      "ex_1m": null,
-      "ex_to_date": 3.8
-    },
-    {
-      "signal_date": "2026-12-01",
-      "entry_date": "2026-12-02",
-      "tk": "XO",
-      "sector": "m-AGRO",
-      "engine": "Leader",
-      "ex_1m": null,
-      "ex_to_date": -1.4
-    },
-    {
-      "signal_date": "2026-12-01",
-      "entry_date": "2026-12-02",
-      "tk": "KCG",
-      "sector": "FOOD",
-      "engine": "Leader",
-      "ex_1m": null,
-      "ex_to_date": 2.5
-    },
-    {
-      "signal_date": "2026-12-01",
-      "entry_date": "2026-12-02",
-      "tk": "JMART",
-      "sector": "ICT",
-      "engine": "Hero",
-      "ex_1m": null,
-      "ex_to_date": 2.4
-    },
-    {
-      "signal_date": "2026-11-24",
-      "entry_date": "2026-11-25",
-      "tk": "SCGD",
-      "sector": "CONMAT",
-      "engine": "Leader",
-      "ex_1m": null,
-      "ex_to_date": 20.4
-    },
-    {
-      "signal_date": "2026-11-24",
-      "entry_date": "2026-11-25",
-      "tk": "MAJOR",
-      "sector": "MEDIA",
-      "engine": "Leader",
-      "ex_1m": null,
-      "ex_to_date": 4.5
-    },
-    {
-      "signal_date": "2026-11-24",
-      "entry_date": "2026-11-25",
-      "tk": "ICHI",
-      "sector": "FOOD",
-      "engine": "Leader",
-      "ex_1m": null,
-      "ex_to_date": 12.1
-    },
-    {
-      "signal_date": "2026-11-24",
-      "entry_date": "2026-11-25",
-      "tk": "BCH",
-      "sector": "HELTH",
-      "engine": "Leader",
-      "ex_1m": null,
-      "ex_to_date": -2.9
-    },
-    {
-      "signal_date": "2026-11-17",
-      "entry_date": "2026-11-18",
-      "tk": "CREDIT",
-      "sector": "BANK",
-      "engine": "Leader",
-      "ex_1m": null,
-      "ex_to_date": 8.5
-    },
-    {
-      "signal_date": "2026-11-17",
-      "entry_date": "2026-11-18",
+      "signal_date": "2026-11-30",
+      "entry_date": "2026-12-01",
       "tk": "CRC",
       "sector": "COMM",
       "engine": "Leader",
       "ex_1m": null,
-      "ex_to_date": -6.4
+      "ex_to_date": -9.8
     },
     {
-      "signal_date": "2026-11-17",
-      "entry_date": "2026-11-18",
-      "tk": "CPALL",
-      "sector": "COMM",
+      "signal_date": "2026-11-30",
+      "entry_date": "2026-12-01",
+      "tk": "NCAP",
+      "sector": "FIN",
+      "engine": "Hero",
+      "ex_1m": null,
+      "ex_to_date": -9.7
+    },
+    {
+      "signal_date": "2026-11-30",
+      "entry_date": "2026-12-01",
+      "tk": "JMART",
+      "sector": "ICT",
+      "engine": "Hero",
+      "ex_1m": null,
+      "ex_to_date": 0.2
+    },
+    {
+      "signal_date": "2026-11-23",
+      "entry_date": "2026-11-24",
+      "tk": "MAJOR",
+      "sector": "MEDIA",
       "engine": "Leader",
       "ex_1m": null,
-      "ex_to_date": 4.2
+      "ex_to_date": 5.2
     },
     {
-      "signal_date": "2026-11-17",
-      "entry_date": "2026-11-18",
+      "signal_date": "2026-11-23",
+      "entry_date": "2026-11-24",
+      "tk": "ICHI",
+      "sector": "FOOD",
+      "engine": "Leader",
+      "ex_1m": null,
+      "ex_to_date": 9.3
+    },
+    {
+      "signal_date": "2026-11-23",
+      "entry_date": "2026-11-24",
       "tk": "CHG",
       "sector": "HELTH",
       "engine": "Leader",
       "ex_1m": null,
-      "ex_to_date": 1.2
+      "ex_to_date": -7.8
     },
     {
-      "signal_date": "2026-11-17",
-      "entry_date": "2026-11-18",
-      "tk": "CENTEL",
-      "sector": "TOURISM",
+      "signal_date": "2026-11-16",
+      "entry_date": "2026-11-17",
+      "tk": "CPALL",
+      "sector": "COMM",
       "engine": "Leader",
-      "ex_1m": null,
-      "ex_to_date": -0.2
+      "ex_1m": 2.2,
+      "ex_to_date": 2.6
     },
     {
-      "signal_date": "2026-11-17",
-      "entry_date": "2026-11-18",
-      "tk": "BDMS",
-      "sector": "HELTH",
-      "engine": "Leader",
-      "ex_1m": null,
-      "ex_to_date": 2.3
-    },
-    {
-      "signal_date": "2026-11-10",
-      "entry_date": "2026-11-11",
+      "signal_date": "2026-11-09",
+      "entry_date": "2026-11-10",
       "tk": "TOA",
       "sector": "CONMAT",
       "engine": "Leader",
-      "ex_1m": 4.4,
-      "ex_to_date": 1.2
+      "ex_1m": 2.1,
+      "ex_to_date": -2.5
     },
     {
-      "signal_date": "2026-11-10",
-      "entry_date": "2026-11-11",
-      "tk": "GULF",
-      "sector": "ENERG",
-      "engine": "Leader",
-      "ex_1m": -3.2,
-      "ex_to_date": -3.7
-    },
-    {
-      "signal_date": "2026-11-10",
-      "entry_date": "2026-11-11",
+      "signal_date": "2026-11-09",
+      "entry_date": "2026-11-10",
       "tk": "CPN",
       "sector": "PROP",
       "engine": "Leader",
-      "ex_1m": 0.8,
-      "ex_to_date": -0.3
+      "ex_1m": -0.4,
+      "ex_to_date": -1.9
     },
     {
-      "signal_date": "2026-11-10",
-      "entry_date": "2026-11-11",
+      "signal_date": "2026-11-09",
+      "entry_date": "2026-11-10",
       "tk": "AWC",
       "sector": "PROP",
       "engine": "Leader",
-      "ex_1m": 3.7,
-      "ex_to_date": 0.0
+      "ex_1m": 1.8,
+      "ex_to_date": -6.1
     },
     {
-      "signal_date": "2026-11-03",
-      "entry_date": "2026-11-04",
-      "tk": "TTW",
-      "sector": "ENERG",
-      "engine": "Leader",
-      "ex_1m": -1.9,
-      "ex_to_date": 1.8
+      "signal_date": "2026-11-09",
+      "entry_date": "2026-11-10",
+      "tk": "SAWAD",
+      "sector": "FIN",
+      "engine": "Hero",
+      "ex_1m": -6.8,
+      "ex_to_date": -7.3
     },
     {
-      "signal_date": "2026-11-03",
-      "entry_date": "2026-11-04",
+      "signal_date": "2026-11-02",
+      "entry_date": "2026-11-03",
       "tk": "BH",
       "sector": "HELTH",
       "engine": "Leader",
-      "ex_1m": -5.2,
-      "ex_to_date": -2.2
+      "ex_1m": -3.4,
+      "ex_to_date": -3.9
     },
     {
-      "signal_date": "2026-11-03",
-      "entry_date": "2026-11-04",
+      "signal_date": "2026-11-02",
+      "entry_date": "2026-11-03",
       "tk": "DITTO",
       "sector": "ICT",
       "engine": "Hero",
-      "ex_1m": 4.3,
-      "ex_to_date": 6.4
+      "ex_1m": 7.3,
+      "ex_to_date": 7.5
     },
     {
-      "signal_date": "2026-10-27",
-      "entry_date": "2026-10-28",
+      "signal_date": "2026-10-26",
+      "entry_date": "2026-10-27",
+      "tk": "STA",
+      "sector": "AGRI",
+      "engine": "Leader",
+      "ex_1m": -21.4,
+      "ex_to_date": -15.6
+    },
+    {
+      "signal_date": "2026-10-26",
+      "entry_date": "2026-10-27",
       "tk": "PTTEP",
       "sector": "ENERG",
       "engine": "Leader",
-      "ex_1m": -3.6,
-      "ex_to_date": -6.7
+      "ex_1m": -7.0,
+      "ex_to_date": -7.3
     }
   ]
 }

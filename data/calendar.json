@@ -1,14 +1,14 @@
 {
   "enabled": true,
-  "asof_date": "2026-12-17",
-  "window_end": "2027-03-02",
-  "note_th": "ปฏิทินเหตุการณ์ 75 วันข้างหน้า (2026-12-17 ถึง 2027-03-02): รวมวันขึ้นเครื่องหมายยืนยัน (CA/XD), กนง./FOMC/วันหยุดตลาด และประมาณการรอบส่งงบ F45 สำหรับหุ้นเด่น",
+  "asof_date": "2026-12-23",
+  "window_end": "2027-03-08",
+  "note_th": "ปฏิทินเหตุการณ์ 75 วันข้างหน้า (2026-12-23 ถึง 2027-03-08): รวมวันขึ้นเครื่องหมายยืนยัน (CA/XD), กนง./FOMC/วันหยุดตลาด และประมาณการรอบส่งงบ F45 สำหรับหุ้นเด่น",
   "counts": {
-    "total": 31,
+    "total": 30,
     "confirmed": 8,
-    "estimated": 23,
+    "estimated": 22,
     "xd": 2,
-    "earnings": 24,
+    "earnings": 23,
     "macro": 5,
     "oppday": 0
   },
@@ -158,18 +158,6 @@
       "source": "macro_calendar.yaml"
     },
     {
-      "date": "2027-02-18",
-      "tk": "TTA",
-      "category": "earnings",
-      "type": "งบ F45 (คาดการณ์)",
-      "title": "คาดการณ์รอบประกาศงบปี FY26/Q4 (กลุ่ม TRANS · รอบงวดสิ้นสุด 2026-12-31)",
-      "confirmed": false,
-      "sector": "TRANS",
-      "timing": "คาดการณ์",
-      "time": "",
-      "source": "ประมาณการรอบงบ SET"
-    },
-    {
       "date": "2027-02-19",
       "tk": "GULF",
       "category": "earnings",
@@ -219,18 +207,6 @@
     },
     {
       "date": "2027-02-22",
-      "tk": "ITC",
-      "category": "earnings",
-      "type": "งบ F45 (คาดการณ์)",
-      "title": "คาดการณ์รอบประกาศงบปี FY26/Q4 (กลุ่ม FOOD · รอบงวดสิ้นสุด 2026-12-31)",
-      "confirmed": false,
-      "sector": "FOOD",
-      "timing": "คาดการณ์",
-      "time": "",
-      "source": "ประมาณการรอบงบ SET"
-    },
-    {
-      "date": "2027-02-22",
       "tk": "PTTEP",
       "category": "earnings",
       "type": "งบ F45 (คาดการณ์)",
@@ -261,6 +237,18 @@
       "title": "คาดการณ์รอบประกาศงบปี FY26/Q4 (กลุ่ม ETRON · รอบงวดสิ้นสุด 2026-12-31)",
       "confirmed": false,
       "sector": "ETRON",
+      "timing": "คาดการณ์",
+      "time": "",
+      "source": "ประมาณการรอบงบ SET"
+    },
+    {
+      "date": "2027-02-22",
+      "tk": "TU",
+      "category": "earnings",
+      "type": "งบ F45 (คาดการณ์)",
+      "title": "คาดการณ์รอบประกาศงบปี FY26/Q4 (กลุ่ม FOOD · รอบงวดสิ้นสุด 2026-12-31)",
+      "confirmed": false,
+      "sector": "FOOD",
       "timing": "คาดการณ์",
       "time": "",
       "source": "ประมาณการรอบงบ SET"
@@ -302,6 +290,18 @@
       "source": "ประมาณการรอบงบ SET"
     },
     {
+      "date": "2027-02-23",
+      "tk": "SCGP",
+      "category": "earnings",
+      "type": "งบ F45 (คาดการณ์)",
+      "title": "คาดการณ์รอบประกาศงบปี FY26/Q4 (กลุ่ม PKG · รอบงวดสิ้นสุด 2026-12-31)",
+      "confirmed": false,
+      "sector": "PKG",
+      "timing": "คาดการณ์",
+      "time": "",
+      "source": "ประมาณการรอบงบ SET"
+    },
+    {
       "date": "2027-02-24",
       "tk": null,
       "category": "macro",
@@ -321,18 +321,6 @@
       "title": "คาดการณ์รอบประกาศงบปี FY26/Q4 (กลุ่ม COMM · รอบงวดสิ้นสุด 2026-12-31)",
       "confirmed": false,
       "sector": "COMM",
-      "timing": "คาดการณ์",
-      "time": "",
-      "source": "ประมาณการรอบงบ SET"
-    },
-    {
-      "date": "2027-02-24",
-      "tk": "EASTW",
-      "category": "earnings",
-      "type": "งบ F45 (คาดการณ์)",
-      "title": "คาดการณ์รอบประกาศงบปี FY26/Q4 (กลุ่ม ENERG · รอบงวดสิ้นสุด 2026-12-31)",
-      "confirmed": false,
-      "sector": "ENERG",
       "timing": "คาดการณ์",
       "time": "",
       "source": "ประมาณการรอบงบ SET"

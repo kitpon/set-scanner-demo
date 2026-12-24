@@ -1,5 +1,6 @@
 import { el, fmtPct, fmtNum } from '../components.js';
 import { buildTrackRecordPanel } from './scanner.js';
+import { forwardPanel } from './strategies.js';
 
 export async function render(container, ctx) {
   const data = await ctx.loadJson('track_record.json');
@@ -15,6 +16,13 @@ export async function render(container, ctx) {
     ]));
   }
   container.appendChild(grid);
+  if(ctx.dataMode==='data'){
+    const slot=el('div',{class:'v2-page'});
+    container.appendChild(slot);
+    const v2=await ctx.loadJson('strategies.json').catch(()=>null);
+    if(v2 && v2.asof===ctx.meta.asof_date)slot.appendChild(forwardPanel(v2,ctx));
+    if(slot.isConnected===false && container.isConnected===true)return;
+  }
   const history = data.selection_history || {};
   const dates = Object.keys(history).sort().reverse();
   if (dates.length) {
@@ -26,7 +34,10 @@ export async function render(container, ctx) {
         const names = selected[key];
         details.appendChild(el('div', {class:'history-row'}, [
           el('strong', {}, title + ' · ' + names.length),
-          el('span', {class:'num'}, names.join('  ·  ') || '—'),
+          el('span', {class:'num'}, names.length ? names.flatMap((tk,i)=>[
+            i?'  ·  ':'',
+            ctx.stocks?.s?.[tk]?el('button',{class:'v2-tk',type:'button','data-tk':tk},tk):tk,
+          ]) : '—'),
         ]));
       }
     }
