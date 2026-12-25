@@ -193,13 +193,13 @@ export function mountChart(body,drawer,tk,meta,load) {
         if(active.has('Signal')){
           if(signal?.[1])tags.push('Pivot '+num(signal[1])+' / Low '+num(signal[2]));
           if(signal?.[6])tags.push('เบรก '+num(signal[6]));
-          if(signal?.[3]||signal?.[4])tags.push((signal[3]?'VCP A':'Leaders+ ใหม่')+(signal[5]?' · SET ผ่าน':' · เฝ้าดู'));
+          if(signal?.[3]||signal?.[4])tags.push((signal[3]?'VCP A ณ วันเบรก':'Leaders+ ใหม่')+(signal[5]?' · SET ผ่าน':' · เฝ้าดู'));
           if(data.history[d])tags.push(data.history[d]==='H'?'Hero':'Leader');
           if(data.trades?.[d])tags.push(data.trades[d]==='IN'?'เข้าพอร์ตจำลอง':'ออกจากพอร์ตจำลอง');
         }
       }
       dates.textContent=shortDate(v[0][0])+' – '+shortDate(v.at(-1)[0])+' · '+n+' แท่ง';
-      info.textContent=tags.filter(Boolean).join(' · ')+(isDay&&active.has('Signal')?'  |  V เบรก A · + Leaders+ ใหม่ · L/H รายชื่อย้อนหลัง':'');
+      info.textContent=tags.filter(Boolean).join(' · ')+(isDay&&active.has('Signal')?'  |  V เกรด A ณ วันเบรก · + Leaders+ ใหม่ · L/H รายชื่อย้อนหลัง':'');
     }
     scroll.oninput=()=>{offset=Number(scroll.max)-Number(scroll.value);cursor=null;render();};
     const pos=e=>Math.floor((e.clientX-canvas.getBoundingClientRect().left-4)*visible().length/(canvas.clientWidth-54));
@@ -223,4 +223,3 @@ export function mountChart(body,drawer,tk,meta,load) {
   start().catch(()=>{if(!closed)panel.textContent='โหลดกราฟไม่ได้หรือข้อมูลคนละชุด กรุณารีเฟรชหน้าเว็บ';});
   return ()=>{closed=true;resize?.disconnect();theme?.disconnect();drawer.classList.remove('chart-wide');};
 }
-

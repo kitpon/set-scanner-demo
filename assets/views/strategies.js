@@ -9,6 +9,8 @@ const box=(cls,content)=>el('div',{class:cls},content);
 const btn=(text,onClick,cls='')=>el('button',{type:'button',class:cls,onClick},text);
 const metric=(name,value)=>box('v2-metric',[el('small',{},name),el('strong',{class:'num'},value)]);
 const pill=(label,cls='')=>el('span',{class:'v2-label '+cls},label);
+const grade=r=>pill(r.vcp_grade??'—',r.vcp_grade==='A'?'good':'');
+const rs63=r=>r.rs==null?'—':num(100*r.rs,2);
 const tkLink=(sym,ctx)=>ctx.stocks?.s?.[sym]?el('button',{class:'v2-tk',type:'button','data-tk':sym},sym):sym;
 function table(headers,rows){
   const line=(cells,tag)=>el('tr',{},cells.map(c=>el(tag,{},c)));
@@ -66,12 +68,15 @@ export async function render(container,ctx){
   }
   if(tab===1){
     section('Breakout วันนี้','ปิดเหนือ Pivot ของวันก่อนและผ่านแนวโน้ม เกรด A ต้องมี RS63 ตั้งแต่ 80 และสภาพคล่องอันดับ 51–150',
-      by('br'),['เกรด','ปิด','Pivot เดิม','RS63','อันดับสภาพคล่อง'],r=>[pill(r.vcp?'A':'B',r.vcp?'good':''),num(r.price),num(r.prior_pivot),num(r.rs*100,1),r.liq]);
-    section('จ่อเบรก · Setup','ช่วงย่อหดตัวอย่างน้อย 2 รอบ ยืนยัน Swing 5% ด้วยแท่งถัดไป ใช้สำหรับเฝ้าดู',
-      by('setup').sort((a,b)=>a.pivot/a.price-b.pivot/b.price),['ปิด','Pivot','ระยะถึง Pivot','Swing Low','รอบย่อ','ย่อล่าสุด','RS63'],
-      r=>[num(r.price),num(r.pivot),pct((r.pivot/r.price-1)*100),num(r.support),r.legs,pct(100*r.depth),num(r.rs*100,1)]);
-    section('เบรกใน 5 วันทำการ','วันที่เกิดสัญญาณและระดับที่ทราบก่อนเบรก',data.recent,['วันที่','Pivot','เกรด'],
-      r=>[r.date.slice(0,10),num(r.prior_pivot),r.vcp?'A':'B']);
+      by('br'),['เกรด','ปิด','Pivot เดิม','RS63','อันดับสภาพคล่อง'],r=>[grade(r),num(r.price),num(r.prior_pivot),rs63(r),r.liq]);
+    section('จ่อเบรก · Setup','ช่วงย่อหดตัวอย่างน้อย 2 รอบ · ZigZag 5% นับการกลับตัวในแท่งเดียวกันเมื่อปิดวัน · ใช้เฝ้าดู',
+      by('setup').sort((a,b)=>a.pivot/a.price-b.pivot/b.price),
+      ['เกรด','ปิด','Pivot','ระยะถึง Pivot','RS63','อันดับสภาพคล่อง','Swing Low','รอบย่อ','ย่อล่าสุด'],
+      r=>[grade(r),num(r.price),num(r.pivot),pct((r.pivot/r.price-1)*100),rs63(r),r.liq,num(r.support),r.legs,pct(100*r.depth)]);
+    section('เบรกใน 5 วันทำการ','วันที่และ Pivot อ้างอิงวันเบรก · เกรด RS63 และอันดับสภาพคล่องอิงวันสแกน '+ctx.meta.asof_th,
+      data.recent,['เกรดล่าสุด','วันที่เบรก','Pivot','RS63 ล่าสุด','อันดับสภาพคล่องล่าสุด'],
+      r=>[grade(r),r.date.slice(0,10),num(r.prior_pivot),rs63(r),r.liq??'—'],
+      'เกรดล่าสุดอาจเปลี่ยนจากวันเบรก · หากไม่มีอันดับใน Top 150 วันนี้ จะแสดง —');
   }
   if(tab===2){
     section('Momentum Leaders+','ราคาปิดใกล้จุดสูงสุด 252 วันในกลุ่ม 10% แรกและผ่านแนวโน้ม เกรด A ต้องมี EPS โดยประมาณปรับขึ้นใน 60 วัน',
@@ -131,4 +136,3 @@ export function forwardPanel(data,ctx){
   }
   return card;
 }
-
