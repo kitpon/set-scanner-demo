@@ -1,0 +1,3777 @@
+{
+  "asof_date": "2026-12-24",
+  "backtest_note_th": "ด้านขวาของกราฟมี RS-Ratio สูงกว่า 100 ด้านบนมี RS-Momentum สูงกว่า 100 เส้นทางย้อนหลังใช้ติดตามทิศทางของแต่ละกลุ่มเทียบ SET",
+  "views": {
+    "sectors": {
+      "label": "SET Sectors",
+      "count": 26,
+      "right_side_weekly": 16,
+      "aligned_bullish": [
+        ".TOURISM",
+        ".FOOD",
+        ".AUTO",
+        ".HOME",
+        ".ICT"
+      ],
+      "items": [
+        {
+          "id": ".COMM",
+          "name": "Commerce",
+          "name_th": "พาณิชย์",
+          "members_preview": [
+            "CPALL",
+            "CRC",
+            "COM7",
+            "CPAXT",
+            "HMPRO"
+          ],
+          "member_count": 32,
+          "gt_sma100_count": 11,
+          "gt_sma100_idx": true,
+          "gt_sma200_idx": true,
+          "r3m_vs_set": 14.1,
+          "nvdr_20d_m": 3837.1,
+          "weekly": {
+            "quad": "Leading",
+            "rs_ratio": 108.69,
+            "rs_mom": 100.86,
+            "dir_r": "down",
+            "dir_m": "down",
+            "trail": [
+              [
+                110.9,
+                106.67
+              ],
+              [
+                111.26,
+                105.99
+              ],
+              [
+                111.29,
+                104.95
+              ],
+              [
+                110.35,
+                103.15
+              ],
+              [
+                108.69,
+                100.86
+              ]
+            ]
+          },
+          "daily": {
+            "quad": "Weakening",
+            "rs_ratio": 109.83,
+            "rs_mom": 98.01,
+            "dir_r": "down",
+            "dir_m": "down",
+            "trail": [
+              [
+                111.22,
+                99.21
+              ],
+              [
+                110.86,
+                98.85
+              ],
+              [
+                110.62,
+                98.63
+              ],
+              [
+                110.26,
+                98.34
+              ],
+              [
+                109.83,
+                98.01
+              ]
+            ]
+          }
+        },
+        {
+          "id": ".TOURISM",
+          "name": "Tourism & Leisure",
+          "name_th": "การท่องเที่ยวและสันทนาการ",
+          "members_preview": [
+            "MINT",
+            "CENTEL",
+            "ERW",
+            "SHR",
+            "SPA"
+          ],
+          "member_count": 11,
+          "gt_sma100_count": 3,
+          "gt_sma100_idx": true,
+          "gt_sma200_idx": true,
+          "r3m_vs_set": 10.8,
+          "nvdr_20d_m": 462.2,
+          "weekly": {
+            "quad": "Leading",
+            "rs_ratio": 108.18,
+            "rs_mom": 103.07,
+            "dir_r": "down",
+            "dir_m": "down",
+            "trail": [
+              [
+                106.88,
+                105.34
+              ],
+              [
+                107.49,
+                105.14
+              ],
+              [
+                108.11,
+                104.86
+              ],
+              [
+                108.41,
+                104.22
+              ],
+              [
+                108.18,
+                103.07
+              ]
+            ]
+          },
+          "daily": {
+            "quad": "Leading",
+            "rs_ratio": 109.24,
+            "rs_mom": 100.61,
+            "dir_r": "down",
+            "dir_m": "down",
+            "trail": [
+              [
+                109.7,
+                101.5
+              ],
+              [
+                109.67,
+                101.33
+              ],
+              [
+                109.71,
+                101.23
+              ],
+              [
+                109.54,
+                100.97
+              ],
+              [
+                109.24,
+                100.61
+              ]
+            ]
+          }
+        },
+        {
+          "id": ".FOOD",
+          "name": "Food & Beverage",
+          "name_th": "อาหารและเครื่องดื่ม",
+          "members_preview": [
+            "CPF",
+            "CBG",
+            "OSP",
+            "TU",
+            "ICHI"
+          ],
+          "member_count": 57,
+          "gt_sma100_count": 18,
+          "gt_sma100_idx": true,
+          "gt_sma200_idx": true,
+          "r3m_vs_set": 7.2,
+          "nvdr_20d_m": 2156.5,
+          "weekly": {
+            "quad": "Leading",
+            "rs_ratio": 106.98,
+            "rs_mom": 103.1,
+            "dir_r": "up",
+            "dir_m": "down",
+            "trail": [
+              [
+                104.81,
+                103.38
+              ],
+              [
+                105.04,
+                103.3
+              ],
+              [
+                106.34,
+                104.01
+              ],
+              [
+                106.98,
+                103.9
+              ],
+              [
+                106.98,
+                103.1
+              ]
+            ]
+          },
+          "daily": {
+            "quad": "Leading",
+            "rs_ratio": 107.88,
+            "rs_mom": 101.5,
+            "dir_r": "down",
+            "dir_m": "down",
+            "trail": [
+              [
+                107.9,
+                102.15
+              ],
+              [
+                107.96,
+                102.06
+              ],
+              [
+                108.08,
+                102.01
+              ],
+              [
+                108.05,
+                101.82
+              ],
+              [
+                107.88,
+                101.5
+              ]
+            ]
+          }
+        },
+        {
+          "id": ".HELTH",
+          "name": "Health Care Services",
+          "name_th": "การแพทย์",
+          "members_preview": [
+            "BDMS",
+            "BH",
+            "BCH",
+            "CHG",
+            "PR9"
+          ],
+          "member_count": 28,
+          "gt_sma100_count": 15,
+          "gt_sma100_idx": true,
+          "gt_sma200_idx": true,
+          "r3m_vs_set": 6.9,
+          "nvdr_20d_m": 1925.9,
+          "weekly": {
+            "quad": "Leading",
+            "rs_ratio": 106.68,
+            "rs_mom": 101.14,
+            "dir_r": "down",
+            "dir_m": "down",
+            "trail": [
+              [
+                107.34,
+                104.11
+              ],
+              [
+                107.25,
+                103.58
+              ],
+              [
+                108.26,
+                103.92
+              ],
+              [
+                108.04,
+                103.03
+              ],
+              [
+                106.68,
+                101.14
+              ]
+            ]
+          },
+          "daily": {
+            "quad": "Weakening",
+            "rs_ratio": 107.47,
+            "rs_mom": 98.98,
+            "dir_r": "down",
+            "dir_m": "down",
+            "trail": [
+              [
+                108.4,
+                99.91
+              ],
+              [
+                108.15,
+                99.64
+              ],
+              [
+                108.12,
+                99.58
+              ],
+              [
+                107.94,
+                99.4
+              ],
+              [
+                107.47,
+                98.98
+              ]
+            ]
+          }
+        },
+        {
+          "id": ".AUTO",
+          "name": "Automotive",
+          "name_th": "ยานยนต์",
+          "members_preview": [
+            "SAT",
+            "MGC",
+            "STANLY",
+            "NEX",
+            "AH"
+          ],
+          "member_count": 19,
+          "gt_sma100_count": 8,
+          "gt_sma100_idx": false,
+          "gt_sma200_idx": true,
+          "r3m_vs_set": 7.2,
+          "nvdr_20d_m": 73.2,
+          "weekly": {
+            "quad": "Leading",
+            "rs_ratio": 104.82,
+            "rs_mom": 102.82,
+            "dir_r": "up",
+            "dir_m": "down",
+            "trail": [
+              [
+                102.55,
+                102.92
+              ],
+              [
+                102.71,
+                102.6
+              ],
+              [
+                103.87,
+                103.18
+              ],
+              [
+                104.53,
+                103.2
+              ],
+              [
+                104.82,
+                102.82
+              ]
+            ]
+          },
+          "daily": {
+            "quad": "Leading",
+            "rs_ratio": 105.79,
+            "rs_mom": 101.91,
+            "dir_r": "up",
+            "dir_m": "down",
+            "trail": [
+              [
+                105.34,
+                102.24
+              ],
+              [
+                105.42,
+                102.14
+              ],
+              [
+                105.55,
+                102.08
+              ],
+              [
+                105.69,
+                102.02
+              ],
+              [
+                105.79,
+                101.91
+              ]
+            ]
+          }
+        },
+        {
+          "id": ".BANK",
+          "name": "Banking",
+          "name_th": "ธนาคาร",
+          "members_preview": [
+            "KBANK",
+            "KTB",
+            "SCB",
+            "TTB",
+            "BBL"
+          ],
+          "member_count": 11,
+          "gt_sma100_count": 7,
+          "gt_sma100_idx": true,
+          "gt_sma200_idx": true,
+          "r3m_vs_set": 5.6,
+          "nvdr_20d_m": -1122.4,
+          "weekly": {
+            "quad": "Leading",
+            "rs_ratio": 104.29,
+            "rs_mom": 100.88,
+            "dir_r": "down",
+            "dir_m": "down",
+            "trail": [
+              [
+                105.07,
+                102.96
+              ],
+              [
+                105.22,
+                102.93
+              ],
+              [
+                105.15,
+                102.54
+              ],
+              [
+                104.47,
+                101.52
+              ],
+              [
+                104.29,
+                100.88
+              ]
+            ]
+          },
+          "daily": {
+            "quad": "Weakening",
+            "rs_ratio": 104.53,
+            "rs_mom": 99.23,
+            "dir_r": "down",
+            "dir_m": "down",
+            "trail": [
+              [
+                104.7,
+                99.39
+              ],
+              [
+                104.57,
+                99.25
+              ],
+              [
+                104.59,
+                99.26
+              ],
+              [
+                104.59,
+                99.27
+              ],
+              [
+                104.53,
+                99.23
+              ]
+            ]
+          }
+        },
+        {
+          "id": ".PF&REIT",
+          "name": "Property Fund & REITs",
+          "name_th": "กองทุนรวมอสังหาฯ และ REIT",
+          "members_preview": [
+            "DIF",
+            "3BBIF",
+            "CPNREIT",
+            "FTREIT",
+            "WHART"
+          ],
+          "member_count": 56,
+          "gt_sma100_count": 13,
+          "gt_sma100_idx": false,
+          "gt_sma200_idx": true,
+          "r3m_vs_set": 5.4,
+          "nvdr_20d_m": 0.0,
+          "weekly": {
+            "quad": "Leading",
+            "rs_ratio": 104.11,
+            "rs_mom": 100.87,
+            "dir_r": "down",
+            "dir_m": "down",
+            "trail": [
+              [
+                105.06,
+                103.44
+              ],
+              [
+                104.56,
+                102.53
+              ],
+              [
+                105.21,
+                102.74
+              ],
+              [
+                104.87,
+                102.03
+              ],
+              [
+                104.11,
+                100.87
+              ]
+            ]
+          },
+          "daily": {
+            "quad": "Weakening",
+            "rs_ratio": 104.93,
+            "rs_mom": 99.77,
+            "dir_r": "down",
+            "dir_m": "down",
+            "trail": [
+              [
+                105.19,
+                100.16
+              ],
+              [
+                105.11,
+                100.04
+              ],
+              [
+                105.1,
+                99.99
+              ],
+              [
+                105.03,
+                99.9
+              ],
+              [
+                104.93,
+                99.77
+              ]
+            ]
+          }
+        },
+        {
+          "id": ".PROP",
+          "name": "Property Development",
+          "name_th": "พัฒนาอสังหาริมทรัพย์",
+          "members_preview": [
+            "CPN",
+            "AMATA",
+            "WHA",
+            "AWC",
+            "LH"
+          ],
+          "member_count": 55,
+          "gt_sma100_count": 8,
+          "gt_sma100_idx": false,
+          "gt_sma200_idx": false,
+          "r3m_vs_set": 4.7,
+          "nvdr_20d_m": 907.2,
+          "weekly": {
+            "quad": "Leading",
+            "rs_ratio": 103.33,
+            "rs_mom": 100.5,
+            "dir_r": "down",
+            "dir_m": "down",
+            "trail": [
+              [
+                104.68,
+                103.63
+              ],
+              [
+                103.88,
+                102.42
+              ],
+              [
+                103.98,
+                102.04
+              ],
+              [
+                103.62,
+                101.23
+              ],
+              [
+                103.33,
+                100.5
+              ]
+            ]
+          },
+          "daily": {
+            "quad": "Weakening",
+            "rs_ratio": 103.79,
+            "rs_mom": 99.68,
+            "dir_r": "down",
+            "dir_m": "down",
+            "trail": [
+              [
+                104.06,
+                99.6
+              ],
+              [
+                103.98,
+                99.61
+              ],
+              [
+                104.04,
+                99.76
+              ],
+              [
+                104.0,
+                99.79
+              ],
+              [
+                103.79,
+                99.68
+              ]
+            ]
+          }
+        },
+        {
+          "id": ".HOME",
+          "name": "Home & Office Products",
+          "name_th": "ของใช้ในครัวเรือน",
+          "members_preview": [
+            "TCMC",
+            "FTI",
+            "AJA",
+            "KYE",
+            "OGC"
+          ],
+          "member_count": 10,
+          "gt_sma100_count": 3,
+          "gt_sma100_idx": false,
+          "gt_sma200_idx": false,
+          "r3m_vs_set": 4.3,
+          "nvdr_20d_m": -0.2,
+          "weekly": {
+            "quad": "Leading",
+            "rs_ratio": 102.78,
+            "rs_mom": 100.61,
+            "dir_r": "down",
+            "dir_m": "down",
+            "trail": [
+              [
+                103.22,
+                102.83
+              ],
+              [
+                102.59,
+                101.65
+              ],
+              [
+                103.18,
+                101.75
+              ],
+              [
+                103.4,
+                101.52
+              ],
+              [
+                102.78,
+                100.61
+              ]
+            ]
+          },
+          "daily": {
+            "quad": "Leading",
+            "rs_ratio": 103.77,
+            "rs_mom": 100.51,
+            "dir_r": "up",
+            "dir_m": "up",
+            "trail": [
+              [
+                103.26,
+                100.19
+              ],
+              [
+                103.33,
+                100.22
+              ],
+              [
+                103.57,
+                100.42
+              ],
+              [
+                103.67,
+                100.47
+              ],
+              [
+                103.77,
+                100.51
+              ]
+            ]
+          }
+        },
+        {
+          "id": ".ICT",
+          "name": "Information & Communication",
+          "name_th": "เทคโนโลยีสารสนเทศและการสื่อสาร",
+          "members_preview": [
+            "ADVANC",
+            "TRUE",
+            "JMART",
+            "BBIK",
+            "JTS"
+          ],
+          "member_count": 37,
+          "gt_sma100_count": 7,
+          "gt_sma100_idx": false,
+          "gt_sma200_idx": false,
+          "r3m_vs_set": 5.1,
+          "nvdr_20d_m": 2648.2,
+          "weekly": {
+            "quad": "Leading",
+            "rs_ratio": 102.77,
+            "rs_mom": 101.56,
+            "dir_r": "up",
+            "dir_m": "down",
+            "trail": [
+              [
+                103.26,
+                104.65
+              ],
+              [
+                102.51,
+                103.2
+              ],
+              [
+                102.54,
+                102.62
+              ],
+              [
+                102.42,
+                101.86
+              ],
+              [
+                102.77,
+                101.56
+              ]
+            ]
+          },
+          "daily": {
+            "quad": "Leading",
+            "rs_ratio": 103.44,
+            "rs_mom": 100.65,
+            "dir_r": "up",
+            "dir_m": "up",
+            "trail": [
+              [
+                102.62,
+                99.81
+              ],
+              [
+                102.72,
+                99.93
+              ],
+              [
+                102.98,
+                100.2
+              ],
+              [
+                103.24,
+                100.46
+              ],
+              [
+                103.44,
+                100.65
+              ]
+            ]
+          }
+        },
+        {
+          "id": ".FASHION",
+          "name": "Fashion",
+          "name_th": "แฟชั่น",
+          "members_preview": [
+            "AURA",
+            "SUC",
+            "SABINA",
+            "NC",
+            "CPH"
+          ],
+          "member_count": 14,
+          "gt_sma100_count": 5,
+          "gt_sma100_idx": false,
+          "gt_sma200_idx": false,
+          "r3m_vs_set": 2.0,
+          "nvdr_20d_m": -0.3,
+          "weekly": {
+            "quad": "Weakening",
+            "rs_ratio": 101.7,
+            "rs_mom": 99.05,
+            "dir_r": "down",
+            "dir_m": "down",
+            "trail": [
+              [
+                103.88,
+                102.15
+              ],
+              [
+                103.17,
+                101.15
+              ],
+              [
+                103.13,
+                100.82
+              ],
+              [
+                103.08,
+                100.52
+              ],
+              [
+                101.7,
+                99.05
+              ]
+            ]
+          },
+          "daily": {
+            "quad": "Weakening",
+            "rs_ratio": 102.24,
+            "rs_mom": 99.05,
+            "dir_r": "down",
+            "dir_m": "down",
+            "trail": [
+              [
+                102.7,
+                99.14
+              ],
+              [
+                102.54,
+                99.08
+              ],
+              [
+                102.51,
+                99.14
+              ],
+              [
+                102.42,
+                99.14
+              ],
+              [
+                102.24,
+                99.05
+              ]
+            ]
+          }
+        },
+        {
+          "id": ".FIN",
+          "name": "Finance & Securities",
+          "name_th": "เงินทุนและหลักทรัพย์",
+          "members_preview": [
+            "TIDLOR",
+            "MTC",
+            "KTC",
+            "SAWAD",
+            "BAM"
+          ],
+          "member_count": 39,
+          "gt_sma100_count": 5,
+          "gt_sma100_idx": false,
+          "gt_sma200_idx": false,
+          "r3m_vs_set": 1.3,
+          "nvdr_20d_m": -768.5,
+          "weekly": {
+            "quad": "Leading",
+            "rs_ratio": 101.33,
+            "rs_mom": 100.31,
+            "dir_r": "down",
+            "dir_m": "down",
+            "trail": [
+              [
+                103.69,
+                105.1
+              ],
+              [
+                102.23,
+                103.11
+              ],
+              [
+                102.09,
+                102.34
+              ],
+              [
+                101.91,
+                101.5
+              ],
+              [
+                101.33,
+                100.31
+              ]
+            ]
+          },
+          "daily": {
+            "quad": "Weakening",
+            "rs_ratio": 102.0,
+            "rs_mom": 99.72,
+            "dir_r": "up",
+            "dir_m": "up",
+            "trail": [
+              [
+                101.54,
+                98.94
+              ],
+              [
+                101.57,
+                99.07
+              ],
+              [
+                101.73,
+                99.31
+              ],
+              [
+                101.91,
+                99.56
+              ],
+              [
+                102.0,
+                99.72
+              ]
+            ]
+          }
+        },
+        {
+          "id": ".MEDIA",
+          "name": "Media & Publishing",
+          "name_th": "สื่อและสิ่งพิมพ์",
+          "members_preview": [
+            "PLANB",
+            "VGI",
+            "MAJOR",
+            "MONO",
+            "TKS"
+          ],
+          "member_count": 18,
+          "gt_sma100_count": 4,
+          "gt_sma100_idx": false,
+          "gt_sma200_idx": true,
+          "r3m_vs_set": 9.1,
+          "nvdr_20d_m": -17.8,
+          "weekly": {
+            "quad": "Weakening",
+            "rs_ratio": 101.04,
+            "rs_mom": 94.32,
+            "dir_r": "down",
+            "dir_m": "down",
+            "trail": [
+              [
+                106.18,
+                98.42
+              ],
+              [
+                104.85,
+                96.93
+              ],
+              [
+                103.45,
+                95.63
+              ],
+              [
+                102.83,
+                95.27
+              ],
+              [
+                101.04,
+                94.32
+              ]
+            ]
+          },
+          "daily": {
+            "quad": "Weakening",
+            "rs_ratio": 102.03,
+            "rs_mom": 97.06,
+            "dir_r": "down",
+            "dir_m": "down",
+            "trail": [
+              [
+                104.16,
+                97.91
+              ],
+              [
+                103.74,
+                97.81
+              ],
+              [
+                103.13,
+                97.53
+              ],
+              [
+                102.52,
+                97.24
+              ],
+              [
+                102.03,
+                97.06
+              ]
+            ]
+          }
+        },
+        {
+          "id": ".INSUR",
+          "name": "Insurance",
+          "name_th": "ประกันภัยและประกันชีวิต",
+          "members_preview": [
+            "TLI",
+            "BLA",
+            "THREH",
+            "TIPH",
+            "TQM"
+          ],
+          "member_count": 14,
+          "gt_sma100_count": 5,
+          "gt_sma100_idx": false,
+          "gt_sma200_idx": false,
+          "r3m_vs_set": -1.9,
+          "nvdr_20d_m": -285.5,
+          "weekly": {
+            "quad": "Weakening",
+            "rs_ratio": 100.6,
+            "rs_mom": 98.5,
+            "dir_r": "down",
+            "dir_m": "down",
+            "trail": [
+              [
+                103.22,
+                101.51
+              ],
+              [
+                102.09,
+                100.3
+              ],
+              [
+                102.08,
+                100.16
+              ],
+              [
+                101.49,
+                99.47
+              ],
+              [
+                100.6,
+                98.5
+              ]
+            ]
+          },
+          "daily": {
+            "quad": "Weakening",
+            "rs_ratio": 100.78,
+            "rs_mom": 98.58,
+            "dir_r": "down",
+            "dir_m": "down",
+            "trail": [
+              [
+                102.15,
+                99.46
+              ],
+              [
+                101.76,
+                99.2
+              ],
+              [
+                101.5,
+                99.05
+              ],
+              [
+                101.19,
+                98.86
+              ],
+              [
+                100.78,
+                98.58
+              ]
+            ]
+          }
+        },
+        {
+          "id": ".IMM",
+          "name": "Industrial Materials & Machinery",
+          "name_th": "วัสดุอุตสาหกรรมและเครื่องจักร",
+          "members_preview": [
+            "PSP",
+            "AKR",
+            "ASEFA",
+            "HTECH",
+            "PCC"
+          ],
+          "member_count": 19,
+          "gt_sma100_count": 3,
+          "gt_sma100_idx": false,
+          "gt_sma200_idx": true,
+          "r3m_vs_set": -1.0,
+          "nvdr_20d_m": -23.3,
+          "weekly": {
+            "quad": "Weakening",
+            "rs_ratio": 100.13,
+            "rs_mom": 98.42,
+            "dir_r": "down",
+            "dir_m": "down",
+            "trail": [
+              [
+                101.85,
+                99.18
+              ],
+              [
+                100.94,
+                98.55
+              ],
+              [
+                100.5,
+                98.36
+              ],
+              [
+                100.52,
+                98.59
+              ],
+              [
+                100.13,
+                98.42
+              ]
+            ]
+          },
+          "daily": {
+            "quad": "Weakening",
+            "rs_ratio": 100.61,
+            "rs_mom": 99.89,
+            "dir_r": "up",
+            "dir_m": "up",
+            "trail": [
+              [
+                100.6,
+                99.52
+              ],
+              [
+                100.53,
+                99.56
+              ],
+              [
+                100.58,
+                99.71
+              ],
+              [
+                100.6,
+                99.81
+              ],
+              [
+                100.61,
+                99.89
+              ]
+            ]
+          }
+        },
+        {
+          "id": ".CONMAT",
+          "name": "Construction Materials",
+          "name_th": "วัสดุก่อสร้าง",
+          "members_preview": [
+            "SCC",
+            "TASCO",
+            "EPG",
+            "TOA",
+            "SCGD"
+          ],
+          "member_count": 21,
+          "gt_sma100_count": 5,
+          "gt_sma100_idx": false,
+          "gt_sma200_idx": false,
+          "r3m_vs_set": -0.5,
+          "nvdr_20d_m": 269.1,
+          "weekly": {
+            "quad": "Weakening",
+            "rs_ratio": 100.0,
+            "rs_mom": 98.74,
+            "dir_r": "up",
+            "dir_m": "up",
+            "trail": [
+              [
+                99.4,
+                96.76
+              ],
+              [
+                99.36,
+                97.17
+              ],
+              [
+                99.57,
+                97.71
+              ],
+              [
+                99.97,
+                98.4
+              ],
+              [
+                100.0,
+                98.74
+              ]
+            ]
+          },
+          "daily": {
+            "quad": "Leading",
+            "rs_ratio": 100.21,
+            "rs_mom": 100.32,
+            "dir_r": "down",
+            "dir_m": "down",
+            "trail": [
+              [
+                100.52,
+                100.7
+              ],
+              [
+                100.4,
+                100.56
+              ],
+              [
+                100.42,
+                100.56
+              ],
+              [
+                100.35,
+                100.47
+              ],
+              [
+                100.21,
+                100.32
+              ]
+            ]
+          }
+        },
+        {
+          "id": ".ENERG",
+          "name": "Energy & Utilities",
+          "name_th": "พลังงานและสาธารณูปโภค",
+          "members_preview": [
+            "PTT",
+            "GULF",
+            "PTTEP",
+            "TOP",
+            "BCP"
+          ],
+          "member_count": 55,
+          "gt_sma100_count": 7,
+          "gt_sma100_idx": false,
+          "gt_sma200_idx": false,
+          "r3m_vs_set": 0.2,
+          "nvdr_20d_m": -7485.8,
+          "weekly": {
+            "quad": "Lagging",
+            "rs_ratio": 99.82,
+            "rs_mom": 97.97,
+            "dir_r": "down",
+            "dir_m": "down",
+            "trail": [
+              [
+                101.47,
+                98.42
+              ],
+              [
+                100.78,
+                98.1
+              ],
+              [
+                100.63,
+                98.25
+              ],
+              [
+                100.17,
+                98.06
+              ],
+              [
+                99.82,
+                97.97
+              ]
+            ]
+          },
+          "daily": {
+            "quad": "Weakening",
+            "rs_ratio": 100.12,
+            "rs_mom": 99.34,
+            "dir_r": "down",
+            "dir_m": "down",
+            "trail": [
+              [
+                100.48,
+                99.33
+              ],
+              [
+                100.34,
+                99.29
+              ],
+              [
+                100.35,
+                99.39
+              ],
+              [
+                100.27,
+                99.4
+              ],
+              [
+                100.12,
+                99.34
+              ]
+            ]
+          }
+        },
+        {
+          "id": ".PROF",
+          "name": "Professional Services",
+          "name_th": "บริการเฉพาะกิจ",
+          "members_preview": [
+            "BWG",
+            "SISB",
+            "PRTR",
+            "GENCO",
+            "SO"
+          ],
+          "member_count": 6,
+          "gt_sma100_count": 1,
+          "gt_sma100_idx": false,
+          "gt_sma200_idx": false,
+          "r3m_vs_set": -3.4,
+          "nvdr_20d_m": 5.0,
+          "weekly": {
+            "quad": "Improving",
+            "rs_ratio": 99.17,
+            "rs_mom": 100.2,
+            "dir_r": "down",
+            "dir_m": "down",
+            "trail": [
+              [
+                99.68,
+                101.94
+              ],
+              [
+                98.37,
+                100.34
+              ],
+              [
+                98.76,
+                100.45
+              ],
+              [
+                99.24,
+                100.6
+              ],
+              [
+                99.17,
+                100.2
+              ]
+            ]
+          },
+          "daily": {
+            "quad": "Improving",
+            "rs_ratio": 99.85,
+            "rs_mom": 101.12,
+            "dir_r": "up",
+            "dir_m": "up",
+            "trail": [
+              [
+                98.88,
+                99.98
+              ],
+              [
+                99.1,
+                100.29
+              ],
+              [
+                99.43,
+                100.69
+              ],
+              [
+                99.76,
+                101.04
+              ],
+              [
+                99.85,
+                101.12
+              ]
+            ]
+          }
+        },
+        {
+          "id": ".STEEL",
+          "name": "Steel & Metal Products",
+          "name_th": "เหล็กและผลิตภัณฑ์โลหะ",
+          "members_preview": [
+            "MCS",
+            "TYCN",
+            "TSTH",
+            "PAP",
+            "TMT"
+          ],
+          "member_count": 17,
+          "gt_sma100_count": 1,
+          "gt_sma100_idx": false,
+          "gt_sma200_idx": false,
+          "r3m_vs_set": -3.3,
+          "nvdr_20d_m": 0.3,
+          "weekly": {
+            "quad": "Lagging",
+            "rs_ratio": 98.79,
+            "rs_mom": 99.74,
+            "dir_r": "down",
+            "dir_m": "up",
+            "trail": [
+              [
+                98.71,
+                98.26
+              ],
+              [
+                98.27,
+                98.33
+              ],
+              [
+                98.78,
+                99.24
+              ],
+              [
+                98.84,
+                99.59
+              ],
+              [
+                98.79,
+                99.74
+              ]
+            ]
+          },
+          "daily": {
+            "quad": "Improving",
+            "rs_ratio": 98.89,
+            "rs_mom": 100.59,
+            "dir_r": "up",
+            "dir_m": "down",
+            "trail": [
+              [
+                98.56,
+                100.3
+              ],
+              [
+                98.69,
+                100.45
+              ],
+              [
+                98.82,
+                100.57
+              ],
+              [
+                98.87,
+                100.61
+              ],
+              [
+                98.89,
+                100.59
+              ]
+            ]
+          }
+        },
+        {
+          "id": ".TRANS",
+          "name": "Transportation & Logistics",
+          "name_th": "ขนส่งและโลจิสติกส์",
+          "members_preview": [
+            "AOT",
+            "BEM",
+            "THAI",
+            "BA",
+            "RCL"
+          ],
+          "member_count": 25,
+          "gt_sma100_count": 7,
+          "gt_sma100_idx": false,
+          "gt_sma200_idx": false,
+          "r3m_vs_set": -2.9,
+          "nvdr_20d_m": 684.6,
+          "weekly": {
+            "quad": "Lagging",
+            "rs_ratio": 98.06,
+            "rs_mom": 98.32,
+            "dir_r": "down",
+            "dir_m": "down",
+            "trail": [
+              [
+                102.22,
+                102.7
+              ],
+              [
+                101.15,
+                101.52
+              ],
+              [
+                99.78,
+                100.08
+              ],
+              [
+                98.47,
+                98.78
+              ],
+              [
+                98.06,
+                98.32
+              ]
+            ]
+          },
+          "daily": {
+            "quad": "Lagging",
+            "rs_ratio": 97.71,
+            "rs_mom": 97.95,
+            "dir_r": "up",
+            "dir_m": "up",
+            "trail": [
+              [
+                97.94,
+                97.12
+              ],
+              [
+                97.73,
+                97.16
+              ],
+              [
+                97.7,
+                97.4
+              ],
+              [
+                97.64,
+                97.6
+              ],
+              [
+                97.71,
+                97.95
+              ]
+            ]
+          }
+        },
+        {
+          "id": ".PERSON",
+          "name": "Personal Products & Pharma",
+          "name_th": "ของใช้ส่วนตัวและเวชภัณฑ์",
+          "members_preview": [
+            "STGT",
+            "NEO",
+            "TMAN",
+            "BLC",
+            "KISS"
+          ],
+          "member_count": 15,
+          "gt_sma100_count": 4,
+          "gt_sma100_idx": false,
+          "gt_sma200_idx": false,
+          "r3m_vs_set": -2.7,
+          "nvdr_20d_m": 8.4,
+          "weekly": {
+            "quad": "Lagging",
+            "rs_ratio": 98.05,
+            "rs_mom": 98.52,
+            "dir_r": "down",
+            "dir_m": "down",
+            "trail": [
+              [
+                99.67,
+                99.23
+              ],
+              [
+                98.82,
+                98.58
+              ],
+              [
+                98.78,
+                98.72
+              ],
+              [
+                98.5,
+                98.7
+              ],
+              [
+                98.05,
+                98.52
+              ]
+            ]
+          },
+          "daily": {
+            "quad": "Lagging",
+            "rs_ratio": 97.92,
+            "rs_mom": 99.36,
+            "dir_r": "up",
+            "dir_m": "up",
+            "trail": [
+              [
+                98.0,
+                99.12
+              ],
+              [
+                97.89,
+                99.1
+              ],
+              [
+                97.9,
+                99.19
+              ],
+              [
+                97.89,
+                99.26
+              ],
+              [
+                97.92,
+                99.36
+              ]
+            ]
+          }
+        },
+        {
+          "id": ".AGRI",
+          "name": "Agribusiness",
+          "name_th": "ธุรกิจการเกษตร",
+          "members_preview": [
+            "STA",
+            "GFPT",
+            "NER",
+            "PCE",
+            "UVAN"
+          ],
+          "member_count": 13,
+          "gt_sma100_count": 3,
+          "gt_sma100_idx": false,
+          "gt_sma200_idx": false,
+          "r3m_vs_set": -2.7,
+          "nvdr_20d_m": -294.5,
+          "weekly": {
+            "quad": "Lagging",
+            "rs_ratio": 97.71,
+            "rs_mom": 98.25,
+            "dir_r": "up",
+            "dir_m": "up",
+            "trail": [
+              [
+                97.02,
+                94.26
+              ],
+              [
+                95.91,
+                94.08
+              ],
+              [
+                95.86,
+                94.9
+              ],
+              [
+                96.84,
+                96.69
+              ],
+              [
+                97.71,
+                98.25
+              ]
+            ]
+          },
+          "daily": {
+            "quad": "Improving",
+            "rs_ratio": 98.07,
+            "rs_mom": 101.55,
+            "dir_r": "up",
+            "dir_m": "up",
+            "trail": [
+              [
+                97.61,
+                101.01
+              ],
+              [
+                97.6,
+                101.07
+              ],
+              [
+                97.79,
+                101.3
+              ],
+              [
+                97.95,
+                101.47
+              ],
+              [
+                98.07,
+                101.55
+              ]
+            ]
+          }
+        },
+        {
+          "id": ".CONS",
+          "name": "Construction Services",
+          "name_th": "บริการรับเหมาก่อสร้าง",
+          "members_preview": [
+            "STECON",
+            "CK",
+            "STPI",
+            "CNT",
+            "SRICHA"
+          ],
+          "member_count": 30,
+          "gt_sma100_count": 3,
+          "gt_sma100_idx": false,
+          "gt_sma200_idx": false,
+          "r3m_vs_set": -3.0,
+          "nvdr_20d_m": -72.0,
+          "weekly": {
+            "quad": "Lagging",
+            "rs_ratio": 97.56,
+            "rs_mom": 97.8,
+            "dir_r": "up",
+            "dir_m": "up",
+            "trail": [
+              [
+                101.57,
+                100.9
+              ],
+              [
+                99.11,
+                98.48
+              ],
+              [
+                97.52,
+                97.14
+              ],
+              [
+                96.7,
+                96.7
+              ],
+              [
+                97.56,
+                97.8
+              ]
+            ]
+          },
+          "daily": {
+            "quad": "Improving",
+            "rs_ratio": 98.41,
+            "rs_mom": 100.64,
+            "dir_r": "up",
+            "dir_m": "up",
+            "trail": [
+              [
+                97.37,
+                98.5
+              ],
+              [
+                97.7,
+                99.14
+              ],
+              [
+                98.06,
+                99.8
+              ],
+              [
+                98.35,
+                100.35
+              ],
+              [
+                98.41,
+                100.64
+              ]
+            ]
+          }
+        },
+        {
+          "id": ".PKG",
+          "name": "Packaging",
+          "name_th": "บรรจุภัณฑ์",
+          "members_preview": [
+            "SCGP",
+            "SMPC",
+            "TMD",
+            "UNIX",
+            "BGC"
+          ],
+          "member_count": 20,
+          "gt_sma100_count": 6,
+          "gt_sma100_idx": false,
+          "gt_sma200_idx": false,
+          "r3m_vs_set": -9.7,
+          "nvdr_20d_m": 479.3,
+          "weekly": {
+            "quad": "Lagging",
+            "rs_ratio": 95.74,
+            "rs_mom": 97.84,
+            "dir_r": "down",
+            "dir_m": "down",
+            "trail": [
+              [
+                97.91,
+                97.53
+              ],
+              [
+                97.22,
+                97.49
+              ],
+              [
+                96.69,
+                97.61
+              ],
+              [
+                96.5,
+                98.05
+              ],
+              [
+                95.74,
+                97.84
+              ]
+            ]
+          },
+          "daily": {
+            "quad": "Lagging",
+            "rs_ratio": 95.71,
+            "rs_mom": 98.66,
+            "dir_r": "down",
+            "dir_m": "up",
+            "trail": [
+              [
+                96.38,
+                98.85
+              ],
+              [
+                96.1,
+                98.69
+              ],
+              [
+                96.01,
+                98.73
+              ],
+              [
+                95.82,
+                98.66
+              ],
+              [
+                95.71,
+                98.66
+              ]
+            ]
+          }
+        },
+        {
+          "id": ".PETRO",
+          "name": "Petrochemicals & Chemicals",
+          "name_th": "ปิโตรเคมีและเคมีภัณฑ์",
+          "members_preview": [
+            "PTTGC",
+            "IVL",
+            "CMAN",
+            "GC",
+            "GGC"
+          ],
+          "member_count": 11,
+          "gt_sma100_count": 1,
+          "gt_sma100_idx": false,
+          "gt_sma200_idx": false,
+          "r3m_vs_set": -14.8,
+          "nvdr_20d_m": -1268.0,
+          "weekly": {
+            "quad": "Lagging",
+            "rs_ratio": 92.49,
+            "rs_mom": 93.19,
+            "dir_r": "up",
+            "dir_m": "up",
+            "trail": [
+              [
+                92.01,
+                83.28
+              ],
+              [
+                91.2,
+                84.78
+              ],
+              [
+                90.55,
+                86.6
+              ],
+              [
+                92.1,
+                90.47
+              ],
+              [
+                92.49,
+                93.19
+              ]
+            ]
+          },
+          "daily": {
+            "quad": "Improving",
+            "rs_ratio": 92.38,
+            "rs_mom": 100.61,
+            "dir_r": "down",
+            "dir_m": "down",
+            "trail": [
+              [
+                92.49,
+                100.29
+              ],
+              [
+                92.57,
+                100.56
+              ],
+              [
+                92.66,
+                100.77
+              ],
+              [
+                92.51,
+                100.7
+              ],
+              [
+                92.38,
+                100.61
+              ]
+            ]
+          }
+        },
+        {
+          "id": ".ETRON",
+          "name": "Electronic Components",
+          "name_th": "ชิ้นส่วนอิเล็กทรอนิกส์",
+          "members_preview": [
+            "DELTA",
+            "KCE",
+            "HANA",
+            "CCET",
+            "SMT"
+          ],
+          "member_count": 8,
+          "gt_sma100_count": 1,
+          "gt_sma100_idx": false,
+          "gt_sma200_idx": false,
+          "r3m_vs_set": -15.6,
+          "nvdr_20d_m": -2904.4,
+          "weekly": {
+            "quad": "Improving",
+            "rs_ratio": 86.8,
+            "rs_mom": 100.04,
+            "dir_r": "up",
+            "dir_m": "up",
+            "trail": [
+              [
+                81.55,
+                89.73
+              ],
+              [
+                83.46,
+                92.6
+              ],
+              [
+                83.34,
+                93.56
+              ],
+              [
+                85.1,
+                96.75
+              ],
+              [
+                86.8,
+                100.04
+              ]
+            ]
+          },
+          "daily": {
+            "quad": "Improving",
+            "rs_ratio": 84.77,
+            "rs_mom": 102.84,
+            "dir_r": "up",
+            "dir_m": "up",
+            "trail": [
+              [
+                83.68,
+                102.43
+              ],
+              [
+                84.24,
+                102.91
+              ],
+              [
+                84.05,
+                102.45
+              ],
+              [
+                84.24,
+                102.44
+              ],
+              [
+                84.77,
+                102.84
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    "themes": {
+      "label": "Thai Themes",
+      "count": 15,
+      "right_side_weekly": 9,
+      "aligned_bullish": [
+        "beverage_consumer",
+        "export_food_pet",
+        "property_residential"
+      ],
+      "items": [
+        {
+          "id": "beverage_consumer",
+          "name": "Beverage & Consumer",
+          "name_th": "เครื่องดื่มและอุปโภค",
+          "members_preview": [
+            "CBG",
+            "OSP",
+            "ICHI",
+            "TKN",
+            "SAPPE"
+          ],
+          "member_count": 8,
+          "gt_sma100_count": 6,
+          "gt_sma100_idx": true,
+          "gt_sma200_idx": true,
+          "r3m_vs_set": 17.3,
+          "nvdr_20d_m": 1153.9,
+          "weekly": {
+            "quad": "Leading",
+            "rs_ratio": 112.58,
+            "rs_mom": 105.6,
+            "dir_r": "down",
+            "dir_m": "down",
+            "trail": [
+              [
+                108.2,
+                106.63
+              ],
+              [
+                109.72,
+                107.02
+              ],
+              [
+                112.0,
+                107.88
+              ],
+              [
+                112.81,
+                107.22
+              ],
+              [
+                112.58,
+                105.6
+              ]
+            ]
+          },
+          "daily": {
+            "quad": "Leading",
+            "rs_ratio": 114.29,
+            "rs_mom": 102.12,
+            "dir_r": "down",
+            "dir_m": "down",
+            "trail": [
+              [
+                114.63,
+                103.75
+              ],
+              [
+                114.73,
+                103.48
+              ],
+              [
+                114.8,
+                103.2
+              ],
+              [
+                114.65,
+                102.74
+              ],
+              [
+                114.29,
+                102.12
+              ]
+            ]
+          },
+          "style": "defensive"
+        },
+        {
+          "id": "healthcare",
+          "name": "Healthcare & Medical Tourism",
+          "name_th": "โรงพยาบาลและการแพทย์",
+          "members_preview": [
+            "BDMS",
+            "BH",
+            "BCH",
+            "CHG",
+            "PR9"
+          ],
+          "member_count": 8,
+          "gt_sma100_count": 7,
+          "gt_sma100_idx": true,
+          "gt_sma200_idx": true,
+          "r3m_vs_set": 12.3,
+          "nvdr_20d_m": 1921.4,
+          "weekly": {
+            "quad": "Leading",
+            "rs_ratio": 108.85,
+            "rs_mom": 101.4,
+            "dir_r": "down",
+            "dir_m": "down",
+            "trail": [
+              [
+                109.61,
+                105.19
+              ],
+              [
+                110.25,
+                105.07
+              ],
+              [
+                111.09,
+                104.98
+              ],
+              [
+                110.39,
+                103.5
+              ],
+              [
+                108.85,
+                101.4
+              ]
+            ]
+          },
+          "daily": {
+            "quad": "Weakening",
+            "rs_ratio": 109.94,
+            "rs_mom": 98.51,
+            "dir_r": "down",
+            "dir_m": "down",
+            "trail": [
+              [
+                111.19,
+                99.74
+              ],
+              [
+                110.87,
+                99.38
+              ],
+              [
+                110.71,
+                99.2
+              ],
+              [
+                110.45,
+                98.95
+              ],
+              [
+                109.94,
+                98.51
+              ]
+            ]
+          },
+          "style": "defensive"
+        },
+        {
+          "id": "export_food_pet",
+          "name": "Export Food & Pet",
+          "name_th": "ส่งออกอาหารและสัตว์เลี้ยง",
+          "members_preview": [
+            "CPF",
+            "TU",
+            "ITC",
+            "TFG",
+            "BTG"
+          ],
+          "member_count": 9,
+          "gt_sma100_count": 5,
+          "gt_sma100_idx": true,
+          "gt_sma200_idx": true,
+          "r3m_vs_set": 8.8,
+          "nvdr_20d_m": 1057.8,
+          "weekly": {
+            "quad": "Leading",
+            "rs_ratio": 107.36,
+            "rs_mom": 102.67,
+            "dir_r": "down",
+            "dir_m": "down",
+            "trail": [
+              [
+                104.82,
+                102.14
+              ],
+              [
+                105.09,
+                102.19
+              ],
+              [
+                106.82,
+                103.36
+              ],
+              [
+                107.55,
+                103.47
+              ],
+              [
+                107.36,
+                102.67
+              ]
+            ]
+          },
+          "daily": {
+            "quad": "Leading",
+            "rs_ratio": 108.6,
+            "rs_mom": 101.59,
+            "dir_r": "down",
+            "dir_m": "down",
+            "trail": [
+              [
+                108.82,
+                102.59
+              ],
+              [
+                108.79,
+                102.38
+              ],
+              [
+                108.85,
+                102.24
+              ],
+              [
+                108.8,
+                101.98
+              ],
+              [
+                108.6,
+                101.59
+              ]
+            ]
+          },
+          "style": "cyclical"
+        },
+        {
+          "id": "retail_commerce",
+          "name": "Domestic Retail",
+          "name_th": "ค้าปลีกในประเทศ",
+          "members_preview": [
+            "CPALL",
+            "CRC",
+            "COM7",
+            "CPAXT",
+            "HMPRO"
+          ],
+          "member_count": 9,
+          "gt_sma100_count": 4,
+          "gt_sma100_idx": true,
+          "gt_sma200_idx": true,
+          "r3m_vs_set": 11.2,
+          "nvdr_20d_m": 3764.8,
+          "weekly": {
+            "quad": "Weakening",
+            "rs_ratio": 106.77,
+            "rs_mom": 99.76,
+            "dir_r": "down",
+            "dir_m": "down",
+            "trail": [
+              [
+                109.41,
+                104.97
+              ],
+              [
+                108.94,
+                103.72
+              ],
+              [
+                109.03,
+                103.01
+              ],
+              [
+                108.3,
+                101.67
+              ],
+              [
+                106.77,
+                99.76
+              ]
+            ]
+          },
+          "daily": {
+            "quad": "Weakening",
+            "rs_ratio": 107.67,
+            "rs_mom": 98.29,
+            "dir_r": "down",
+            "dir_m": "down",
+            "trail": [
+              [
+                108.92,
+                99.18
+              ],
+              [
+                108.65,
+                98.97
+              ],
+              [
+                108.45,
+                98.84
+              ],
+              [
+                108.12,
+                98.61
+              ],
+              [
+                107.67,
+                98.29
+              ]
+            ]
+          },
+          "style": "defensive"
+        },
+        {
+          "id": "banks",
+          "name": "Commercial Banks",
+          "name_th": "ธนาคารพาณิชย์",
+          "members_preview": [
+            "KBANK",
+            "KTB",
+            "SCB",
+            "TTB",
+            "BBL"
+          ],
+          "member_count": 9,
+          "gt_sma100_count": 6,
+          "gt_sma100_idx": true,
+          "gt_sma200_idx": true,
+          "r3m_vs_set": 5.9,
+          "nvdr_20d_m": -76.4,
+          "weekly": {
+            "quad": "Leading",
+            "rs_ratio": 104.64,
+            "rs_mom": 100.85,
+            "dir_r": "down",
+            "dir_m": "down",
+            "trail": [
+              [
+                105.45,
+                103.17
+              ],
+              [
+                105.48,
+                102.97
+              ],
+              [
+                105.48,
+                102.59
+              ],
+              [
+                104.8,
+                101.51
+              ],
+              [
+                104.64,
+                100.85
+              ]
+            ]
+          },
+          "daily": {
+            "quad": "Weakening",
+            "rs_ratio": 105.0,
+            "rs_mom": 99.21,
+            "dir_r": "down",
+            "dir_m": "down",
+            "trail": [
+              [
+                105.31,
+                99.44
+              ],
+              [
+                105.19,
+                99.33
+              ],
+              [
+                105.2,
+                99.35
+              ],
+              [
+                105.18,
+                99.34
+              ],
+              [
+                105.0,
+                99.21
+              ]
+            ]
+          },
+          "style": "defensive"
+        },
+        {
+          "id": "reit_iff",
+          "name": "REIT & Infrastructure Funds",
+          "name_th": "กองทรัสต์และกองทุนโครงสร้างพื้นฐาน",
+          "members_preview": [
+            "DIF",
+            "3BBIF",
+            "CPNREIT",
+            "FTREIT",
+            "WHART"
+          ],
+          "member_count": 8,
+          "gt_sma100_count": 2,
+          "gt_sma100_idx": false,
+          "gt_sma200_idx": true,
+          "r3m_vs_set": 3.5,
+          "nvdr_20d_m": 0.0,
+          "weekly": {
+            "quad": "Leading",
+            "rs_ratio": 103.63,
+            "rs_mom": 100.49,
+            "dir_r": "down",
+            "dir_m": "down",
+            "trail": [
+              [
+                104.97,
+                103.07
+              ],
+              [
+                104.44,
+                102.24
+              ],
+              [
+                105.02,
+                102.45
+              ],
+              [
+                104.47,
+                101.63
+              ],
+              [
+                103.63,
+                100.49
+              ]
+            ]
+          },
+          "daily": {
+            "quad": "Weakening",
+            "rs_ratio": 104.11,
+            "rs_mom": 99.33,
+            "dir_r": "down",
+            "dir_m": "down",
+            "trail": [
+              [
+                104.71,
+                99.91
+              ],
+              [
+                104.51,
+                99.72
+              ],
+              [
+                104.4,
+                99.6
+              ],
+              [
+                104.27,
+                99.48
+              ],
+              [
+                104.11,
+                99.33
+              ]
+            ]
+          },
+          "style": "income"
+        },
+        {
+          "id": "power_utilities",
+          "name": "Power & Utilities",
+          "name_th": "โรงไฟฟ้าและสาธารณูปโภค",
+          "members_preview": [
+            "GULF",
+            "BGRIM",
+            "GPSC",
+            "GUNKUL",
+            "RATCH"
+          ],
+          "member_count": 10,
+          "gt_sma100_count": 1,
+          "gt_sma100_idx": false,
+          "gt_sma200_idx": true,
+          "r3m_vs_set": 3.5,
+          "nvdr_20d_m": -732.7,
+          "weekly": {
+            "quad": "Weakening",
+            "rs_ratio": 102.19,
+            "rs_mom": 98.13,
+            "dir_r": "down",
+            "dir_m": "down",
+            "trail": [
+              [
+                105.62,
+                100.94
+              ],
+              [
+                103.77,
+                99.31
+              ],
+              [
+                103.12,
+                98.83
+              ],
+              [
+                102.57,
+                98.41
+              ],
+              [
+                102.19,
+                98.13
+              ]
+            ]
+          },
+          "daily": {
+            "quad": "Weakening",
+            "rs_ratio": 103.15,
+            "rs_mom": 99.5,
+            "dir_r": "down",
+            "dir_m": "up",
+            "trail": [
+              [
+                103.32,
+                98.83
+              ],
+              [
+                103.34,
+                99.08
+              ],
+              [
+                103.42,
+                99.37
+              ],
+              [
+                103.34,
+                99.49
+              ],
+              [
+                103.15,
+                99.5
+              ]
+            ]
+          },
+          "style": "defensive"
+        },
+        {
+          "id": "property_residential",
+          "name": "Residential Property",
+          "name_th": "อสังหาฯ ที่อยู่อาศัย",
+          "members_preview": [
+            "LH",
+            "SPALI",
+            "SIRI",
+            "AP",
+            "QH"
+          ],
+          "member_count": 9,
+          "gt_sma100_count": 2,
+          "gt_sma100_idx": false,
+          "gt_sma200_idx": false,
+          "r3m_vs_set": 0.9,
+          "nvdr_20d_m": 265.2,
+          "weekly": {
+            "quad": "Leading",
+            "rs_ratio": 101.03,
+            "rs_mom": 100.41,
+            "dir_r": "up",
+            "dir_m": "down",
+            "trail": [
+              [
+                100.88,
+                101.03
+              ],
+              [
+                100.04,
+                100.1
+              ],
+              [
+                100.35,
+                100.26
+              ],
+              [
+                100.9,
+                100.56
+              ],
+              [
+                101.03,
+                100.41
+              ]
+            ]
+          },
+          "daily": {
+            "quad": "Leading",
+            "rs_ratio": 101.38,
+            "rs_mom": 101.21,
+            "dir_r": "down",
+            "dir_m": "down",
+            "trail": [
+              [
+                101.08,
+                100.94
+              ],
+              [
+                101.24,
+                101.12
+              ],
+              [
+                101.44,
+                101.33
+              ],
+              [
+                101.47,
+                101.33
+              ],
+              [
+                101.38,
+                101.21
+              ]
+            ]
+          },
+          "style": "cyclical"
+        },
+        {
+          "id": "consumer_finance",
+          "name": "Consumer Finance",
+          "name_th": "สินเชื่อและ Non-Bank",
+          "members_preview": [
+            "TIDLOR",
+            "MTC",
+            "KTC",
+            "SAWAD",
+            "BAM"
+          ],
+          "member_count": 8,
+          "gt_sma100_count": 0,
+          "gt_sma100_idx": false,
+          "gt_sma200_idx": false,
+          "r3m_vs_set": -1.2,
+          "nvdr_20d_m": -717.1,
+          "weekly": {
+            "quad": "Leading",
+            "rs_ratio": 100.07,
+            "rs_mom": 100.22,
+            "dir_r": "down",
+            "dir_m": "down",
+            "trail": [
+              [
+                102.47,
+                104.9
+              ],
+              [
+                101.16,
+                103.06
+              ],
+              [
+                100.88,
+                102.19
+              ],
+              [
+                100.71,
+                101.41
+              ],
+              [
+                100.07,
+                100.22
+              ]
+            ]
+          },
+          "daily": {
+            "quad": "Weakening",
+            "rs_ratio": 100.55,
+            "rs_mom": 99.58,
+            "dir_r": "up",
+            "dir_m": "up",
+            "trail": [
+              [
+                100.22,
+                98.9
+              ],
+              [
+                100.23,
+                99.02
+              ],
+              [
+                100.38,
+                99.26
+              ],
+              [
+                100.52,
+                99.47
+              ],
+              [
+                100.55,
+                99.58
+              ]
+            ]
+          },
+          "style": "cyclical"
+        },
+        {
+          "id": "industrial_logistics",
+          "name": "Industrial & Logistics",
+          "name_th": "นิคมฯ และโลจิสติกส์",
+          "members_preview": [
+            "AMATA",
+            "WHA",
+            "BEM",
+            "RCL",
+            "BTS"
+          ],
+          "member_count": 10,
+          "gt_sma100_count": 2,
+          "gt_sma100_idx": false,
+          "gt_sma200_idx": true,
+          "r3m_vs_set": -2.9,
+          "nvdr_20d_m": 480.4,
+          "weekly": {
+            "quad": "Lagging",
+            "rs_ratio": 99.88,
+            "rs_mom": 99.77,
+            "dir_r": "up",
+            "dir_m": "up",
+            "trail": [
+              [
+                99.41,
+                97.36
+              ],
+              [
+                99.27,
+                97.93
+              ],
+              [
+                99.41,
+                98.62
+              ],
+              [
+                99.38,
+                99.04
+              ],
+              [
+                99.88,
+                99.77
+              ]
+            ]
+          },
+          "daily": {
+            "quad": "Leading",
+            "rs_ratio": 100.06,
+            "rs_mom": 100.59,
+            "dir_r": "up",
+            "dir_m": "up",
+            "trail": [
+              [
+                99.84,
+                100.34
+              ],
+              [
+                99.88,
+                100.4
+              ],
+              [
+                99.99,
+                100.53
+              ],
+              [
+                100.03,
+                100.56
+              ],
+              [
+                100.06,
+                100.59
+              ]
+            ]
+          },
+          "style": "cyclical"
+        },
+        {
+          "id": "tourism_aviation",
+          "name": "Tourism & Aviation",
+          "name_th": "ท่องเที่ยวและการบิน",
+          "members_preview": [
+            "AOT",
+            "MINT",
+            "CENTEL",
+            "BA",
+            "ERW"
+          ],
+          "member_count": 8,
+          "gt_sma100_count": 2,
+          "gt_sma100_idx": false,
+          "gt_sma200_idx": false,
+          "r3m_vs_set": -0.9,
+          "nvdr_20d_m": 1066.4,
+          "weekly": {
+            "quad": "Lagging",
+            "rs_ratio": 99.68,
+            "rs_mom": 99.32,
+            "dir_r": "down",
+            "dir_m": "down",
+            "trail": [
+              [
+                102.25,
+                102.56
+              ],
+              [
+                101.47,
+                101.61
+              ],
+              [
+                100.88,
+                100.85
+              ],
+              [
+                100.28,
+                100.07
+              ],
+              [
+                99.68,
+                99.32
+              ]
+            ]
+          },
+          "daily": {
+            "quad": "Lagging",
+            "rs_ratio": 99.87,
+            "rs_mom": 98.87,
+            "dir_r": "down",
+            "dir_m": "up",
+            "trail": [
+              [
+                100.2,
+                98.61
+              ],
+              [
+                100.07,
+                98.63
+              ],
+              [
+                100.03,
+                98.73
+              ],
+              [
+                99.98,
+                98.82
+              ],
+              [
+                99.87,
+                98.87
+              ]
+            ]
+          },
+          "style": "cyclical"
+        },
+        {
+          "id": "data_center_infra",
+          "name": "Data Center & Digital Infra",
+          "name_th": "ดาต้าเซ็นเตอร์และโครงสร้างดิจิทัล",
+          "members_preview": [
+            "GULF",
+            "ADVANC",
+            "TRUE",
+            "AMATA",
+            "WHA"
+          ],
+          "member_count": 9,
+          "gt_sma100_count": 1,
+          "gt_sma100_idx": false,
+          "gt_sma200_idx": false,
+          "r3m_vs_set": -2.4,
+          "nvdr_20d_m": 3326.4,
+          "weekly": {
+            "quad": "Lagging",
+            "rs_ratio": 98.16,
+            "rs_mom": 99.05,
+            "dir_r": "up",
+            "dir_m": "up",
+            "trail": [
+              [
+                98.7,
+                98.32
+              ],
+              [
+                97.08,
+                97.04
+              ],
+              [
+                96.11,
+                96.44
+              ],
+              [
+                96.81,
+                97.47
+              ],
+              [
+                98.16,
+                99.05
+              ]
+            ]
+          },
+          "daily": {
+            "quad": "Improving",
+            "rs_ratio": 98.83,
+            "rs_mom": 102.25,
+            "dir_r": "up",
+            "dir_m": "up",
+            "trail": [
+              [
+                97.91,
+                100.72
+              ],
+              [
+                98.37,
+                101.4
+              ],
+              [
+                98.53,
+                101.73
+              ],
+              [
+                98.75,
+                102.09
+              ],
+              [
+                98.83,
+                102.25
+              ]
+            ]
+          },
+          "style": "cyclical"
+        },
+        {
+          "id": "energy_refinery",
+          "name": "Energy & Refinery",
+          "name_th": "พลังงานและโรงกลั่น",
+          "members_preview": [
+            "PTT",
+            "PTTEP",
+            "TOP",
+            "BCP",
+            "SPRC"
+          ],
+          "member_count": 7,
+          "gt_sma100_count": 0,
+          "gt_sma100_idx": false,
+          "gt_sma200_idx": true,
+          "r3m_vs_set": -5.0,
+          "nvdr_20d_m": -6755.4,
+          "weekly": {
+            "quad": "Lagging",
+            "rs_ratio": 96.44,
+            "rs_mom": 95.59,
+            "dir_r": "down",
+            "dir_m": "up",
+            "trail": [
+              [
+                98.18,
+                92.01
+              ],
+              [
+                97.49,
+                92.75
+              ],
+              [
+                96.82,
+                93.46
+              ],
+              [
+                96.83,
+                94.74
+              ],
+              [
+                96.44,
+                95.59
+              ]
+            ]
+          },
+          "daily": {
+            "quad": "Lagging",
+            "rs_ratio": 96.35,
+            "rs_mom": 98.84,
+            "dir_r": "down",
+            "dir_m": "down",
+            "trail": [
+              [
+                97.1,
+                99.1
+              ],
+              [
+                96.91,
+                99.04
+              ],
+              [
+                96.85,
+                99.11
+              ],
+              [
+                96.65,
+                99.02
+              ],
+              [
+                96.35,
+                98.84
+              ]
+            ]
+          },
+          "style": "cyclical"
+        },
+        {
+          "id": "petrochem",
+          "name": "Petrochemicals",
+          "name_th": "ปิโตรเคมี",
+          "members_preview": [
+            "PTTGC",
+            "IVL",
+            "SCC",
+            "IRPC"
+          ],
+          "member_count": 4,
+          "gt_sma100_count": 0,
+          "gt_sma100_idx": false,
+          "gt_sma200_idx": false,
+          "r3m_vs_set": -11.7,
+          "nvdr_20d_m": -936.2,
+          "weekly": {
+            "quad": "Lagging",
+            "rs_ratio": 92.37,
+            "rs_mom": 93.59,
+            "dir_r": "up",
+            "dir_m": "up",
+            "trail": [
+              [
+                92.59,
+                84.93
+              ],
+              [
+                91.6,
+                86.2
+              ],
+              [
+                90.61,
+                87.53
+              ],
+              [
+                91.74,
+                90.83
+              ],
+              [
+                92.37,
+                93.59
+              ]
+            ]
+          },
+          "daily": {
+            "quad": "Improving",
+            "rs_ratio": 92.02,
+            "rs_mom": 100.47,
+            "dir_r": "down",
+            "dir_m": "up",
+            "trail": [
+              [
+                92.13,
+                100.06
+              ],
+              [
+                92.09,
+                100.2
+              ],
+              [
+                92.14,
+                100.41
+              ],
+              [
+                92.07,
+                100.44
+              ],
+              [
+                92.02,
+                100.47
+              ]
+            ]
+          },
+          "style": "cyclical"
+        },
+        {
+          "id": "electronics",
+          "name": "Global Electronics",
+          "name_th": "อิเล็กทรอนิกส์ส่งออก",
+          "members_preview": [
+            "DELTA",
+            "KCE",
+            "HANA",
+            "CCET"
+          ],
+          "member_count": 4,
+          "gt_sma100_count": 0,
+          "gt_sma100_idx": false,
+          "gt_sma200_idx": false,
+          "r3m_vs_set": -9.3,
+          "nvdr_20d_m": -2936.9,
+          "weekly": {
+            "quad": "Lagging",
+            "rs_ratio": 90.17,
+            "rs_mom": 93.72,
+            "dir_r": "up",
+            "dir_m": "up",
+            "trail": [
+              [
+                89.54,
+                84.24
+              ],
+              [
+                89.95,
+                86.44
+              ],
+              [
+                87.52,
+                86.3
+              ],
+              [
+                89.31,
+                90.37
+              ],
+              [
+                90.17,
+                93.72
+              ]
+            ]
+          },
+          "daily": {
+            "quad": "Improving",
+            "rs_ratio": 90.11,
+            "rs_mom": 100.9,
+            "dir_r": "up",
+            "dir_m": "up",
+            "trail": [
+              [
+                89.32,
+                99.76
+              ],
+              [
+                89.67,
+                100.25
+              ],
+              [
+                89.67,
+                100.34
+              ],
+              [
+                89.84,
+                100.57
+              ],
+              [
+                90.11,
+                100.9
+              ]
+            ]
+          },
+          "style": "cyclical"
+        }
+      ]
+    },
+    "styles": {
+      "label": "Indices & Size",
+      "count": 8,
+      "right_side_weekly": 7,
+      "aligned_bullish": [],
+      "items": [
+        {
+          "id": "DEFENSIVE_BASKET",
+          "name": "Defensive Sectors (EW)",
+          "name_th": "ตะกร้ากลุ่มตั้งรับ (Defensive)",
+          "members_preview": [
+            "KBANK",
+            "KTB",
+            "ADVANC",
+            "CPALL",
+            "SCB"
+          ],
+          "member_count": 221,
+          "gt_sma100_count": 71,
+          "gt_sma100_idx": true,
+          "gt_sma200_idx": true,
+          "r3m_vs_set": 7.4,
+          "nvdr_20d_m": 9445.4,
+          "weekly": {
+            "quad": "Leading",
+            "rs_ratio": 105.63,
+            "rs_mom": 101.39,
+            "dir_r": "down",
+            "dir_m": "down",
+            "trail": [
+              [
+                106.11,
+                104.19
+              ],
+              [
+                106.01,
+                103.58
+              ],
+              [
+                106.5,
+                103.46
+              ],
+              [
+                106.22,
+                102.58
+              ],
+              [
+                105.63,
+                101.39
+              ]
+            ]
+          },
+          "daily": {
+            "quad": "Weakening",
+            "rs_ratio": 106.4,
+            "rs_mom": 99.68,
+            "dir_r": "down",
+            "dir_m": "down",
+            "trail": [
+              [
+                106.71,
+                100.1
+              ],
+              [
+                106.6,
+                99.96
+              ],
+              [
+                106.63,
+                99.94
+              ],
+              [
+                106.57,
+                99.86
+              ],
+              [
+                106.4,
+                99.68
+              ]
+            ]
+          }
+        },
+        {
+          "id": ".PF&REIT",
+          "name": "REIT & IFF",
+          "name_th": "กองทุนรวมอสังหาฯ และ REIT",
+          "members_preview": [
+            "DIF",
+            "3BBIF",
+            "CPNREIT",
+            "FTREIT",
+            "WHART"
+          ],
+          "member_count": 56,
+          "gt_sma100_count": 13,
+          "gt_sma100_idx": false,
+          "gt_sma200_idx": true,
+          "r3m_vs_set": 5.4,
+          "nvdr_20d_m": 0.0,
+          "weekly": {
+            "quad": "Leading",
+            "rs_ratio": 104.11,
+            "rs_mom": 100.87,
+            "dir_r": "down",
+            "dir_m": "down",
+            "trail": [
+              [
+                105.06,
+                103.44
+              ],
+              [
+                104.56,
+                102.53
+              ],
+              [
+                105.21,
+                102.74
+              ],
+              [
+                104.87,
+                102.03
+              ],
+              [
+                104.11,
+                100.87
+              ]
+            ]
+          },
+          "daily": {
+            "quad": "Weakening",
+            "rs_ratio": 104.93,
+            "rs_mom": 99.77,
+            "dir_r": "down",
+            "dir_m": "down",
+            "trail": [
+              [
+                105.19,
+                100.16
+              ],
+              [
+                105.11,
+                100.04
+              ],
+              [
+                105.1,
+                99.99
+              ],
+              [
+                105.03,
+                99.9
+              ],
+              [
+                104.93,
+                99.77
+              ]
+            ]
+          }
+        },
+        {
+          "id": "SET_EX_DELTA",
+          "name": "SET ex-DELTA",
+          "name_th": "SET ไม่รวม DELTA",
+          "members_preview": [
+            "KBANK",
+            "KTB",
+            "PTT",
+            "GULF",
+            "AOT"
+          ],
+          "member_count": 585,
+          "gt_sma100_count": 141,
+          "gt_sma100_idx": false,
+          "gt_sma200_idx": true,
+          "r3m_vs_set": 3.0,
+          "nvdr_20d_m": 814.7,
+          "weekly": {
+            "quad": "Weakening",
+            "rs_ratio": 102.24,
+            "rs_mom": 99.69,
+            "dir_r": "down",
+            "dir_m": "down",
+            "trail": [
+              [
+                103.5,
+                101.44
+              ],
+              [
+                103.04,
+                100.92
+              ],
+              [
+                102.95,
+                100.7
+              ],
+              [
+                102.58,
+                100.19
+              ],
+              [
+                102.24,
+                99.69
+              ]
+            ]
+          },
+          "daily": {
+            "quad": "Weakening",
+            "rs_ratio": 102.59,
+            "rs_mom": 99.45,
+            "dir_r": "down",
+            "dir_m": "down",
+            "trail": [
+              [
+                102.83,
+                99.46
+              ],
+              [
+                102.72,
+                99.41
+              ],
+              [
+                102.75,
+                99.49
+              ],
+              [
+                102.7,
+                99.5
+              ],
+              [
+                102.59,
+                99.45
+              ]
+            ]
+          }
+        },
+        {
+          "id": "MAI_EW",
+          "name": "mai Composite (EW)",
+          "name_th": "ตลาด mai (น้ำหนักเท่ากัน)",
+          "members_preview": [
+            "KGEN",
+            "XO",
+            "RWI",
+            "TRT",
+            "NTF"
+          ],
+          "member_count": 216,
+          "gt_sma100_count": 49,
+          "gt_sma100_idx": false,
+          "gt_sma200_idx": true,
+          "r3m_vs_set": 4.1,
+          "nvdr_20d_m": -11.6,
+          "weekly": {
+            "quad": "Weakening",
+            "rs_ratio": 101.67,
+            "rs_mom": 98.96,
+            "dir_r": "up",
+            "dir_m": "up",
+            "trail": [
+              [
+                102.21,
+                98.17
+              ],
+              [
+                101.38,
+                97.67
+              ],
+              [
+                101.41,
+                98.05
+              ],
+              [
+                101.64,
+                98.61
+              ],
+              [
+                101.67,
+                98.96
+              ]
+            ]
+          },
+          "daily": {
+            "quad": "Leading",
+            "rs_ratio": 102.37,
+            "rs_mom": 100.37,
+            "dir_r": "up",
+            "dir_m": "up",
+            "trail": [
+              [
+                102.06,
+                99.94
+              ],
+              [
+                102.14,
+                100.08
+              ],
+              [
+                102.26,
+                100.24
+              ],
+              [
+                102.28,
+                100.28
+              ],
+              [
+                102.37,
+                100.37
+              ]
+            ]
+          }
+        },
+        {
+          "id": ".SET50",
+          "name": "SET50",
+          "name_th": "หุ้นใหญ่ SET50",
+          "members_preview": [
+            "DELTA",
+            "KBANK",
+            "KTB",
+            "PTT",
+            "GULF"
+          ],
+          "member_count": 50,
+          "gt_sma100_count": 18,
+          "gt_sma100_idx": false,
+          "gt_sma200_idx": false,
+          "r3m_vs_set": 0.8,
+          "nvdr_20d_m": -659.2,
+          "weekly": {
+            "quad": "Weakening",
+            "rs_ratio": 100.76,
+            "rs_mom": 99.85,
+            "dir_r": "down",
+            "dir_m": "down",
+            "trail": [
+              [
+                101.32,
+                100.57
+              ],
+              [
+                101.19,
+                100.43
+              ],
+              [
+                101.09,
+                100.3
+              ],
+              [
+                100.87,
+                100.03
+              ],
+              [
+                100.76,
+                99.85
+              ]
+            ]
+          },
+          "daily": {
+            "quad": "Weakening",
+            "rs_ratio": 100.82,
+            "rs_mom": 99.65,
+            "dir_r": "down",
+            "dir_m": "up",
+            "trail": [
+              [
+                100.9,
+                99.62
+              ],
+              [
+                100.84,
+                99.59
+              ],
+              [
+                100.86,
+                99.63
+              ],
+              [
+                100.85,
+                99.65
+              ],
+              [
+                100.82,
+                99.65
+              ]
+            ]
+          }
+        },
+        {
+          "id": "SET_LIQ_EW",
+          "name": "SET Liquid (EW)",
+          "name_th": "หุ้นสภาพคล่อง SET (น้ำหนักเท่ากัน)",
+          "members_preview": [
+            "DELTA",
+            "KBANK",
+            "KTB",
+            "PTT",
+            "GULF"
+          ],
+          "member_count": 134,
+          "gt_sma100_count": 46,
+          "gt_sma100_idx": false,
+          "gt_sma200_idx": false,
+          "r3m_vs_set": 0.6,
+          "nvdr_20d_m": -730.6,
+          "weekly": {
+            "quad": "Weakening",
+            "rs_ratio": 100.73,
+            "rs_mom": 99.45,
+            "dir_r": "down",
+            "dir_m": "down",
+            "trail": [
+              [
+                101.51,
+                99.85
+              ],
+              [
+                100.86,
+                99.36
+              ],
+              [
+                100.74,
+                99.35
+              ],
+              [
+                100.83,
+                99.51
+              ],
+              [
+                100.73,
+                99.45
+              ]
+            ]
+          },
+          "daily": {
+            "quad": "Leading",
+            "rs_ratio": 101.2,
+            "rs_mom": 100.14,
+            "dir_r": "down",
+            "dir_m": "down",
+            "trail": [
+              [
+                101.34,
+                100.11
+              ],
+              [
+                101.34,
+                100.16
+              ],
+              [
+                101.38,
+                100.25
+              ],
+              [
+                101.33,
+                100.24
+              ],
+              [
+                101.2,
+                100.14
+              ]
+            ]
+          }
+        },
+        {
+          "id": ".SET100",
+          "name": "SET100",
+          "name_th": "หุ้นใหญ่-กลาง SET100",
+          "members_preview": [
+            "DELTA",
+            "KBANK",
+            "KTB",
+            "PTT",
+            "GULF"
+          ],
+          "member_count": 100,
+          "gt_sma100_count": 36,
+          "gt_sma100_idx": false,
+          "gt_sma200_idx": false,
+          "r3m_vs_set": 0.6,
+          "nvdr_20d_m": -895.8,
+          "weekly": {
+            "quad": "Weakening",
+            "rs_ratio": 100.61,
+            "rs_mom": 99.72,
+            "dir_r": "down",
+            "dir_m": "down",
+            "trail": [
+              [
+                101.18,
+                100.24
+              ],
+              [
+                101.0,
+                100.1
+              ],
+              [
+                100.88,
+                100.0
+              ],
+              [
+                100.7,
+                99.83
+              ],
+              [
+                100.61,
+                99.72
+              ]
+            ]
+          },
+          "daily": {
+            "quad": "Weakening",
+            "rs_ratio": 100.68,
+            "rs_mom": 99.7,
+            "dir_r": "down",
+            "dir_m": "down",
+            "trail": [
+              [
+                100.77,
+                99.66
+              ],
+              [
+                100.72,
+                99.64
+              ],
+              [
+                100.73,
+                99.68
+              ],
+              [
+                100.72,
+                99.7
+              ],
+              [
+                100.68,
+                99.7
+              ]
+            ]
+          }
+        },
+        {
+          "id": "CYCLICAL_BASKET",
+          "name": "Cyclical Sectors (EW)",
+          "name_th": "ตะกร้ากลุ่มวัฏจักร (Cyclical)",
+          "members_preview": [
+            "DELTA",
+            "PTT",
+            "GULF",
+            "KCE",
+            "PTTEP"
+          ],
+          "member_count": 179,
+          "gt_sma100_count": 25,
+          "gt_sma100_idx": false,
+          "gt_sma200_idx": false,
+          "r3m_vs_set": -2.3,
+          "nvdr_20d_m": -11057.3,
+          "weekly": {
+            "quad": "Lagging",
+            "rs_ratio": 98.9,
+            "rs_mom": 99.3,
+            "dir_r": "up",
+            "dir_m": "up",
+            "trail": [
+              [
+                98.43,
+                97.37
+              ],
+              [
+                98.29,
+                97.62
+              ],
+              [
+                98.22,
+                97.95
+              ],
+              [
+                98.74,
+                98.81
+              ],
+              [
+                98.9,
+                99.3
+              ]
+            ]
+          },
+          "daily": {
+            "quad": "Improving",
+            "rs_ratio": 98.93,
+            "rs_mom": 100.48,
+            "dir_r": "down",
+            "dir_m": "down",
+            "trail": [
+              [
+                98.83,
+                100.37
+              ],
+              [
+                98.92,
+                100.48
+              ],
+              [
+                98.95,
+                100.51
+              ],
+              [
+                98.94,
+                100.5
+              ],
+              [
+                98.93,
+                100.48
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

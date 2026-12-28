@@ -1,0 +1,143 @@
+/* ==========================================================================
+   UOBKH Institutional Design Tokens (Derived from daily_market_movement)
+   Default: Light Mode (:root) | Optional Toggle: [data-theme="dark"]
+   NOTE: This is the ONLY file in web/ permitted to declare hex/rgba literals.
+   ========================================================================== */
+
+:root {
+  /* --- Brand & Structural Palette (exact match to daily_market_movement) --- */
+  --ink:         #3F4C54;  /* Primary text, sticky header bar, active tab, default panel header */
+  --ink-strong:  #252E34;  /* Headings / emphasized figures */
+  --vino:        #760E3A;  /* UOBKH signature burgundy: featured panels, active accents, primary CTA */
+  --vino-soft:   #F7ECF1;  /* Subtle tint for highlighted badges / selected rows */
+  --gold:        #A89983;  /* Warm institutional gold: Rebound/Hero panels, reference markers */
+  --gold-ink:    #2A2118;  /* High-contrast text on --gold surface */
+  --gold-soft:   #F5F1EB;  /* Subtle warm gold tint for hero badges */
+  --steel:       #DBE0E4;  /* Table thead fill, progress/breadth tracks */
+
+  /* --- Semantic Market Colors --- */
+  --up:          #1E7A5F;  /* Positive return, pass criteria, Bull regime, NVDR net buy */
+  --up-soft:     #E8F4F0;  /* Soft green badge/banner background */
+  --dn:          #C33B32;  /* Negative return, red flag, Bear regime, NVDR net sell */
+  --dn-soft:     #FBECEB;  /* Soft crimson badge/banner background */
+  --warn-bg:     #FBF3E4;  /* Exact .flowbanner warm amber background from daily_market_movement */
+  --warn-line:   #E8D9B8;  /* Exact .flowbanner border */
+  --warn-ink:    #6B5320;  /* Exact .flowbanner text (Caution / Mixed regime / Divergence) */
+
+  /* --- Surfaces & Lines (Light Default) --- */
+  --bg:          #FFFFFF;  /* Cards, panels, header, drawer */
+  --bg-alt:      #F5F7F8;  /* Page canvas background */
+  --row-zebra:   #FAFBFC;  /* Even table rows */
+  --row-hover:   #EEF2F4;  /* Table row & sidebar hover */
+  --line:        #E2E7EA;  /* Hairline dividers & 1px KPI strip gaps */
+  --line-strong: #C7D0D5;  /* Table header bottom border & split-grid divider */
+  --muted:       #7A868D;  /* Secondary labels, units, captions */
+  --on-ink:      #FFFFFF;  /* Text on --ink or --vino bars */
+  --overlay:     rgba(20, 26, 30, 0.45);
+  --shadow-sm:   0 2px 8px rgba(20, 26, 30, 0.08);
+  --shadow-md:   0 8px 24px rgba(20, 26, 30, 0.14);
+  --shadow-drawer: -6px 0 28px rgba(20, 26, 30, 0.18);
+  --star:        #C58B16;  /* Active watchlist star */
+
+  /* --- RRG Quadrant Semantic Colors (Light) --- */
+  --q-leading:        #1E7A5F;  /* Leading (Top-Right) */
+  --q-leading-soft:   #E8F4F0;
+  --q-weakening:      #9A6B16;  /* Weakening (Bottom-Right) */
+  --q-weakening-soft: #FBF3E4;
+  --q-improving:      #2B6CB0;  /* Improving (Top-Left) */
+  --q-improving-soft: #EBF4FC;
+  --q-lagging:        #C33B32;  /* Lagging (Bottom-Left) */
+  --q-lagging-soft:   #FBECEB;
+
+  /* --- Geometry & Typography --- */
+  --radius:      6px;
+  --radius-sm:   3px;
+  --header-h:    56px;
+  --mono:        "IBM Plex Mono", "SF Mono", ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  --sans:        "IBM Plex Sans Thai", "Inter", "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif;
+
+  color-scheme: light;
+}
+
+/* --- Companion UOBKH Dark Mode (Activated via <html data-theme="dark">) --- */
+[data-theme="dark"] {
+  --ink:         #E4E9EC;  /* Primary text */
+  --ink-strong:  #F4F7F9;  /* Emphasized headings */
+  --vino:        #B8336A;  /* Lightened UOBKH burgundy for WCAG AA contrast on dark */
+  --vino-soft:   #2D1622;  /* Dark burgundy tint */
+  --gold:        #C4B59D;  /* Lightened warm gold */
+  --gold-ink:    #16120D;
+  --gold-soft:   #27221B;
+  --steel:       #222A31;  /* Table thead fill, track background */
+
+  --up:          #3DD68C;  /* Emerald for dark backgrounds */
+  --up-soft:     #122B22;
+  --dn:          #FF7B72;  /* Soft coral-red for dark backgrounds */
+  --dn-soft:     #321819;
+  --warn-bg:     #2B2314;
+  --warn-line:   #574420;
+  --warn-ink:    #F2C97D;
+
+  --bg:          #14191F;  /* Cards, panels, header, drawer */
+  --bg-alt:      #0D1115;  /* Page canvas */
+  --row-zebra:   #181E25;
+  --row-hover:   #202832;
+  --line:        #26303A;
+  --line-strong: #374452;
+  --muted:       #8D99A4;
+  --on-ink:      #0D1115;  /* Dark text when placed on lightened --ink in dark mode */
+  --overlay:     rgba(0, 0, 0, 0.65);
+  --shadow-sm:   0 2px 10px rgba(0, 0, 0, 0.35);
+  --shadow-md:   0 10px 28px rgba(0, 0, 0, 0.48);
+  --shadow-drawer: -8px 0 32px rgba(0, 0, 0, 0.55);
+  --star:        #F2C94C;
+
+  --q-leading:        #3DD68C;
+  --q-leading-soft:   #122B22;
+  --q-weakening:      #F2C97D;
+  --q-weakening-soft: #2B2314;
+  --q-improving:      #63B3ED;
+  --q-improving-soft: #132538;
+  --q-lagging:        #FF7B72;
+  --q-lagging-soft:   #321819;
+
+  color-scheme: dark;
+}
+
+/* Panel Header & Accent Overrides for Dark Mode (kept solely in tokens.css) */
+[data-theme="dark"] .panel > h2,
+[data-theme="dark"] .panel > summary.panel-head {
+  background: #1F2831;
+  color: #E4E9EC;
+  border-bottom: 1px solid var(--line-strong);
+}
+[data-theme="dark"] .panel.vino > h2,
+[data-theme="dark"] .panel.vino > summary.panel-head {
+  background: #5B1232;
+  color: #F9EBF1;
+}
+[data-theme="dark"] .panel.gold > h2,
+[data-theme="dark"] .panel.gold > summary.panel-head {
+  background: #594D3B;
+  color: #F7F1E8;
+}
+[data-theme="dark"] .tab.active {
+  background: var(--vino);
+  color: #FFFFFF;
+}
+[data-theme="dark"] .seg-btn.active {
+  background: var(--vino);
+  color: #FFFFFF;
+}
+[data-theme="dark"] thead th.sorted {
+  background: var(--vino);
+  color: #FFFFFF;
+}
+[data-theme="dark"] .btn-primary {
+  background: var(--vino);
+  color: #FFFFFF;
+}
+[data-theme="dark"] header img.logo {
+  filter: brightness(0) invert(1);
+  opacity: 0.92;
+}

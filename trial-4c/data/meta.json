@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.0",
+  "asof_date": "2026-12-24",
+  "asof_th": "24 ธ.ค. 2026",
+  "data_mode": "official",
+  "set_index": {
+    "close": 1464.37,
+    "chg_1d_pct": 0.75,
+    "turnover_m": 33279.9
+  },
+  "regime": {
+    "code": "BEAR",
+    "label_th": "โหมดตลาดขาลง (Defensive)",
+    "set_vs_sma200_pct": -4.6,
+    "breadth_sma200_pct": 39.2,
+    "guidance_th": "SET อยู่ใต้เส้นเฉลี่ย 200 วัน — โมเมนตัมเสี่ยงสูง แสดง Hero ที่มี NVDR ยืนยันก่อน Leader เพื่อตรวจต่อ"
+  },
+  "counts": {
+    "universe_common": 802,
+    "liquid_standard": 136,
+    "top_leaders": 9,
+    "base_pass": 39,
+    "hero_of_weak": 4
+  },
+  "phase2_enabled": {
+    "calendar": true,
+    "insider_59_2": true,
+    "cash_balance": true,
+    "global_macro": false,
+    "deep_dive": true
+  },
+  "system": "SET Scanner GPT",
+  "rules_version": "137910d97c23",
+  "health": {
+    "expected_date": "2026-12-25",
+    "stale": true,
+    "pending_date": "2026-12-25",
+    "coverage": {
+      "prices": 802,
+      "market_cap": 843,
+      "nvdr": 484
+    }
+  },
+  "context_dates": {
+    "form59": "2026-12-25",
+    "cash_balance": "2026-12-24",
+    "macro": null
+  },
+  "filing_lag_days": [
+    50,
+    65
+  ],
+  "prev_date": "2026-12-23",
+  "built_at": "2026-12-27T23:27:43+07:00",
+  "watchlist_changes": {
+    "top_in": [
+      "MAJOR"
+    ],
+    "top_out": [
+      "EGCO"
+    ],
+    "base_in": [
+      "BBL",
+      "CPN",
+      "M",
+      "NER"
+    ],
+    "base_out": [
+      "EGCO",
+      "RBF"
+    ],
+    "hero_in": [
+      "TPIPL",
+      "TTA"
+    ],
+    "hero_out": [],
+    "watch_in": [
+      "IRPC"
+    ],
+    "watch_out": [
+      "EASTW"
+    ]
+  }
+}
