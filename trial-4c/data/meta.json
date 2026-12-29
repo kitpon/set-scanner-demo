@@ -1,26 +1,26 @@
 {
   "schema_version": "1.0",
-  "asof_date": "2026-12-25",
-  "asof_th": "25 ธ.ค. 2026",
+  "asof_date": "2026-12-28",
+  "asof_th": "28 ธ.ค. 2026",
   "data_mode": "official",
   "set_index": {
-    "close": 1467.69,
-    "chg_1d_pct": 0.23,
-    "turnover_m": 26868.1
+    "close": 1468.94,
+    "chg_1d_pct": 0.09,
+    "turnover_m": 32205.1
   },
   "regime": {
     "code": "BEAR",
     "label_th": "โหมดตลาดขาลง (Defensive)",
-    "set_vs_sma200_pct": -4.4,
-    "breadth_sma200_pct": 38.0,
+    "set_vs_sma200_pct": -4.3,
+    "breadth_sma200_pct": 38.6,
     "guidance_th": "SET อยู่ใต้เส้นเฉลี่ย 200 วัน — โมเมนตัมเสี่ยงสูง แสดง Hero ที่มี NVDR ยืนยันก่อน Leader เพื่อตรวจต่อ"
   },
   "counts": {
-    "universe_common": 799,
-    "liquid_standard": 134,
+    "universe_common": 813,
+    "liquid_standard": 132,
     "top_leaders": 9,
-    "base_pass": 38,
-    "hero_of_weak": 2
+    "base_pass": 36,
+    "hero_of_weak": 3
   },
   "phase2_enabled": {
     "calendar": true,
@@ -32,13 +32,13 @@
   "system": "SET Scanner GPT",
   "rules_version": "137910d97c23",
   "health": {
-    "expected_date": "2026-12-25",
+    "expected_date": "2026-12-28",
     "stale": false,
     "pending_date": null,
     "coverage": {
-      "prices": 799,
-      "market_cap": 843,
-      "nvdr": 457
+      "prices": 813,
+      "market_cap": 844,
+      "nvdr": 468
     }
   },
   "context_dates": {
@@ -50,50 +50,35 @@
     50,
     65
   ],
-  "prev_date": "2026-12-23",
-  "built_at": "2026-12-28T08:20:29+07:00",
+  "prev_date": "2026-12-25",
+  "built_at": "2026-12-29T08:06:39+07:00",
   "watchlist_changes": {
     "top_in": [
-      "CPALL",
-      "ITC",
-      "MAJOR",
-      "PR9"
+      "EGCO"
     ],
     "top_out": [
-      "EGCO",
-      "ICHI",
-      "SCGD",
-      "XO"
+      "BCH"
     ],
     "base_in": [
-      "BBIK",
-      "BBL",
-      "CPN",
-      "HMPRO",
-      "NER",
-      "TISCO"
+      "BA",
+      "BTG",
+      "EGCO"
     ],
     "base_out": [
-      "BTG",
-      "CENTEL",
-      "EGCO",
-      "GLOBAL",
-      "RBF"
+      "BBIK",
+      "BCH",
+      "CHG",
+      "SCGD",
+      "TISCO"
     ],
     "hero_in": [
-      "STGT"
-    ],
-    "hero_out": [
-      "TEAM"
-    ],
-    "watch_in": [
-      "EPG",
-      "IRPC",
       "TTA"
     ],
+    "hero_out": [],
+    "watch_in": [],
     "watch_out": [
-      "EASTW",
-      "STGT"
+      "IRPC",
+      "TTA"
     ]
   }
 }

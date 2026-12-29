@@ -1,17 +1,16 @@
 {
-  "asof_date": "2026-12-25",
+  "asof_date": "2026-12-28",
   "backtest_note_th": "ด้านขวาของกราฟมี RS-Ratio สูงกว่า 100 ด้านบนมี RS-Momentum สูงกว่า 100 เส้นทางย้อนหลังใช้ติดตามทิศทางของแต่ละกลุ่มเทียบ SET",
   "views": {
     "sectors": {
       "label": "SET Sectors",
       "count": 26,
-      "right_side_weekly": 15,
+      "right_side_weekly": 13,
       "aligned_bullish": [
-        ".TOURISM",
         ".FOOD",
         ".AUTO",
-        ".HOME",
-        ".ICT"
+        ".ICT",
+        ".HOME"
       ],
       "items": [
         {
@@ -26,22 +25,18 @@
             "HMPRO"
           ],
           "member_count": 32,
-          "gt_sma100_count": 11,
+          "gt_sma100_count": 9,
           "gt_sma100_idx": true,
           "gt_sma200_idx": true,
-          "r3m_vs_set": 13.8,
-          "nvdr_20d_m": 3681.0,
+          "r3m_vs_set": 14.7,
+          "nvdr_20d_m": 3499.3,
           "weekly": {
-            "quad": "Leading",
-            "rs_ratio": 108.54,
-            "rs_mom": 100.73,
+            "quad": "Weakening",
+            "rs_ratio": 106.92,
+            "rs_mom": 98.75,
             "dir_r": "down",
             "dir_m": "down",
             "trail": [
-              [
-                110.9,
-                106.67
-              ],
               [
                 111.26,
                 105.99
@@ -57,20 +52,20 @@
               [
                 108.54,
                 100.73
+              ],
+              [
+                106.92,
+                98.75
               ]
             ]
           },
           "daily": {
             "quad": "Weakening",
-            "rs_ratio": 109.41,
-            "rs_mom": 97.73,
+            "rs_ratio": 108.85,
+            "rs_mom": 97.37,
             "dir_r": "down",
             "dir_m": "down",
             "trail": [
-              [
-                110.86,
-                98.85
-              ],
               [
                 110.62,
                 98.63
@@ -86,6 +81,10 @@
               [
                 109.41,
                 97.73
+              ],
+              [
+                108.85,
+                97.37
               ]
             ]
           }
@@ -99,25 +98,21 @@
             "CENTEL",
             "ERW",
             "SHR",
-            "SPA"
+            "BEYOND"
           ],
-          "member_count": 12,
+          "member_count": 11,
           "gt_sma100_count": 1,
           "gt_sma100_idx": true,
           "gt_sma200_idx": true,
-          "r3m_vs_set": 10.9,
-          "nvdr_20d_m": 578.6,
+          "r3m_vs_set": 10.0,
+          "nvdr_20d_m": 539.8,
           "weekly": {
             "quad": "Leading",
-            "rs_ratio": 108.04,
-            "rs_mom": 102.96,
+            "rs_ratio": 106.68,
+            "rs_mom": 100.95,
             "dir_r": "down",
             "dir_m": "down",
             "trail": [
-              [
-                106.88,
-                105.34
-              ],
               [
                 107.49,
                 105.14
@@ -133,20 +128,20 @@
               [
                 108.04,
                 102.96
+              ],
+              [
+                106.68,
+                100.95
               ]
             ]
           },
           "daily": {
-            "quad": "Leading",
-            "rs_ratio": 108.63,
-            "rs_mom": 100.0,
+            "quad": "Weakening",
+            "rs_ratio": 108.02,
+            "rs_mom": 99.43,
             "dir_r": "down",
             "dir_m": "down",
             "trail": [
-              [
-                109.67,
-                101.33
-              ],
               [
                 109.71,
                 101.23
@@ -162,6 +157,10 @@
               [
                 108.63,
                 100.0
+              ],
+              [
+                108.02,
+                99.43
               ]
             ]
           }
@@ -173,27 +172,23 @@
           "members_preview": [
             "CPF",
             "CBG",
-            "OSP",
             "TU",
+            "OSP",
             "ICHI"
           ],
-          "member_count": 56,
-          "gt_sma100_count": 17,
+          "member_count": 57,
+          "gt_sma100_count": 18,
           "gt_sma100_idx": true,
           "gt_sma200_idx": true,
-          "r3m_vs_set": 7.8,
-          "nvdr_20d_m": 2218.0,
+          "r3m_vs_set": 8.2,
+          "nvdr_20d_m": 2106.4,
           "weekly": {
             "quad": "Leading",
-            "rs_ratio": 106.87,
-            "rs_mom": 103.0,
+            "rs_ratio": 106.09,
+            "rs_mom": 101.58,
             "dir_r": "down",
             "dir_m": "down",
             "trail": [
-              [
-                104.81,
-                103.38
-              ],
               [
                 105.04,
                 103.3
@@ -209,20 +204,20 @@
               [
                 106.87,
                 103.0
+              ],
+              [
+                106.09,
+                101.58
               ]
             ]
           },
           "daily": {
             "quad": "Leading",
-            "rs_ratio": 107.54,
-            "rs_mom": 101.03,
+            "rs_ratio": 107.04,
+            "rs_mom": 100.45,
             "dir_r": "down",
             "dir_m": "down",
             "trail": [
-              [
-                107.96,
-                102.06
-              ],
               [
                 108.08,
                 102.01
@@ -238,6 +233,10 @@
               [
                 107.54,
                 101.03
+              ],
+              [
+                107.04,
+                100.45
               ]
             ]
           }
@@ -257,19 +256,15 @@
           "gt_sma100_count": 13,
           "gt_sma100_idx": true,
           "gt_sma200_idx": true,
-          "r3m_vs_set": 8.7,
-          "nvdr_20d_m": 1851.0,
+          "r3m_vs_set": 9.2,
+          "nvdr_20d_m": 1533.7,
           "weekly": {
-            "quad": "Leading",
-            "rs_ratio": 106.68,
-            "rs_mom": 101.14,
+            "quad": "Weakening",
+            "rs_ratio": 105.6,
+            "rs_mom": 99.64,
             "dir_r": "down",
             "dir_m": "down",
             "trail": [
-              [
-                107.34,
-                104.11
-              ],
               [
                 107.25,
                 103.58
@@ -285,20 +280,20 @@
               [
                 106.68,
                 101.14
+              ],
+              [
+                105.6,
+                99.64
               ]
             ]
           },
           "daily": {
             "quad": "Weakening",
-            "rs_ratio": 107.01,
-            "rs_mom": 98.6,
+            "rs_ratio": 106.41,
+            "rs_mom": 98.13,
             "dir_r": "down",
             "dir_m": "down",
             "trail": [
-              [
-                108.15,
-                99.64
-              ],
               [
                 108.12,
                 99.58
@@ -314,6 +309,10 @@
               [
                 107.01,
                 98.6
+              ],
+              [
+                106.41,
+                98.13
               ]
             ]
           }
@@ -329,23 +328,19 @@
             "NEX",
             "AH"
           ],
-          "member_count": 19,
-          "gt_sma100_count": 10,
+          "member_count": 17,
+          "gt_sma100_count": 8,
           "gt_sma100_idx": false,
           "gt_sma200_idx": true,
-          "r3m_vs_set": 7.1,
-          "nvdr_20d_m": 64.4,
+          "r3m_vs_set": 7.4,
+          "nvdr_20d_m": 54.3,
           "weekly": {
             "quad": "Leading",
-            "rs_ratio": 104.71,
-            "rs_mom": 102.73,
-            "dir_r": "up",
+            "rs_ratio": 104.54,
+            "rs_mom": 101.98,
+            "dir_r": "down",
             "dir_m": "down",
             "trail": [
-              [
-                102.55,
-                102.92
-              ],
               [
                 102.71,
                 102.6
@@ -361,20 +356,20 @@
               [
                 104.71,
                 102.73
+              ],
+              [
+                104.54,
+                101.98
               ]
             ]
           },
           "daily": {
             "quad": "Leading",
-            "rs_ratio": 105.71,
-            "rs_mom": 101.63,
+            "rs_ratio": 105.54,
+            "rs_mom": 101.29,
             "dir_r": "down",
             "dir_m": "down",
             "trail": [
-              [
-                105.42,
-                102.14
-              ],
               [
                 105.55,
                 102.08
@@ -390,6 +385,10 @@
               [
                 105.71,
                 101.63
+              ],
+              [
+                105.54,
+                101.29
               ]
             ]
           }
@@ -409,19 +408,15 @@
           "gt_sma100_count": 7,
           "gt_sma100_idx": true,
           "gt_sma200_idx": true,
-          "r3m_vs_set": 5.7,
-          "nvdr_20d_m": -2694.5,
+          "r3m_vs_set": 4.6,
+          "nvdr_20d_m": -353.2,
           "weekly": {
-            "quad": "Leading",
-            "rs_ratio": 104.2,
-            "rs_mom": 100.79,
+            "quad": "Weakening",
+            "rs_ratio": 103.83,
+            "rs_mom": 99.99,
             "dir_r": "down",
             "dir_m": "down",
             "trail": [
-              [
-                105.07,
-                102.96
-              ],
               [
                 105.22,
                 102.93
@@ -437,20 +432,20 @@
               [
                 104.2,
                 100.79
+              ],
+              [
+                103.83,
+                99.99
               ]
             ]
           },
           "daily": {
             "quad": "Weakening",
-            "rs_ratio": 104.46,
-            "rs_mom": 99.19,
+            "rs_ratio": 104.35,
+            "rs_mom": 99.15,
             "dir_r": "down",
             "dir_m": "down",
             "trail": [
-              [
-                104.57,
-                99.25
-              ],
               [
                 104.59,
                 99.26
@@ -466,6 +461,10 @@
               [
                 104.46,
                 99.19
+              ],
+              [
+                104.35,
+                99.15
               ]
             ]
           }
@@ -481,23 +480,19 @@
             "FTREIT",
             "WHART"
           ],
-          "member_count": 58,
+          "member_count": 55,
           "gt_sma100_count": 14,
           "gt_sma100_idx": false,
           "gt_sma200_idx": true,
-          "r3m_vs_set": 5.1,
+          "r3m_vs_set": 5.8,
           "nvdr_20d_m": 0.0,
           "weekly": {
             "quad": "Leading",
-            "rs_ratio": 104.1,
-            "rs_mom": 100.87,
+            "rs_ratio": 103.61,
+            "rs_mom": 100.02,
             "dir_r": "down",
             "dir_m": "down",
             "trail": [
-              [
-                105.06,
-                103.44
-              ],
               [
                 104.56,
                 102.53
@@ -513,20 +508,20 @@
               [
                 104.1,
                 100.87
+              ],
+              [
+                103.61,
+                100.02
               ]
             ]
           },
           "daily": {
             "quad": "Weakening",
-            "rs_ratio": 104.75,
-            "rs_mom": 99.58,
+            "rs_ratio": 104.48,
+            "rs_mom": 99.34,
             "dir_r": "down",
             "dir_m": "down",
             "trail": [
-              [
-                105.11,
-                100.04
-              ],
               [
                 105.1,
                 99.99
@@ -542,6 +537,10 @@
               [
                 104.75,
                 99.58
+              ],
+              [
+                104.48,
+                99.34
               ]
             ]
           }
@@ -560,20 +559,16 @@
           "member_count": 56,
           "gt_sma100_count": 10,
           "gt_sma100_idx": false,
-          "gt_sma200_idx": false,
-          "r3m_vs_set": 5.1,
-          "nvdr_20d_m": 927.3,
+          "gt_sma200_idx": true,
+          "r3m_vs_set": 5.9,
+          "nvdr_20d_m": 964.3,
           "weekly": {
-            "quad": "Leading",
-            "rs_ratio": 103.28,
-            "rs_mom": 100.46,
+            "quad": "Weakening",
+            "rs_ratio": 102.91,
+            "rs_mom": 99.73,
             "dir_r": "down",
             "dir_m": "down",
             "trail": [
-              [
-                104.68,
-                103.63
-              ],
               [
                 103.88,
                 102.42
@@ -589,20 +584,20 @@
               [
                 103.28,
                 100.46
+              ],
+              [
+                102.91,
+                99.73
               ]
             ]
           },
           "daily": {
             "quad": "Weakening",
-            "rs_ratio": 103.54,
-            "rs_mom": 99.52,
+            "rs_ratio": 103.23,
+            "rs_mom": 99.31,
             "dir_r": "down",
             "dir_m": "down",
             "trail": [
-              [
-                103.98,
-                99.61
-              ],
               [
                 104.04,
                 99.76
@@ -618,82 +613,10 @@
               [
                 103.54,
                 99.52
-              ]
-            ]
-          }
-        },
-        {
-          "id": ".HOME",
-          "name": "Home & Office Products",
-          "name_th": "ของใช้ในครัวเรือน",
-          "members_preview": [
-            "TCMC",
-            "AJA",
-            "FTI",
-            "KYE",
-            "OGC"
-          ],
-          "member_count": 11,
-          "gt_sma100_count": 3,
-          "gt_sma100_idx": false,
-          "gt_sma200_idx": false,
-          "r3m_vs_set": 6.1,
-          "nvdr_20d_m": -0.2,
-          "weekly": {
-            "quad": "Leading",
-            "rs_ratio": 102.89,
-            "rs_mom": 100.7,
-            "dir_r": "down",
-            "dir_m": "down",
-            "trail": [
-              [
-                103.22,
-                102.83
               ],
               [
-                102.59,
-                101.65
-              ],
-              [
-                103.18,
-                101.75
-              ],
-              [
-                103.4,
-                101.52
-              ],
-              [
-                102.89,
-                100.7
-              ]
-            ]
-          },
-          "daily": {
-            "quad": "Leading",
-            "rs_ratio": 103.78,
-            "rs_mom": 100.46,
-            "dir_r": "up",
-            "dir_m": "down",
-            "trail": [
-              [
-                103.33,
-                100.22
-              ],
-              [
-                103.57,
-                100.42
-              ],
-              [
-                103.67,
-                100.47
-              ],
-              [
-                103.77,
-                100.51
-              ],
-              [
-                103.78,
-                100.46
+                103.23,
+                99.31
               ]
             ]
           }
@@ -710,22 +633,18 @@
             "HUMAN"
           ],
           "member_count": 37,
-          "gt_sma100_count": 7,
+          "gt_sma100_count": 6,
           "gt_sma100_idx": false,
           "gt_sma200_idx": false,
-          "r3m_vs_set": 6.3,
-          "nvdr_20d_m": 2550.7,
+          "r3m_vs_set": 5.8,
+          "nvdr_20d_m": 2235.2,
           "weekly": {
             "quad": "Leading",
-            "rs_ratio": 102.62,
-            "rs_mom": 101.42,
+            "rs_ratio": 102.79,
+            "rs_mom": 101.0,
             "dir_r": "up",
             "dir_m": "down",
             "trail": [
-              [
-                103.26,
-                104.65
-              ],
               [
                 102.51,
                 103.2
@@ -741,20 +660,20 @@
               [
                 102.62,
                 101.42
+              ],
+              [
+                102.79,
+                101.0
               ]
             ]
           },
           "daily": {
             "quad": "Leading",
             "rs_ratio": 103.54,
-            "rs_mom": 100.72,
-            "dir_r": "up",
-            "dir_m": "up",
+            "rs_mom": 100.7,
+            "dir_r": "down",
+            "dir_m": "down",
             "trail": [
-              [
-                102.72,
-                99.93
-              ],
               [
                 102.98,
                 100.2
@@ -770,82 +689,86 @@
               [
                 103.54,
                 100.72
+              ],
+              [
+                103.54,
+                100.7
               ]
             ]
           }
         },
         {
-          "id": ".FASHION",
-          "name": "Fashion",
-          "name_th": "แฟชั่น",
+          "id": ".HOME",
+          "name": "Home & Office Products",
+          "name_th": "ของใช้ในครัวเรือน",
           "members_preview": [
-            "AURA",
-            "SUC",
-            "SABINA",
-            "CPH",
-            "TTT"
+            "TCMC",
+            "AJA",
+            "KYE",
+            "FTI",
+            "OGC"
           ],
-          "member_count": 13,
-          "gt_sma100_count": 5,
+          "member_count": 10,
+          "gt_sma100_count": 3,
           "gt_sma100_idx": false,
           "gt_sma200_idx": false,
           "r3m_vs_set": 2.7,
-          "nvdr_20d_m": -3.6,
+          "nvdr_20d_m": -0.3,
           "weekly": {
-            "quad": "Weakening",
-            "rs_ratio": 101.82,
-            "rs_mom": 99.15,
+            "quad": "Leading",
+            "rs_ratio": 102.53,
+            "rs_mom": 100.09,
             "dir_r": "down",
             "dir_m": "down",
             "trail": [
               [
-                103.88,
-                102.15
+                102.59,
+                101.65
               ],
               [
-                103.17,
-                101.15
+                103.18,
+                101.75
               ],
               [
-                103.13,
-                100.82
+                103.4,
+                101.52
               ],
               [
-                103.08,
-                100.52
+                102.89,
+                100.7
               ],
               [
-                101.82,
-                99.15
+                102.53,
+                100.09
               ]
             ]
           },
           "daily": {
-            "quad": "Weakening",
-            "rs_ratio": 102.07,
-            "rs_mom": 98.96,
+            "quad": "Leading",
+            "rs_ratio": 103.46,
+            "rs_mom": 100.11,
             "dir_r": "down",
             "dir_m": "down",
             "trail": [
               [
-                102.54,
-                99.08
+                103.57,
+                100.42
               ],
               [
-                102.51,
-                99.14
+                103.67,
+                100.47
               ],
               [
-                102.42,
-                99.14
+                103.77,
+                100.51
               ],
               [
-                102.24,
-                99.05
+                103.78,
+                100.46
               ],
               [
-                102.07,
-                98.96
+                103.46,
+                100.11
               ]
             ]
           }
@@ -855,29 +778,25 @@
           "name": "Finance & Securities",
           "name_th": "เงินทุนและหลักทรัพย์",
           "members_preview": [
-            "TIDLOR",
             "MTC",
+            "TIDLOR",
             "KTC",
             "SAWAD",
             "BAM"
           ],
-          "member_count": 38,
+          "member_count": 40,
           "gt_sma100_count": 6,
           "gt_sma100_idx": false,
           "gt_sma200_idx": false,
-          "r3m_vs_set": 1.8,
-          "nvdr_20d_m": -801.6,
+          "r3m_vs_set": 1.3,
+          "nvdr_20d_m": -649.4,
           "weekly": {
-            "quad": "Leading",
-            "rs_ratio": 101.26,
-            "rs_mom": 100.25,
+            "quad": "Weakening",
+            "rs_ratio": 101.2,
+            "rs_mom": 99.67,
             "dir_r": "down",
             "dir_m": "down",
             "trail": [
-              [
-                103.69,
-                105.1
-              ],
               [
                 102.23,
                 103.11
@@ -893,20 +812,20 @@
               [
                 101.26,
                 100.25
+              ],
+              [
+                101.2,
+                99.67
               ]
             ]
           },
           "daily": {
             "quad": "Weakening",
-            "rs_ratio": 101.93,
-            "rs_mom": 99.7,
+            "rs_ratio": 101.7,
+            "rs_mom": 99.56,
             "dir_r": "down",
             "dir_m": "down",
             "trail": [
-              [
-                101.57,
-                99.07
-              ],
               [
                 101.73,
                 99.31
@@ -922,158 +841,86 @@
               [
                 101.93,
                 99.7
+              ],
+              [
+                101.7,
+                99.56
               ]
             ]
           }
         },
         {
-          "id": ".MEDIA",
-          "name": "Media & Publishing",
-          "name_th": "สื่อและสิ่งพิมพ์",
+          "id": ".FASHION",
+          "name": "Fashion",
+          "name_th": "แฟชั่น",
           "members_preview": [
-            "PLANB",
-            "VGI",
-            "MAJOR",
-            "MONO",
-            "ONEE"
+            "AURA",
+            "SUC",
+            "SABINA",
+            "NC",
+            "CPH"
           ],
-          "member_count": 17,
-          "gt_sma100_count": 4,
+          "member_count": 16,
+          "gt_sma100_count": 3,
           "gt_sma100_idx": false,
-          "gt_sma200_idx": true,
-          "r3m_vs_set": 10.3,
-          "nvdr_20d_m": -39.0,
+          "gt_sma200_idx": false,
+          "r3m_vs_set": 3.2,
+          "nvdr_20d_m": -11.3,
           "weekly": {
             "quad": "Weakening",
-            "rs_ratio": 100.95,
-            "rs_mom": 94.24,
+            "rs_ratio": 101.09,
+            "rs_mom": 98.44,
             "dir_r": "down",
             "dir_m": "down",
             "trail": [
               [
-                106.18,
-                98.42
-              ],
-              [
-                104.85,
-                96.93
-              ],
-              [
-                103.45,
-                95.63
-              ],
-              [
-                102.83,
-                95.27
-              ],
-              [
-                100.95,
-                94.24
-              ]
-            ]
-          },
-          "daily": {
-            "quad": "Weakening",
-            "rs_ratio": 101.42,
-            "rs_mom": 96.78,
-            "dir_r": "down",
-            "dir_m": "down",
-            "trail": [
-              [
-                103.74,
-                97.81
+                103.17,
+                101.15
               ],
               [
                 103.13,
-                97.53
+                100.82
               ],
               [
-                102.52,
-                97.24
+                103.08,
+                100.52
               ],
               [
-                102.03,
-                97.06
+                101.82,
+                99.15
               ],
               [
-                101.42,
-                96.78
-              ]
-            ]
-          }
-        },
-        {
-          "id": ".INSUR",
-          "name": "Insurance",
-          "name_th": "ประกันภัยและประกันชีวิต",
-          "members_preview": [
-            "TLI",
-            "BLA",
-            "THREH",
-            "TIPH",
-            "TQM"
-          ],
-          "member_count": 14,
-          "gt_sma100_count": 4,
-          "gt_sma100_idx": false,
-          "gt_sma200_idx": false,
-          "r3m_vs_set": -1.3,
-          "nvdr_20d_m": -295.6,
-          "weekly": {
-            "quad": "Weakening",
-            "rs_ratio": 100.57,
-            "rs_mom": 98.48,
-            "dir_r": "down",
-            "dir_m": "down",
-            "trail": [
-              [
-                103.22,
-                101.51
-              ],
-              [
-                102.09,
-                100.3
-              ],
-              [
-                102.08,
-                100.16
-              ],
-              [
-                101.49,
-                99.47
-              ],
-              [
-                100.57,
-                98.48
+                101.09,
+                98.44
               ]
             ]
           },
           "daily": {
             "quad": "Weakening",
-            "rs_ratio": 100.3,
-            "rs_mom": 98.23,
+            "rs_ratio": 101.82,
+            "rs_mom": 98.8,
             "dir_r": "down",
             "dir_m": "down",
             "trail": [
               [
-                101.76,
-                99.2
+                102.51,
+                99.14
               ],
               [
-                101.5,
+                102.42,
+                99.14
+              ],
+              [
+                102.24,
                 99.05
               ],
               [
-                101.19,
-                98.86
+                102.07,
+                98.96
               ],
               [
-                100.78,
-                98.58
-              ],
-              [
-                100.3,
-                98.23
+                101.82,
+                98.8
               ]
             ]
           }
@@ -1089,23 +936,19 @@
             "HTECH",
             "PCC"
           ],
-          "member_count": 18,
-          "gt_sma100_count": 4,
+          "member_count": 21,
+          "gt_sma100_count": 3,
           "gt_sma100_idx": false,
           "gt_sma200_idx": true,
-          "r3m_vs_set": 1.9,
-          "nvdr_20d_m": -17.1,
+          "r3m_vs_set": 3.2,
+          "nvdr_20d_m": -17.8,
           "weekly": {
             "quad": "Weakening",
-            "rs_ratio": 100.14,
-            "rs_mom": 98.44,
+            "rs_ratio": 100.02,
+            "rs_mom": 98.6,
             "dir_r": "down",
-            "dir_m": "down",
+            "dir_m": "up",
             "trail": [
-              [
-                101.85,
-                99.18
-              ],
               [
                 100.94,
                 98.55
@@ -1121,20 +964,20 @@
               [
                 100.14,
                 98.44
+              ],
+              [
+                100.02,
+                98.6
               ]
             ]
           },
           "daily": {
             "quad": "Weakening",
-            "rs_ratio": 100.56,
-            "rs_mom": 99.89,
+            "rs_ratio": 100.41,
+            "rs_mom": 99.78,
             "dir_r": "down",
             "dir_m": "down",
             "trail": [
-              [
-                100.53,
-                99.56
-              ],
               [
                 100.58,
                 99.71
@@ -1150,6 +993,86 @@
               [
                 100.56,
                 99.89
+              ],
+              [
+                100.41,
+                99.78
+              ]
+            ]
+          }
+        },
+        {
+          "id": ".INSUR",
+          "name": "Insurance",
+          "name_th": "ประกันภัยและประกันชีวิต",
+          "members_preview": [
+            "TLI",
+            "BLA",
+            "THREH",
+            "TIPH",
+            "TQM"
+          ],
+          "member_count": 15,
+          "gt_sma100_count": 6,
+          "gt_sma100_idx": false,
+          "gt_sma200_idx": false,
+          "r3m_vs_set": -0.7,
+          "nvdr_20d_m": -313.7,
+          "weekly": {
+            "quad": "Lagging",
+            "rs_ratio": 99.57,
+            "rs_mom": 97.54,
+            "dir_r": "down",
+            "dir_m": "down",
+            "trail": [
+              [
+                102.09,
+                100.3
+              ],
+              [
+                102.08,
+                100.16
+              ],
+              [
+                101.49,
+                99.47
+              ],
+              [
+                100.57,
+                98.48
+              ],
+              [
+                99.57,
+                97.54
+              ]
+            ]
+          },
+          "daily": {
+            "quad": "Lagging",
+            "rs_ratio": 99.76,
+            "rs_mom": 97.83,
+            "dir_r": "down",
+            "dir_m": "down",
+            "trail": [
+              [
+                101.5,
+                99.05
+              ],
+              [
+                101.19,
+                98.86
+              ],
+              [
+                100.78,
+                98.58
+              ],
+              [
+                100.3,
+                98.23
+              ],
+              [
+                99.76,
+                97.83
               ]
             ]
           }
@@ -1161,27 +1084,23 @@
           "members_preview": [
             "SCC",
             "TASCO",
-            "EPG",
             "TOA",
+            "EPG",
             "SCCC"
           ],
           "member_count": 21,
           "gt_sma100_count": 5,
           "gt_sma100_idx": false,
           "gt_sma200_idx": false,
-          "r3m_vs_set": -1.5,
-          "nvdr_20d_m": 250.6,
+          "r3m_vs_set": -1.3,
+          "nvdr_20d_m": 0.1,
           "weekly": {
             "quad": "Lagging",
-            "rs_ratio": 99.86,
-            "rs_mom": 98.62,
+            "rs_ratio": 99.52,
+            "rs_mom": 98.72,
             "dir_r": "down",
             "dir_m": "up",
             "trail": [
-              [
-                99.4,
-                96.76
-              ],
               [
                 99.36,
                 97.17
@@ -1197,20 +1116,20 @@
               [
                 99.86,
                 98.62
+              ],
+              [
+                99.52,
+                98.72
               ]
             ]
           },
           "daily": {
-            "quad": "Leading",
-            "rs_ratio": 100.03,
-            "rs_mom": 100.11,
+            "quad": "Lagging",
+            "rs_ratio": 99.8,
+            "rs_mom": 99.86,
             "dir_r": "down",
             "dir_m": "down",
             "trail": [
-              [
-                100.4,
-                100.56
-              ],
               [
                 100.42,
                 100.56
@@ -1226,6 +1145,10 @@
               [
                 100.03,
                 100.11
+              ],
+              [
+                99.8,
+                99.86
               ]
             ]
           }
@@ -1242,22 +1165,18 @@
             "BCP"
           ],
           "member_count": 54,
-          "gt_sma100_count": 5,
+          "gt_sma100_count": 9,
           "gt_sma100_idx": false,
           "gt_sma200_idx": false,
-          "r3m_vs_set": 0.4,
-          "nvdr_20d_m": -5846.8,
+          "r3m_vs_set": 0.3,
+          "nvdr_20d_m": -4703.9,
           "weekly": {
             "quad": "Lagging",
-            "rs_ratio": 99.71,
-            "rs_mom": 97.88,
+            "rs_ratio": 99.3,
+            "rs_mom": 97.8,
             "dir_r": "down",
             "dir_m": "down",
             "trail": [
-              [
-                101.47,
-                98.42
-              ],
               [
                 100.78,
                 98.1
@@ -1273,20 +1192,20 @@
               [
                 99.71,
                 97.88
+              ],
+              [
+                99.3,
+                97.8
               ]
             ]
           },
           "daily": {
             "quad": "Lagging",
-            "rs_ratio": 99.88,
-            "rs_mom": 99.19,
+            "rs_ratio": 99.69,
+            "rs_mom": 99.09,
             "dir_r": "down",
             "dir_m": "down",
             "trail": [
-              [
-                100.34,
-                99.29
-              ],
               [
                 100.35,
                 99.39
@@ -1302,6 +1221,10 @@
               [
                 99.88,
                 99.19
+              ],
+              [
+                99.69,
+                99.09
               ]
             ]
           }
@@ -1321,19 +1244,15 @@
           "gt_sma100_count": 1,
           "gt_sma100_idx": false,
           "gt_sma200_idx": false,
-          "r3m_vs_set": -1.8,
-          "nvdr_20d_m": 4.1,
+          "r3m_vs_set": -1.9,
+          "nvdr_20d_m": 3.1,
           "weekly": {
             "quad": "Improving",
-            "rs_ratio": 99.08,
-            "rs_mom": 100.13,
-            "dir_r": "down",
+            "rs_ratio": 99.22,
+            "rs_mom": 100.0,
+            "dir_r": "up",
             "dir_m": "down",
             "trail": [
-              [
-                99.68,
-                101.94
-              ],
               [
                 98.37,
                 100.34
@@ -1349,20 +1268,20 @@
               [
                 99.08,
                 100.13
+              ],
+              [
+                99.22,
+                100.0
               ]
             ]
           },
           "daily": {
             "quad": "Improving",
-            "rs_ratio": 99.74,
-            "rs_mom": 100.98,
+            "rs_ratio": 99.41,
+            "rs_mom": 100.64,
             "dir_r": "down",
             "dir_m": "down",
             "trail": [
-              [
-                99.1,
-                100.29
-              ],
               [
                 99.43,
                 100.69
@@ -1378,6 +1297,86 @@
               [
                 99.74,
                 100.98
+              ],
+              [
+                99.41,
+                100.64
+              ]
+            ]
+          }
+        },
+        {
+          "id": ".MEDIA",
+          "name": "Media & Publishing",
+          "name_th": "สื่อและสิ่งพิมพ์",
+          "members_preview": [
+            "PLANB",
+            "VGI",
+            "MAJOR",
+            "MONO",
+            "ONEE"
+          ],
+          "member_count": 19,
+          "gt_sma100_count": 4,
+          "gt_sma100_idx": false,
+          "gt_sma200_idx": true,
+          "r3m_vs_set": 8.4,
+          "nvdr_20d_m": -74.1,
+          "weekly": {
+            "quad": "Lagging",
+            "rs_ratio": 98.78,
+            "rs_mom": 93.42,
+            "dir_r": "down",
+            "dir_m": "down",
+            "trail": [
+              [
+                104.85,
+                96.93
+              ],
+              [
+                103.45,
+                95.63
+              ],
+              [
+                102.83,
+                95.27
+              ],
+              [
+                100.95,
+                94.24
+              ],
+              [
+                98.78,
+                93.42
+              ]
+            ]
+          },
+          "daily": {
+            "quad": "Weakening",
+            "rs_ratio": 100.8,
+            "rs_mom": 96.49,
+            "dir_r": "down",
+            "dir_m": "down",
+            "trail": [
+              [
+                103.13,
+                97.53
+              ],
+              [
+                102.52,
+                97.24
+              ],
+              [
+                102.03,
+                97.06
+              ],
+              [
+                101.42,
+                96.78
+              ],
+              [
+                100.8,
+                96.49
               ]
             ]
           }
@@ -1388,28 +1387,24 @@
           "name_th": "เหล็กและผลิตภัณฑ์โลหะ",
           "members_preview": [
             "MCS",
-            "TYCN",
             "TMT",
             "PAP",
-            "TSTH"
+            "TSTH",
+            "PERM"
           ],
-          "member_count": 19,
-          "gt_sma100_count": 3,
+          "member_count": 17,
+          "gt_sma100_count": 2,
           "gt_sma100_idx": false,
           "gt_sma200_idx": false,
-          "r3m_vs_set": -3.0,
-          "nvdr_20d_m": 1.5,
+          "r3m_vs_set": -3.2,
+          "nvdr_20d_m": 4.9,
           "weekly": {
             "quad": "Lagging",
-            "rs_ratio": 98.74,
-            "rs_mom": 99.7,
+            "rs_ratio": 98.71,
+            "rs_mom": 99.8,
             "dir_r": "down",
             "dir_m": "up",
             "trail": [
-              [
-                98.71,
-                98.26
-              ],
               [
                 98.27,
                 98.33
@@ -1425,20 +1420,20 @@
               [
                 98.74,
                 99.7
+              ],
+              [
+                98.71,
+                99.8
               ]
             ]
           },
           "daily": {
             "quad": "Improving",
-            "rs_ratio": 98.87,
-            "rs_mom": 100.53,
+            "rs_ratio": 98.64,
+            "rs_mom": 100.28,
             "dir_r": "down",
             "dir_m": "down",
             "trail": [
-              [
-                98.69,
-                100.45
-              ],
               [
                 98.82,
                 100.57
@@ -1454,158 +1449,10 @@
               [
                 98.87,
                 100.53
-              ]
-            ]
-          }
-        },
-        {
-          "id": ".PERSON",
-          "name": "Personal Products & Pharma",
-          "name_th": "ของใช้ส่วนตัวและเวชภัณฑ์",
-          "members_preview": [
-            "STGT",
-            "NEO",
-            "TMAN",
-            "BLC",
-            "KISS"
-          ],
-          "member_count": 14,
-          "gt_sma100_count": 4,
-          "gt_sma100_idx": false,
-          "gt_sma200_idx": false,
-          "r3m_vs_set": -2.0,
-          "nvdr_20d_m": 11.8,
-          "weekly": {
-            "quad": "Lagging",
-            "rs_ratio": 97.94,
-            "rs_mom": 98.42,
-            "dir_r": "down",
-            "dir_m": "down",
-            "trail": [
-              [
-                99.67,
-                99.23
               ],
               [
-                98.82,
-                98.58
-              ],
-              [
-                98.78,
-                98.72
-              ],
-              [
-                98.5,
-                98.7
-              ],
-              [
-                97.94,
-                98.42
-              ]
-            ]
-          },
-          "daily": {
-            "quad": "Lagging",
-            "rs_ratio": 97.9,
-            "rs_mom": 99.4,
-            "dir_r": "down",
-            "dir_m": "up",
-            "trail": [
-              [
-                97.89,
-                99.1
-              ],
-              [
-                97.9,
-                99.19
-              ],
-              [
-                97.89,
-                99.26
-              ],
-              [
-                97.92,
-                99.36
-              ],
-              [
-                97.9,
-                99.4
-              ]
-            ]
-          }
-        },
-        {
-          "id": ".TRANS",
-          "name": "Transportation & Logistics",
-          "name_th": "ขนส่งและโลจิสติกส์",
-          "members_preview": [
-            "AOT",
-            "BEM",
-            "THAI",
-            "BA",
-            "RCL"
-          ],
-          "member_count": 25,
-          "gt_sma100_count": 7,
-          "gt_sma100_idx": false,
-          "gt_sma200_idx": false,
-          "r3m_vs_set": -3.2,
-          "nvdr_20d_m": 1831.7,
-          "weekly": {
-            "quad": "Lagging",
-            "rs_ratio": 97.85,
-            "rs_mom": 98.13,
-            "dir_r": "down",
-            "dir_m": "down",
-            "trail": [
-              [
-                102.22,
-                102.7
-              ],
-              [
-                101.15,
-                101.52
-              ],
-              [
-                99.78,
-                100.08
-              ],
-              [
-                98.47,
-                98.78
-              ],
-              [
-                97.85,
-                98.13
-              ]
-            ]
-          },
-          "daily": {
-            "quad": "Lagging",
-            "rs_ratio": 97.76,
-            "rs_mom": 98.25,
-            "dir_r": "up",
-            "dir_m": "up",
-            "trail": [
-              [
-                97.73,
-                97.16
-              ],
-              [
-                97.7,
-                97.4
-              ],
-              [
-                97.64,
-                97.6
-              ],
-              [
-                97.71,
-                97.95
-              ],
-              [
-                97.76,
-                98.25
+                98.64,
+                100.28
               ]
             ]
           }
@@ -1621,23 +1468,19 @@
             "PCE",
             "UVAN"
           ],
-          "member_count": 13,
-          "gt_sma100_count": 3,
+          "member_count": 12,
+          "gt_sma100_count": 2,
           "gt_sma100_idx": false,
           "gt_sma200_idx": false,
-          "r3m_vs_set": -2.1,
-          "nvdr_20d_m": -300.0,
+          "r3m_vs_set": -1.8,
+          "nvdr_20d_m": -344.4,
           "weekly": {
             "quad": "Lagging",
-            "rs_ratio": 97.65,
-            "rs_mom": 98.2,
+            "rs_ratio": 98.23,
+            "rs_mom": 99.46,
             "dir_r": "up",
             "dir_m": "up",
             "trail": [
-              [
-                97.02,
-                94.26
-              ],
               [
                 95.91,
                 94.08
@@ -1653,20 +1496,20 @@
               [
                 97.65,
                 98.2
+              ],
+              [
+                98.23,
+                99.46
               ]
             ]
           },
           "daily": {
             "quad": "Improving",
-            "rs_ratio": 98.12,
-            "rs_mom": 101.54,
+            "rs_ratio": 98.29,
+            "rs_mom": 101.61,
             "dir_r": "up",
-            "dir_m": "down",
+            "dir_m": "up",
             "trail": [
-              [
-                97.6,
-                101.07
-              ],
               [
                 97.79,
                 101.3
@@ -1682,6 +1525,86 @@
               [
                 98.12,
                 101.54
+              ],
+              [
+                98.29,
+                101.61
+              ]
+            ]
+          }
+        },
+        {
+          "id": ".PERSON",
+          "name": "Personal Products & Pharma",
+          "name_th": "ของใช้ส่วนตัวและเวชภัณฑ์",
+          "members_preview": [
+            "STGT",
+            "NEO",
+            "TMAN",
+            "BLC",
+            "BIZ"
+          ],
+          "member_count": 15,
+          "gt_sma100_count": 4,
+          "gt_sma100_idx": false,
+          "gt_sma200_idx": false,
+          "r3m_vs_set": -2.6,
+          "nvdr_20d_m": 14.7,
+          "weekly": {
+            "quad": "Lagging",
+            "rs_ratio": 97.64,
+            "rs_mom": 98.44,
+            "dir_r": "down",
+            "dir_m": "up",
+            "trail": [
+              [
+                98.82,
+                98.58
+              ],
+              [
+                98.78,
+                98.72
+              ],
+              [
+                98.5,
+                98.7
+              ],
+              [
+                97.94,
+                98.42
+              ],
+              [
+                97.64,
+                98.44
+              ]
+            ]
+          },
+          "daily": {
+            "quad": "Lagging",
+            "rs_ratio": 97.73,
+            "rs_mom": 99.29,
+            "dir_r": "down",
+            "dir_m": "down",
+            "trail": [
+              [
+                97.9,
+                99.19
+              ],
+              [
+                97.89,
+                99.26
+              ],
+              [
+                97.92,
+                99.36
+              ],
+              [
+                97.9,
+                99.4
+              ],
+              [
+                97.73,
+                99.29
               ]
             ]
           }
@@ -1698,22 +1621,18 @@
             "SRICHA"
           ],
           "member_count": 30,
-          "gt_sma100_count": 5,
+          "gt_sma100_count": 4,
           "gt_sma100_idx": false,
           "gt_sma200_idx": false,
-          "r3m_vs_set": -2.5,
-          "nvdr_20d_m": -29.5,
+          "r3m_vs_set": -3.8,
+          "nvdr_20d_m": -24.9,
           "weekly": {
             "quad": "Lagging",
-            "rs_ratio": 97.46,
-            "rs_mom": 97.71,
+            "rs_ratio": 97.56,
+            "rs_mom": 98.0,
             "dir_r": "up",
             "dir_m": "up",
             "trail": [
-              [
-                101.57,
-                100.9
-              ],
               [
                 99.11,
                 98.48
@@ -1729,20 +1648,20 @@
               [
                 97.46,
                 97.71
+              ],
+              [
+                97.56,
+                98.0
               ]
             ]
           },
           "daily": {
             "quad": "Improving",
-            "rs_ratio": 98.41,
-            "rs_mom": 100.85,
+            "rs_ratio": 98.33,
+            "rs_mom": 100.93,
             "dir_r": "down",
             "dir_m": "up",
             "trail": [
-              [
-                97.7,
-                99.14
-              ],
               [
                 98.06,
                 99.8
@@ -1758,6 +1677,86 @@
               [
                 98.41,
                 100.85
+              ],
+              [
+                98.33,
+                100.93
+              ]
+            ]
+          }
+        },
+        {
+          "id": ".TRANS",
+          "name": "Transportation & Logistics",
+          "name_th": "ขนส่งและโลจิสติกส์",
+          "members_preview": [
+            "AOT",
+            "BEM",
+            "THAI",
+            "BA",
+            "RCL"
+          ],
+          "member_count": 25,
+          "gt_sma100_count": 9,
+          "gt_sma100_idx": false,
+          "gt_sma200_idx": false,
+          "r3m_vs_set": -4.2,
+          "nvdr_20d_m": 1831.2,
+          "weekly": {
+            "quad": "Lagging",
+            "rs_ratio": 97.42,
+            "rs_mom": 97.68,
+            "dir_r": "down",
+            "dir_m": "down",
+            "trail": [
+              [
+                101.15,
+                101.52
+              ],
+              [
+                99.78,
+                100.08
+              ],
+              [
+                98.47,
+                98.78
+              ],
+              [
+                97.85,
+                98.13
+              ],
+              [
+                97.42,
+                97.68
+              ]
+            ]
+          },
+          "daily": {
+            "quad": "Lagging",
+            "rs_ratio": 97.74,
+            "rs_mom": 98.49,
+            "dir_r": "down",
+            "dir_m": "up",
+            "trail": [
+              [
+                97.7,
+                97.4
+              ],
+              [
+                97.64,
+                97.6
+              ],
+              [
+                97.71,
+                97.95
+              ],
+              [
+                97.76,
+                98.25
+              ],
+              [
+                97.74,
+                98.49
               ]
             ]
           }
@@ -1774,22 +1773,18 @@
             "UNIX"
           ],
           "member_count": 20,
-          "gt_sma100_count": 7,
+          "gt_sma100_count": 8,
           "gt_sma100_idx": false,
           "gt_sma200_idx": false,
-          "r3m_vs_set": -10.5,
-          "nvdr_20d_m": 474.2,
+          "r3m_vs_set": -9.8,
+          "nvdr_20d_m": 476.6,
           "weekly": {
             "quad": "Lagging",
-            "rs_ratio": 95.58,
-            "rs_mom": 97.7,
+            "rs_ratio": 94.95,
+            "rs_mom": 97.63,
             "dir_r": "down",
             "dir_m": "down",
             "trail": [
-              [
-                97.91,
-                97.53
-              ],
               [
                 97.22,
                 97.49
@@ -1805,20 +1800,20 @@
               [
                 95.58,
                 97.7
+              ],
+              [
+                94.95,
+                97.63
               ]
             ]
           },
           "daily": {
             "quad": "Lagging",
-            "rs_ratio": 95.53,
-            "rs_mom": 98.59,
+            "rs_ratio": 95.17,
+            "rs_mom": 98.35,
             "dir_r": "down",
             "dir_m": "down",
             "trail": [
-              [
-                96.1,
-                98.69
-              ],
               [
                 96.01,
                 98.73
@@ -1834,6 +1829,10 @@
               [
                 95.53,
                 98.59
+              ],
+              [
+                95.17,
+                98.35
               ]
             ]
           }
@@ -1850,22 +1849,18 @@
             "GGC"
           ],
           "member_count": 11,
-          "gt_sma100_count": 2,
+          "gt_sma100_count": 3,
           "gt_sma100_idx": false,
           "gt_sma200_idx": false,
-          "r3m_vs_set": -13.1,
-          "nvdr_20d_m": -1422.3,
+          "r3m_vs_set": -12.6,
+          "nvdr_20d_m": -1472.5,
           "weekly": {
             "quad": "Lagging",
-            "rs_ratio": 92.2,
-            "rs_mom": 92.93,
+            "rs_ratio": 92.38,
+            "rs_mom": 95.43,
             "dir_r": "up",
             "dir_m": "up",
             "trail": [
-              [
-                92.01,
-                83.28
-              ],
               [
                 91.2,
                 84.78
@@ -1881,20 +1876,20 @@
               [
                 92.2,
                 92.93
+              ],
+              [
+                92.38,
+                95.43
               ]
             ]
           },
           "daily": {
             "quad": "Improving",
-            "rs_ratio": 91.98,
-            "rs_mom": 100.21,
+            "rs_ratio": 91.9,
+            "rs_mom": 100.15,
             "dir_r": "down",
             "dir_m": "down",
             "trail": [
-              [
-                92.57,
-                100.56
-              ],
               [
                 92.66,
                 100.77
@@ -1910,6 +1905,10 @@
               [
                 91.98,
                 100.21
+              ],
+              [
+                91.9,
+                100.15
               ]
             ]
           }
@@ -1926,22 +1925,18 @@
             "SMT"
           ],
           "member_count": 8,
-          "gt_sma100_count": 2,
+          "gt_sma100_count": 1,
           "gt_sma100_idx": false,
           "gt_sma200_idx": false,
-          "r3m_vs_set": -12.6,
-          "nvdr_20d_m": -1933.5,
+          "r3m_vs_set": -13.9,
+          "nvdr_20d_m": -2192.3,
           "weekly": {
             "quad": "Improving",
-            "rs_ratio": 87.47,
-            "rs_mom": 100.74,
+            "rs_ratio": 89.95,
+            "rs_mom": 104.56,
             "dir_r": "up",
             "dir_m": "up",
             "trail": [
-              [
-                81.55,
-                89.73
-              ],
               [
                 83.46,
                 92.6
@@ -1957,20 +1952,20 @@
               [
                 87.47,
                 100.74
+              ],
+              [
+                89.95,
+                104.56
               ]
             ]
           },
           "daily": {
             "quad": "Improving",
-            "rs_ratio": 85.68,
-            "rs_mom": 103.64,
+            "rs_ratio": 86.84,
+            "rs_mom": 104.65,
             "dir_r": "up",
             "dir_m": "up",
             "trail": [
-              [
-                84.24,
-                102.91
-              ],
               [
                 84.05,
                 102.45
@@ -1986,6 +1981,10 @@
               [
                 85.68,
                 103.64
+              ],
+              [
+                86.84,
+                104.65
               ]
             ]
           }
@@ -1998,8 +1997,7 @@
       "right_side_weekly": 8,
       "aligned_bullish": [
         "beverage_consumer",
-        "export_food_pet",
-        "property_residential"
+        "export_food_pet"
       ],
       "items": [
         {
@@ -2017,19 +2015,15 @@
           "gt_sma100_count": 5,
           "gt_sma100_idx": true,
           "gt_sma200_idx": true,
-          "r3m_vs_set": 17.5,
-          "nvdr_20d_m": 1134.2,
+          "r3m_vs_set": 17.1,
+          "nvdr_20d_m": 1028.7,
           "weekly": {
             "quad": "Leading",
-            "rs_ratio": 112.46,
-            "rs_mom": 105.5,
+            "rs_ratio": 111.03,
+            "rs_mom": 102.99,
             "dir_r": "down",
             "dir_m": "down",
             "trail": [
-              [
-                108.2,
-                106.63
-              ],
               [
                 109.72,
                 107.02
@@ -2045,20 +2039,20 @@
               [
                 112.46,
                 105.5
+              ],
+              [
+                111.03,
+                102.99
               ]
             ]
           },
           "daily": {
             "quad": "Leading",
-            "rs_ratio": 113.72,
-            "rs_mom": 101.37,
+            "rs_ratio": 112.99,
+            "rs_mom": 100.53,
             "dir_r": "down",
             "dir_m": "down",
             "trail": [
-              [
-                114.73,
-                103.48
-              ],
               [
                 114.8,
                 103.2
@@ -2074,6 +2068,10 @@
               [
                 113.72,
                 101.37
+              ],
+              [
+                112.99,
+                100.53
               ]
             ]
           },
@@ -2091,22 +2089,18 @@
             "PR9"
           ],
           "member_count": 8,
-          "gt_sma100_count": 6,
+          "gt_sma100_count": 4,
           "gt_sma100_idx": true,
           "gt_sma200_idx": true,
-          "r3m_vs_set": 13.1,
-          "nvdr_20d_m": 1845.5,
+          "r3m_vs_set": 13.2,
+          "nvdr_20d_m": 1535.4,
           "weekly": {
-            "quad": "Leading",
-            "rs_ratio": 108.75,
-            "rs_mom": 101.32,
+            "quad": "Weakening",
+            "rs_ratio": 107.22,
+            "rs_mom": 99.44,
             "dir_r": "down",
             "dir_m": "down",
             "trail": [
-              [
-                109.61,
-                105.19
-              ],
               [
                 110.25,
                 105.07
@@ -2122,20 +2116,20 @@
               [
                 108.75,
                 101.32
+              ],
+              [
+                107.22,
+                99.44
               ]
             ]
           },
           "daily": {
             "quad": "Weakening",
-            "rs_ratio": 109.36,
-            "rs_mom": 98.07,
+            "rs_ratio": 108.62,
+            "rs_mom": 97.54,
             "dir_r": "down",
             "dir_m": "down",
             "trail": [
-              [
-                110.87,
-                99.38
-              ],
               [
                 110.71,
                 99.2
@@ -2151,6 +2145,10 @@
               [
                 109.36,
                 98.07
+              ],
+              [
+                108.62,
+                97.54
               ]
             ]
           },
@@ -2168,22 +2166,18 @@
             "BTG"
           ],
           "member_count": 9,
-          "gt_sma100_count": 5,
+          "gt_sma100_count": 6,
           "gt_sma100_idx": true,
           "gt_sma200_idx": true,
-          "r3m_vs_set": 7.8,
-          "nvdr_20d_m": 1123.6,
+          "r3m_vs_set": 9.5,
+          "nvdr_20d_m": 1112.3,
           "weekly": {
             "quad": "Leading",
-            "rs_ratio": 107.22,
-            "rs_mom": 102.55,
+            "rs_ratio": 106.4,
+            "rs_mom": 101.29,
             "dir_r": "down",
             "dir_m": "down",
             "trail": [
-              [
-                104.82,
-                102.14
-              ],
               [
                 105.09,
                 102.19
@@ -2199,20 +2193,20 @@
               [
                 107.22,
                 102.55
+              ],
+              [
+                106.4,
+                101.29
               ]
             ]
           },
           "daily": {
             "quad": "Leading",
-            "rs_ratio": 108.13,
-            "rs_mom": 100.96,
+            "rs_ratio": 107.48,
+            "rs_mom": 100.22,
             "dir_r": "down",
             "dir_m": "down",
             "trail": [
-              [
-                108.79,
-                102.38
-              ],
               [
                 108.85,
                 102.24
@@ -2228,6 +2222,10 @@
               [
                 108.13,
                 100.96
+              ],
+              [
+                107.48,
+                100.22
               ]
             ]
           },
@@ -2248,19 +2246,15 @@
           "gt_sma100_count": 4,
           "gt_sma100_idx": true,
           "gt_sma200_idx": true,
-          "r3m_vs_set": 12.1,
-          "nvdr_20d_m": 3619.6,
+          "r3m_vs_set": 11.9,
+          "nvdr_20d_m": 3484.6,
           "weekly": {
             "quad": "Weakening",
-            "rs_ratio": 106.62,
-            "rs_mom": 99.63,
+            "rs_ratio": 105.03,
+            "rs_mom": 97.94,
             "dir_r": "down",
             "dir_m": "down",
             "trail": [
-              [
-                109.41,
-                104.97
-              ],
               [
                 108.94,
                 103.72
@@ -2276,20 +2270,20 @@
               [
                 106.62,
                 99.63
+              ],
+              [
+                105.03,
+                97.94
               ]
             ]
           },
           "daily": {
             "quad": "Weakening",
-            "rs_ratio": 107.23,
-            "rs_mom": 97.99,
+            "rs_ratio": 106.55,
+            "rs_mom": 97.53,
             "dir_r": "down",
             "dir_m": "down",
             "trail": [
-              [
-                108.65,
-                98.97
-              ],
               [
                 108.45,
                 98.84
@@ -2305,6 +2299,10 @@
               [
                 107.23,
                 97.99
+              ],
+              [
+                106.55,
+                97.53
               ]
             ]
           },
@@ -2325,19 +2323,15 @@
           "gt_sma100_count": 6,
           "gt_sma100_idx": true,
           "gt_sma200_idx": true,
-          "r3m_vs_set": 5.3,
-          "nvdr_20d_m": -1681.1,
+          "r3m_vs_set": 5.4,
+          "nvdr_20d_m": 593.7,
           "weekly": {
-            "quad": "Leading",
-            "rs_ratio": 104.53,
-            "rs_mom": 100.75,
+            "quad": "Weakening",
+            "rs_ratio": 104.03,
+            "rs_mom": 99.81,
             "dir_r": "down",
             "dir_m": "down",
             "trail": [
-              [
-                105.45,
-                103.17
-              ],
               [
                 105.48,
                 102.97
@@ -2353,20 +2347,20 @@
               [
                 104.53,
                 100.75
+              ],
+              [
+                104.03,
+                99.81
               ]
             ]
           },
           "daily": {
             "quad": "Weakening",
-            "rs_ratio": 104.82,
-            "rs_mom": 99.1,
+            "rs_ratio": 104.66,
+            "rs_mom": 99.02,
             "dir_r": "down",
             "dir_m": "down",
             "trail": [
-              [
-                105.19,
-                99.33
-              ],
               [
                 105.2,
                 99.35
@@ -2382,6 +2376,10 @@
               [
                 104.82,
                 99.1
+              ],
+              [
+                104.66,
+                99.02
               ]
             ]
           },
@@ -2399,22 +2397,18 @@
             "WHART"
           ],
           "member_count": 8,
-          "gt_sma100_count": 2,
+          "gt_sma100_count": 3,
           "gt_sma100_idx": false,
           "gt_sma200_idx": true,
-          "r3m_vs_set": 4.1,
+          "r3m_vs_set": 5.0,
           "nvdr_20d_m": 0.0,
           "weekly": {
-            "quad": "Leading",
-            "rs_ratio": 103.61,
-            "rs_mom": 100.47,
+            "quad": "Weakening",
+            "rs_ratio": 103.01,
+            "rs_mom": 99.59,
             "dir_r": "down",
             "dir_m": "down",
             "trail": [
-              [
-                104.97,
-                103.07
-              ],
               [
                 104.44,
                 102.24
@@ -2430,20 +2424,20 @@
               [
                 103.61,
                 100.47
+              ],
+              [
+                103.01,
+                99.59
               ]
             ]
           },
           "daily": {
             "quad": "Weakening",
-            "rs_ratio": 103.91,
-            "rs_mom": 99.15,
+            "rs_ratio": 103.65,
+            "rs_mom": 98.95,
             "dir_r": "down",
             "dir_m": "down",
             "trail": [
-              [
-                104.51,
-                99.72
-              ],
               [
                 104.4,
                 99.6
@@ -2459,6 +2453,10 @@
               [
                 103.91,
                 99.15
+              ],
+              [
+                103.65,
+                98.95
               ]
             ]
           },
@@ -2476,22 +2474,18 @@
             "RATCH"
           ],
           "member_count": 10,
-          "gt_sma100_count": 1,
+          "gt_sma100_count": 2,
           "gt_sma100_idx": false,
           "gt_sma200_idx": true,
           "r3m_vs_set": 2.6,
-          "nvdr_20d_m": -335.0,
+          "nvdr_20d_m": -71.6,
           "weekly": {
             "quad": "Weakening",
-            "rs_ratio": 101.93,
-            "rs_mom": 97.91,
+            "rs_ratio": 101.04,
+            "rs_mom": 97.25,
             "dir_r": "down",
             "dir_m": "down",
             "trail": [
-              [
-                105.62,
-                100.94
-              ],
               [
                 103.77,
                 99.31
@@ -2507,20 +2501,20 @@
               [
                 101.93,
                 97.91
+              ],
+              [
+                101.04,
+                97.25
               ]
             ]
           },
           "daily": {
             "quad": "Weakening",
-            "rs_ratio": 102.81,
-            "rs_mom": 99.36,
+            "rs_ratio": 102.28,
+            "rs_mom": 99.02,
             "dir_r": "down",
             "dir_m": "down",
             "trail": [
-              [
-                103.34,
-                99.08
-              ],
               [
                 103.42,
                 99.37
@@ -2536,6 +2530,10 @@
               [
                 102.81,
                 99.36
+              ],
+              [
+                102.28,
+                99.02
               ]
             ]
           },
@@ -2547,8 +2545,8 @@
           "name_th": "อสังหาฯ ที่อยู่อาศัย",
           "members_preview": [
             "LH",
-            "SPALI",
             "SIRI",
+            "SPALI",
             "AP",
             "QH"
           ],
@@ -2557,18 +2555,14 @@
           "gt_sma100_idx": false,
           "gt_sma200_idx": false,
           "r3m_vs_set": 0.8,
-          "nvdr_20d_m": 287.7,
+          "nvdr_20d_m": 294.0,
           "weekly": {
-            "quad": "Leading",
-            "rs_ratio": 100.79,
-            "rs_mom": 100.2,
+            "quad": "Weakening",
+            "rs_ratio": 100.35,
+            "rs_mom": 99.62,
             "dir_r": "down",
             "dir_m": "down",
             "trail": [
-              [
-                100.88,
-                101.03
-              ],
               [
                 100.04,
                 100.1
@@ -2584,20 +2578,20 @@
               [
                 100.79,
                 100.2
+              ],
+              [
+                100.35,
+                99.62
               ]
             ]
           },
           "daily": {
             "quad": "Leading",
-            "rs_ratio": 101.15,
-            "rs_mom": 100.93,
+            "rs_ratio": 100.79,
+            "rs_mom": 100.53,
             "dir_r": "down",
             "dir_m": "down",
             "trail": [
-              [
-                101.24,
-                101.12
-              ],
               [
                 101.44,
                 101.33
@@ -2613,6 +2607,10 @@
               [
                 101.15,
                 100.93
+              ],
+              [
+                100.79,
+                100.53
               ]
             ]
           },
@@ -2623,8 +2621,8 @@
           "name": "Consumer Finance",
           "name_th": "สินเชื่อและ Non-Bank",
           "members_preview": [
-            "TIDLOR",
             "MTC",
+            "TIDLOR",
             "KTC",
             "SAWAD",
             "BAM"
@@ -2633,19 +2631,15 @@
           "gt_sma100_count": 0,
           "gt_sma100_idx": false,
           "gt_sma200_idx": false,
-          "r3m_vs_set": -1.4,
-          "nvdr_20d_m": -767.4,
+          "r3m_vs_set": -1.5,
+          "nvdr_20d_m": -595.0,
           "weekly": {
-            "quad": "Improving",
-            "rs_ratio": 99.98,
-            "rs_mom": 100.14,
+            "quad": "Lagging",
+            "rs_ratio": 99.97,
+            "rs_mom": 99.64,
             "dir_r": "down",
             "dir_m": "down",
             "trail": [
-              [
-                102.47,
-                104.9
-              ],
               [
                 101.16,
                 103.06
@@ -2661,20 +2655,20 @@
               [
                 99.98,
                 100.14
+              ],
+              [
+                99.97,
+                99.64
               ]
             ]
           },
           "daily": {
             "quad": "Weakening",
-            "rs_ratio": 100.42,
-            "rs_mom": 99.52,
+            "rs_ratio": 100.19,
+            "rs_mom": 99.39,
             "dir_r": "down",
             "dir_m": "down",
             "trail": [
-              [
-                100.23,
-                99.02
-              ],
               [
                 100.38,
                 99.26
@@ -2690,6 +2684,10 @@
               [
                 100.42,
                 99.52
+              ],
+              [
+                100.19,
+                99.39
               ]
             ]
           },
@@ -2710,19 +2708,15 @@
           "gt_sma100_count": 2,
           "gt_sma100_idx": false,
           "gt_sma200_idx": true,
-          "r3m_vs_set": -3.5,
-          "nvdr_20d_m": 581.2,
+          "r3m_vs_set": -2.0,
+          "nvdr_20d_m": 783.5,
           "weekly": {
             "quad": "Lagging",
-            "rs_ratio": 99.82,
-            "rs_mom": 99.72,
-            "dir_r": "up",
+            "rs_ratio": 99.69,
+            "rs_mom": 99.75,
+            "dir_r": "down",
             "dir_m": "up",
             "trail": [
-              [
-                99.41,
-                97.36
-              ],
               [
                 99.27,
                 97.93
@@ -2738,20 +2732,20 @@
               [
                 99.82,
                 99.72
+              ],
+              [
+                99.69,
+                99.75
               ]
             ]
           },
           "daily": {
-            "quad": "Leading",
-            "rs_ratio": 100.02,
-            "rs_mom": 100.54,
+            "quad": "Improving",
+            "rs_ratio": 99.98,
+            "rs_mom": 100.47,
             "dir_r": "down",
             "dir_m": "down",
             "trail": [
-              [
-                99.88,
-                100.4
-              ],
               [
                 99.99,
                 100.53
@@ -2767,6 +2761,10 @@
               [
                 100.02,
                 100.54
+              ],
+              [
+                99.98,
+                100.47
               ]
             ]
           },
@@ -2784,22 +2782,18 @@
             "ERW"
           ],
           "member_count": 8,
-          "gt_sma100_count": 1,
+          "gt_sma100_count": 2,
           "gt_sma100_idx": false,
           "gt_sma200_idx": false,
-          "r3m_vs_set": -1.2,
-          "nvdr_20d_m": 2327.1,
+          "r3m_vs_set": -2.1,
+          "nvdr_20d_m": 2264.5,
           "weekly": {
             "quad": "Lagging",
-            "rs_ratio": 99.59,
-            "rs_mom": 99.24,
+            "rs_ratio": 99.08,
+            "rs_mom": 98.68,
             "dir_r": "down",
             "dir_m": "down",
             "trail": [
-              [
-                102.25,
-                102.56
-              ],
               [
                 101.47,
                 101.61
@@ -2815,20 +2809,20 @@
               [
                 99.59,
                 99.24
+              ],
+              [
+                99.08,
+                98.68
               ]
             ]
           },
           "daily": {
             "quad": "Lagging",
-            "rs_ratio": 99.66,
-            "rs_mom": 98.81,
+            "rs_ratio": 99.34,
+            "rs_mom": 98.67,
             "dir_r": "down",
             "dir_m": "down",
             "trail": [
-              [
-                100.07,
-                98.63
-              ],
               [
                 100.03,
                 98.73
@@ -2844,6 +2838,10 @@
               [
                 99.66,
                 98.81
+              ],
+              [
+                99.34,
+                98.67
               ]
             ]
           },
@@ -2864,19 +2862,15 @@
           "gt_sma100_count": 1,
           "gt_sma100_idx": false,
           "gt_sma200_idx": false,
-          "r3m_vs_set": -1.9,
-          "nvdr_20d_m": 3420.0,
+          "r3m_vs_set": -3.4,
+          "nvdr_20d_m": 3614.8,
           "weekly": {
             "quad": "Lagging",
-            "rs_ratio": 98.09,
-            "rs_mom": 98.99,
+            "rs_ratio": 98.21,
+            "rs_mom": 99.37,
             "dir_r": "up",
             "dir_m": "up",
             "trail": [
-              [
-                98.7,
-                98.32
-              ],
               [
                 97.08,
                 97.04
@@ -2892,20 +2886,20 @@
               [
                 98.09,
                 98.99
+              ],
+              [
+                98.21,
+                99.37
               ]
             ]
           },
           "daily": {
             "quad": "Improving",
-            "rs_ratio": 98.81,
-            "rs_mom": 102.26,
+            "rs_ratio": 98.68,
+            "rs_mom": 102.11,
             "dir_r": "down",
-            "dir_m": "up",
+            "dir_m": "down",
             "trail": [
-              [
-                98.37,
-                101.4
-              ],
               [
                 98.53,
                 101.73
@@ -2921,6 +2915,10 @@
               [
                 98.81,
                 102.26
+              ],
+              [
+                98.68,
+                102.11
               ]
             ]
           },
@@ -2940,20 +2938,16 @@
           "member_count": 7,
           "gt_sma100_count": 0,
           "gt_sma100_idx": false,
-          "gt_sma200_idx": false,
-          "r3m_vs_set": -6.4,
-          "nvdr_20d_m": -5506.3,
+          "gt_sma200_idx": true,
+          "r3m_vs_set": -5.7,
+          "nvdr_20d_m": -4657.1,
           "weekly": {
             "quad": "Lagging",
-            "rs_ratio": 96.28,
-            "rs_mom": 95.45,
+            "rs_ratio": 95.91,
+            "rs_mom": 96.32,
             "dir_r": "down",
             "dir_m": "up",
             "trail": [
-              [
-                98.18,
-                92.01
-              ],
               [
                 97.49,
                 92.75
@@ -2969,20 +2963,20 @@
               [
                 96.28,
                 95.45
+              ],
+              [
+                95.91,
+                96.32
               ]
             ]
           },
           "daily": {
             "quad": "Lagging",
-            "rs_ratio": 95.99,
+            "rs_ratio": 95.88,
             "rs_mom": 98.61,
             "dir_r": "down",
-            "dir_m": "down",
+            "dir_m": "up",
             "trail": [
-              [
-                96.91,
-                99.04
-              ],
               [
                 96.85,
                 99.11
@@ -2997,6 +2991,10 @@
               ],
               [
                 95.99,
+                98.61
+              ],
+              [
+                95.88,
                 98.61
               ]
             ]
@@ -3017,19 +3015,15 @@
           "gt_sma100_count": 0,
           "gt_sma100_idx": false,
           "gt_sma200_idx": false,
-          "r3m_vs_set": -13.5,
-          "nvdr_20d_m": -1092.3,
+          "r3m_vs_set": -11.7,
+          "nvdr_20d_m": -1333.9,
           "weekly": {
             "quad": "Lagging",
-            "rs_ratio": 92.22,
-            "rs_mom": 93.46,
+            "rs_ratio": 92.78,
+            "rs_mom": 96.05,
             "dir_r": "up",
             "dir_m": "up",
             "trail": [
-              [
-                92.59,
-                84.93
-              ],
               [
                 91.6,
                 86.2
@@ -3045,20 +3039,20 @@
               [
                 92.22,
                 93.46
+              ],
+              [
+                92.78,
+                96.05
               ]
             ]
           },
           "daily": {
             "quad": "Improving",
-            "rs_ratio": 91.84,
-            "rs_mom": 100.33,
-            "dir_r": "down",
-            "dir_m": "down",
+            "rs_ratio": 92.01,
+            "rs_mom": 100.52,
+            "dir_r": "up",
+            "dir_m": "up",
             "trail": [
-              [
-                92.09,
-                100.2
-              ],
               [
                 92.14,
                 100.41
@@ -3074,6 +3068,10 @@
               [
                 91.84,
                 100.33
+              ],
+              [
+                92.01,
+                100.52
               ]
             ]
           },
@@ -3090,22 +3088,18 @@
             "CCET"
           ],
           "member_count": 4,
-          "gt_sma100_count": 1,
+          "gt_sma100_count": 0,
           "gt_sma100_idx": false,
-          "gt_sma200_idx": true,
-          "r3m_vs_set": -9.2,
-          "nvdr_20d_m": -1963.9,
+          "gt_sma200_idx": false,
+          "r3m_vs_set": -10.4,
+          "nvdr_20d_m": -2178.4,
           "weekly": {
             "quad": "Lagging",
-            "rs_ratio": 90.58,
-            "rs_mom": 94.11,
+            "rs_ratio": 91.74,
+            "rs_mom": 97.64,
             "dir_r": "up",
             "dir_m": "up",
             "trail": [
-              [
-                89.54,
-                84.24
-              ],
               [
                 89.95,
                 86.44
@@ -3121,20 +3115,20 @@
               [
                 90.58,
                 94.11
+              ],
+              [
+                91.74,
+                97.64
               ]
             ]
           },
           "daily": {
             "quad": "Improving",
-            "rs_ratio": 90.62,
-            "rs_mom": 101.47,
+            "rs_ratio": 91.46,
+            "rs_mom": 102.32,
             "dir_r": "up",
             "dir_m": "up",
             "trail": [
-              [
-                89.67,
-                100.25
-              ],
               [
                 89.67,
                 100.34
@@ -3150,6 +3144,10 @@
               [
                 90.62,
                 101.47
+              ],
+              [
+                91.46,
+                102.32
               ]
             ]
           },
@@ -3170,27 +3168,23 @@
           "members_preview": [
             "KBANK",
             "KTB",
-            "ADVANC",
+            "SCB",
             "CPALL",
-            "SCB"
+            "ADVANC"
           ],
-          "member_count": 222,
-          "gt_sma100_count": 69,
+          "member_count": 220,
+          "gt_sma100_count": 67,
           "gt_sma100_idx": true,
           "gt_sma200_idx": true,
-          "r3m_vs_set": 7.9,
-          "nvdr_20d_m": 7606.2,
+          "r3m_vs_set": 8.1,
+          "nvdr_20d_m": 9021.4,
           "weekly": {
             "quad": "Leading",
-            "rs_ratio": 105.54,
-            "rs_mom": 101.32,
+            "rs_ratio": 104.85,
+            "rs_mom": 100.15,
             "dir_r": "down",
             "dir_m": "down",
             "trail": [
-              [
-                106.11,
-                104.19
-              ],
               [
                 106.01,
                 103.58
@@ -3206,20 +3200,20 @@
               [
                 105.54,
                 101.32
+              ],
+              [
+                104.85,
+                100.15
               ]
             ]
           },
           "daily": {
             "quad": "Weakening",
-            "rs_ratio": 106.17,
-            "rs_mom": 99.47,
+            "rs_ratio": 105.84,
+            "rs_mom": 99.18,
             "dir_r": "down",
             "dir_m": "down",
             "trail": [
-              [
-                106.6,
-                99.96
-              ],
               [
                 106.63,
                 99.94
@@ -3235,6 +3229,10 @@
               [
                 106.17,
                 99.47
+              ],
+              [
+                105.84,
+                99.18
               ]
             ]
           }
@@ -3250,23 +3248,19 @@
             "FTREIT",
             "WHART"
           ],
-          "member_count": 58,
+          "member_count": 55,
           "gt_sma100_count": 14,
           "gt_sma100_idx": false,
           "gt_sma200_idx": true,
-          "r3m_vs_set": 5.1,
+          "r3m_vs_set": 5.8,
           "nvdr_20d_m": 0.0,
           "weekly": {
             "quad": "Leading",
-            "rs_ratio": 104.1,
-            "rs_mom": 100.87,
+            "rs_ratio": 103.61,
+            "rs_mom": 100.02,
             "dir_r": "down",
             "dir_m": "down",
             "trail": [
-              [
-                105.06,
-                103.44
-              ],
               [
                 104.56,
                 102.53
@@ -3282,20 +3276,20 @@
               [
                 104.1,
                 100.87
+              ],
+              [
+                103.61,
+                100.02
               ]
             ]
           },
           "daily": {
             "quad": "Weakening",
-            "rs_ratio": 104.75,
-            "rs_mom": 99.58,
+            "rs_ratio": 104.48,
+            "rs_mom": 99.34,
             "dir_r": "down",
             "dir_m": "down",
             "trail": [
-              [
-                105.11,
-                100.04
-              ],
               [
                 105.1,
                 99.99
@@ -3311,6 +3305,10 @@
               [
                 104.75,
                 99.58
+              ],
+              [
+                104.48,
+                99.34
               ]
             ]
           }
@@ -3323,26 +3321,22 @@
             "KBANK",
             "KTB",
             "PTT",
-            "GULF",
-            "AOT"
+            "SCB",
+            "GULF"
           ],
-          "member_count": 583,
-          "gt_sma100_count": 146,
+          "member_count": 589,
+          "gt_sma100_count": 145,
           "gt_sma100_idx": false,
           "gt_sma200_idx": true,
-          "r3m_vs_set": 2.8,
-          "nvdr_20d_m": 2469.3,
+          "r3m_vs_set": 3.0,
+          "nvdr_20d_m": 4481.7,
           "weekly": {
             "quad": "Weakening",
-            "rs_ratio": 102.12,
-            "rs_mom": 99.59,
+            "rs_ratio": 101.66,
+            "rs_mom": 99.05,
             "dir_r": "down",
             "dir_m": "down",
             "trail": [
-              [
-                103.5,
-                101.44
-              ],
               [
                 103.04,
                 100.92
@@ -3358,20 +3352,20 @@
               [
                 102.12,
                 99.59
+              ],
+              [
+                101.66,
+                99.05
               ]
             ]
           },
           "daily": {
             "quad": "Weakening",
-            "rs_ratio": 102.42,
-            "rs_mom": 99.34,
+            "rs_ratio": 102.21,
+            "rs_mom": 99.21,
             "dir_r": "down",
             "dir_m": "down",
             "trail": [
-              [
-                102.72,
-                99.41
-              ],
               [
                 102.75,
                 99.49
@@ -3387,6 +3381,10 @@
               [
                 102.42,
                 99.34
+              ],
+              [
+                102.21,
+                99.21
               ]
             ]
           }
@@ -3402,23 +3400,19 @@
             "TRT",
             "NTF"
           ],
-          "member_count": 215,
-          "gt_sma100_count": 47,
+          "member_count": 223,
+          "gt_sma100_count": 46,
           "gt_sma100_idx": false,
           "gt_sma200_idx": true,
-          "r3m_vs_set": 3.4,
-          "nvdr_20d_m": -29.7,
+          "r3m_vs_set": 2.6,
+          "nvdr_20d_m": -48.6,
           "weekly": {
             "quad": "Weakening",
-            "rs_ratio": 101.58,
-            "rs_mom": 98.88,
+            "rs_ratio": 101.25,
+            "rs_mom": 98.89,
             "dir_r": "down",
             "dir_m": "up",
             "trail": [
-              [
-                102.21,
-                98.17
-              ],
               [
                 101.38,
                 97.67
@@ -3434,20 +3428,20 @@
               [
                 101.58,
                 98.88
+              ],
+              [
+                101.25,
+                98.89
               ]
             ]
           },
           "daily": {
             "quad": "Leading",
-            "rs_ratio": 102.35,
-            "rs_mom": 100.35,
+            "rs_ratio": 102.12,
+            "rs_mom": 100.12,
             "dir_r": "down",
             "dir_m": "down",
             "trail": [
-              [
-                102.14,
-                100.08
-              ],
               [
                 102.26,
                 100.24
@@ -3463,6 +3457,10 @@
               [
                 102.35,
                 100.35
+              ],
+              [
+                102.12,
+                100.12
               ]
             ]
           }
@@ -3476,25 +3474,21 @@
             "KBANK",
             "KTB",
             "PTT",
-            "GULF"
+            "SCB"
           ],
           "member_count": 50,
           "gt_sma100_count": 19,
           "gt_sma100_idx": false,
           "gt_sma200_idx": false,
-          "r3m_vs_set": 0.7,
-          "nvdr_20d_m": 829.2,
+          "r3m_vs_set": 0.8,
+          "nvdr_20d_m": 3382.4,
           "weekly": {
             "quad": "Weakening",
-            "rs_ratio": 100.71,
-            "rs_mom": 99.8,
+            "rs_ratio": 100.57,
+            "rs_mom": 99.61,
             "dir_r": "down",
             "dir_m": "down",
             "trail": [
-              [
-                101.32,
-                100.57
-              ],
               [
                 101.19,
                 100.43
@@ -3510,20 +3504,20 @@
               [
                 100.71,
                 99.8
+              ],
+              [
+                100.57,
+                99.61
               ]
             ]
           },
           "daily": {
             "quad": "Weakening",
-            "rs_ratio": 100.77,
-            "rs_mom": 99.64,
+            "rs_ratio": 100.71,
+            "rs_mom": 99.62,
             "dir_r": "down",
             "dir_m": "down",
             "trail": [
-              [
-                100.84,
-                99.59
-              ],
               [
                 100.86,
                 99.63
@@ -3539,82 +3533,10 @@
               [
                 100.77,
                 99.64
-              ]
-            ]
-          }
-        },
-        {
-          "id": "SET_LIQ_EW",
-          "name": "SET Liquid (EW)",
-          "name_th": "หุ้นสภาพคล่อง SET (น้ำหนักเท่ากัน)",
-          "members_preview": [
-            "DELTA",
-            "KBANK",
-            "KTB",
-            "PTT",
-            "GULF"
-          ],
-          "member_count": 132,
-          "gt_sma100_count": 43,
-          "gt_sma100_idx": false,
-          "gt_sma200_idx": false,
-          "r3m_vs_set": 0.3,
-          "nvdr_20d_m": 1100.1,
-          "weekly": {
-            "quad": "Weakening",
-            "rs_ratio": 100.63,
-            "rs_mom": 99.36,
-            "dir_r": "down",
-            "dir_m": "down",
-            "trail": [
-              [
-                101.51,
-                99.85
               ],
               [
-                100.86,
-                99.36
-              ],
-              [
-                100.74,
-                99.35
-              ],
-              [
-                100.83,
-                99.51
-              ],
-              [
-                100.63,
-                99.36
-              ]
-            ]
-          },
-          "daily": {
-            "quad": "Weakening",
-            "rs_ratio": 100.98,
-            "rs_mom": 99.96,
-            "dir_r": "down",
-            "dir_m": "down",
-            "trail": [
-              [
-                101.34,
-                100.16
-              ],
-              [
-                101.38,
-                100.25
-              ],
-              [
-                101.33,
-                100.24
-              ],
-              [
-                101.2,
-                100.14
-              ],
-              [
-                100.98,
-                99.96
+                100.71,
+                99.62
               ]
             ]
           }
@@ -3628,25 +3550,21 @@
             "KBANK",
             "KTB",
             "PTT",
-            "GULF"
+            "SCB"
           ],
           "member_count": 100,
           "gt_sma100_count": 35,
           "gt_sma100_idx": false,
           "gt_sma200_idx": false,
-          "r3m_vs_set": 0.5,
-          "nvdr_20d_m": 904.5,
+          "r3m_vs_set": 0.6,
+          "nvdr_20d_m": 3168.2,
           "weekly": {
             "quad": "Weakening",
-            "rs_ratio": 100.56,
-            "rs_mom": 99.67,
+            "rs_ratio": 100.41,
+            "rs_mom": 99.52,
             "dir_r": "down",
             "dir_m": "down",
             "trail": [
-              [
-                101.18,
-                100.24
-              ],
               [
                 101.0,
                 100.1
@@ -3662,20 +3580,20 @@
               [
                 100.56,
                 99.67
+              ],
+              [
+                100.41,
+                99.52
               ]
             ]
           },
           "daily": {
             "quad": "Weakening",
-            "rs_ratio": 100.63,
-            "rs_mom": 99.68,
+            "rs_ratio": 100.56,
+            "rs_mom": 99.65,
             "dir_r": "down",
             "dir_m": "down",
             "trail": [
-              [
-                100.72,
-                99.64
-              ],
               [
                 100.73,
                 99.68
@@ -3691,6 +3609,86 @@
               [
                 100.63,
                 99.68
+              ],
+              [
+                100.56,
+                99.65
+              ]
+            ]
+          }
+        },
+        {
+          "id": "SET_LIQ_EW",
+          "name": "SET Liquid (EW)",
+          "name_th": "หุ้นสภาพคล่อง SET (น้ำหนักเท่ากัน)",
+          "members_preview": [
+            "DELTA",
+            "KBANK",
+            "KTB",
+            "PTT",
+            "SCB"
+          ],
+          "member_count": 130,
+          "gt_sma100_count": 41,
+          "gt_sma100_idx": false,
+          "gt_sma200_idx": false,
+          "r3m_vs_set": 0.4,
+          "nvdr_20d_m": 3138.4,
+          "weekly": {
+            "quad": "Weakening",
+            "rs_ratio": 100.19,
+            "rs_mom": 99.03,
+            "dir_r": "down",
+            "dir_m": "down",
+            "trail": [
+              [
+                100.86,
+                99.36
+              ],
+              [
+                100.74,
+                99.35
+              ],
+              [
+                100.83,
+                99.51
+              ],
+              [
+                100.63,
+                99.36
+              ],
+              [
+                100.19,
+                99.03
+              ]
+            ]
+          },
+          "daily": {
+            "quad": "Weakening",
+            "rs_ratio": 100.74,
+            "rs_mom": 99.75,
+            "dir_r": "down",
+            "dir_m": "down",
+            "trail": [
+              [
+                101.38,
+                100.25
+              ],
+              [
+                101.33,
+                100.24
+              ],
+              [
+                101.2,
+                100.14
+              ],
+              [
+                100.98,
+                99.96
+              ],
+              [
+                100.74,
+                99.75
               ]
             ]
           }
@@ -3706,23 +3704,19 @@
             "KCE",
             "PTTEP"
           ],
-          "member_count": 179,
-          "gt_sma100_count": 26,
+          "member_count": 180,
+          "gt_sma100_count": 30,
           "gt_sma100_idx": false,
           "gt_sma200_idx": false,
-          "r3m_vs_set": -1.2,
-          "nvdr_20d_m": -8498.1,
+          "r3m_vs_set": -1.4,
+          "nvdr_20d_m": -7513.9,
           "weekly": {
             "quad": "Lagging",
-            "rs_ratio": 98.91,
-            "rs_mom": 99.31,
+            "rs_ratio": 99.02,
+            "rs_mom": 99.73,
             "dir_r": "up",
             "dir_m": "up",
             "trail": [
-              [
-                98.43,
-                97.37
-              ],
               [
                 98.29,
                 97.62
@@ -3738,20 +3732,20 @@
               [
                 98.91,
                 99.31
+              ],
+              [
+                99.02,
+                99.73
               ]
             ]
           },
           "daily": {
             "quad": "Improving",
             "rs_ratio": 98.84,
-            "rs_mom": 100.38,
+            "rs_mom": 100.36,
             "dir_r": "down",
             "dir_m": "down",
             "trail": [
-              [
-                98.92,
-                100.48
-              ],
               [
                 98.95,
                 100.51
@@ -3767,6 +3761,10 @@
               [
                 98.84,
                 100.38
+              ],
+              [
+                98.84,
+                100.36
               ]
             ]
           }

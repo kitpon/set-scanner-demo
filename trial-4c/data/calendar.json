@@ -1,30 +1,18 @@
 {
   "enabled": true,
-  "asof_date": "2026-12-25",
-  "window_end": "2027-03-10",
-  "note_th": "ปฏิทินเหตุการณ์ 75 วันข้างหน้า (2026-12-25 ถึง 2027-03-10): รวมวันขึ้นเครื่องหมายยืนยัน (CA/XD), กนง./FOMC/วันหยุดตลาด และประมาณการรอบส่งงบ F45 สำหรับหุ้นเด่น",
+  "asof_date": "2026-12-28",
+  "window_end": "2027-03-13",
+  "note_th": "ปฏิทินเหตุการณ์ 75 วันข้างหน้า (2026-12-28 ถึง 2027-03-13): รวมวันขึ้นเครื่องหมายยืนยัน (CA/XD), กนง./FOMC/วันหยุดตลาด และประมาณการรอบส่งงบ F45 สำหรับหุ้นเด่น",
   "counts": {
     "total": 28,
-    "confirmed": 7,
-    "estimated": 21,
-    "xd": 2,
-    "earnings": 22,
+    "confirmed": 6,
+    "estimated": 22,
+    "xd": 1,
+    "earnings": 23,
     "macro": 4,
     "oppday": 0
   },
   "events": [
-    {
-      "date": "2026-12-25",
-      "tk": "MMM",
-      "category": "xd",
-      "type": "XD",
-      "title": "วันขึ้นเครื่องหมาย XD หุ้นปันผล (Factor 0.9091)",
-      "confirmed": true,
-      "sector": "m-PROPCON",
-      "timing": "ยืนยันแล้ว",
-      "time": "",
-      "source": "ref.adj_factors (set.or.th:XD_STOCK)"
-    },
     {
       "date": "2026-12-31",
       "tk": null,
@@ -146,6 +134,18 @@
       "source": "macro_calendar.yaml"
     },
     {
+      "date": "2027-02-18",
+      "tk": "TTA",
+      "category": "earnings",
+      "type": "งบ F45 (คาดการณ์)",
+      "title": "คาดการณ์รอบประกาศงบปี FY26/Q4 (กลุ่ม TRANS · รอบงวดสิ้นสุด 2026-12-31)",
+      "confirmed": false,
+      "sector": "TRANS",
+      "timing": "คาดการณ์",
+      "time": "",
+      "source": "ประมาณการรอบงบ SET"
+    },
+    {
       "date": "2027-02-19",
       "tk": "GULF",
       "category": "earnings",
@@ -165,18 +165,6 @@
       "title": "คาดการณ์รอบประกาศงบปี FY26/Q4 (กลุ่ม ICT · รอบงวดสิ้นสุด 2026-12-31)",
       "confirmed": false,
       "sector": "ICT",
-      "timing": "คาดการณ์",
-      "time": "",
-      "source": "ประมาณการรอบงบ SET"
-    },
-    {
-      "date": "2027-02-22",
-      "tk": "BCH",
-      "category": "earnings",
-      "type": "งบ F45 (คาดการณ์)",
-      "title": "คาดการณ์รอบประกาศงบปี FY26/Q4 (กลุ่ม HELTH · รอบงวดสิ้นสุด 2026-12-31)",
-      "confirmed": false,
-      "sector": "HELTH",
       "timing": "คาดการณ์",
       "time": "",
       "source": "ประมาณการรอบงบ SET"
@@ -237,6 +225,18 @@
       "title": "คาดการณ์รอบประกาศงบปี FY26/Q4 (กลุ่ม FOOD · รอบงวดสิ้นสุด 2026-12-31)",
       "confirmed": false,
       "sector": "FOOD",
+      "timing": "คาดการณ์",
+      "time": "",
+      "source": "ประมาณการรอบงบ SET"
+    },
+    {
+      "date": "2027-02-23",
+      "tk": "EGCO",
+      "category": "earnings",
+      "type": "งบ F45 (คาดการณ์)",
+      "title": "คาดการณ์รอบประกาศงบปี FY26/Q4 (กลุ่ม ENERG · รอบงวดสิ้นสุด 2026-12-31)",
+      "confirmed": false,
+      "sector": "ENERG",
       "timing": "คาดการณ์",
       "time": "",
       "source": "ประมาณการรอบงบ SET"
